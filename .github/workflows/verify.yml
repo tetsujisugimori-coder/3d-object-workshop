@@ -24,7 +24,7 @@ jobs:
         run: |
           mkdir -p evidence
           { git rev-parse HEAD 'HEAD^{tree}'; node --version; } | tee evidence/identity.log
-          node --test scripts/catalog.test.mjs | tee evidence/catalog.log
+          node --test scripts/catalog.test.mjs scripts/andon.test.mjs | tee evidence/catalog.log
           node scripts/build.mjs /tmp/workshop-pages/workshop
       - name: 二つの実ブラウザー
         shell: bash
@@ -41,7 +41,9 @@ jobs:
             sleep 1
           done
           node scripts/browser-smoke.cjs http://127.0.0.1:8784/workshop/ chromium evidence/chromium | tee evidence/chromium.log
+          node scripts/andon-browser.cjs http://127.0.0.1:8784/workshop/ chromium evidence/chromium-andon | tee evidence/chromium-andon.log
           node scripts/browser-smoke.cjs http://127.0.0.1:8784/workshop/ webkit evidence/webkit | tee evidence/webkit.log
+          node scripts/andon-browser.cjs http://127.0.0.1:8784/workshop/ webkit evidence/webkit-andon | tee evidence/webkit-andon.log
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         if: always()
         with:
