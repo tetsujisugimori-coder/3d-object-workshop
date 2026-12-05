@@ -29,7 +29,11 @@ const args=engine==='chromium'?['--no-sandbox','--use-angle=swiftshader','--enab
   await page.waitForFunction(()=>andonStudy.status==='ready'&&andonStudy.revision==='variants');
   assert.equal(await page.evaluate(()=>andonStudy.views[1].parts),41);assert.deepEqual(errors,[]);
   await page.goto(base);assert.equal(await page.getByRole('link',{name:/OBJ-002/}).count(),1);
-  await page.locator('#research-link').click();assert(await page.getByRole('link',{name:/AI3D-004/}).isVisible());await page.close();
+  await page.locator('#research-link').click();
+  const researchLink = page.getByRole('link', {name: /AI3D-004/});
+  await researchLink.waitFor({state: 'visible'});
+  assert.equal(await researchLink.getAttribute('href'), './andon.html');
+  await page.close();
  }
  for(const fault of ['missing','corrupt','ids','dimension']){
   const page=await browser.newPage();

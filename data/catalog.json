@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "linkedExhibits": [
-    {"id":"OBJ-002","studyId":"AI3D-004","title":"木製角行灯","category":"歴史的生活用品","version":"comparison-1","page":"andon.html","registry":"assets/andon-study.json","release":"DRAFT_ONLY"}
+    {"id":"OBJ-002","studyId":"AI3D-004","title":"木製角行灯","category":"歴史的生活用品","version":"comparison-1","page":"andon.html","registry":"assets/andon-study.json","release":"PUBLIC_EXHIBITION_APPROVED"}
   ],
   "works": [{
     "id": "OBJ-001",
@@ -21,7 +21,7 @@
     "materials": ["金色仕上げ","鋼","真鍮","エナメル調","透明風防"],
     "textures": {"status":"外部写真テクスチャなし"},
     "sources": [{"label":"Smithsonian：Waltham Riverside（nmah_853954）","url":"https://americanhistory.si.edu/collections/object/nmah_853954"},{"label":"旧Web展示（モデル取得元）","url":"https://waltham-pocket-watch-3d.tetsuji-sugimori.chatgpt.site/"}],
-    "rights": {"display":"本展示への再利用。一般的な再配布・供給ライセンスは未設定","reference":"所蔵館画像は転載しない","release":"DRAFT_ONLY"},
+    "rights": {"display":"本展示への再利用。一般的な再配布・供給ライセンスは未設定","reference":"所蔵館画像は転載しない","release":"PUBLIC_EXHIBITION_APPROVED"},
     "originals": {"status":"回収済み、非公開保全","formats":["FCStd","STEP","BLEND"]},
     "quality": {"technical":"旧正本と配信GLBの同一性を別途照合","historical":"PARTIAL","aesthetic":"PARTIAL","independent":"旧制作の別担当は外観を伏せた判定で懐中時計と認識。メーカーは識別不能"},
     "history": ["参考作例に基づくv2制作・別担当の画像評価","旧Sites・オフラインZIPと同一のGLBを第1号展示へ移植。形状は未修正"],

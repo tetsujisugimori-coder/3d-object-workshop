@@ -16,7 +16,16 @@ function verify(v,b){
  assert.equal(names.length,v.parts);assert.equal(new Set(names).size,v.parts);assert.equal(new Set(v.partNames).size,v.parts);assert.deepEqual([...v.partNames].sort(),names.sort());
  assert(v.front.length&&v.front.every(id=>g.nodes.some(n=>n.name===id)));assert.deepEqual(v.bounds,[240,250,365]);return g;
 }
-test('separate work and research IDs with two versions',()=>{assert.equal(d.workId,'OBJ-002');assert.equal(d.id,'AI3D-004');assert.equal(d.release,'DRAFT_ONLY');assert.equal(d.first.length,2);assert.equal(d.variants.length,2);assert.deepEqual(ref.map(v=>[v.id,v.studyId,v.version,v.registry]),[[d.workId,d.id,d.version,'assets/andon-study.json']]);});
+test('separate work and research IDs with two versions', () => {
+ assert.equal(d.workId, 'OBJ-002');
+ assert.equal(d.id, 'AI3D-004');
+ assert.equal(d.release, 'PUBLIC_EXHIBITION_APPROVED');
+ assert.equal(d.first.length, 2);
+ assert.equal(d.variants.length, 2);
+ assert.deepEqual(ref.map(v => [v.id, v.studyId, v.version, v.registry, v.release]), [
+  [d.workId, d.id, d.version, 'assets/andon-study.json', d.release]
+ ]);
+});
 for(const v of [...d.variants,...d.first])test(v.model,()=>verify(v,read(v.model.slice(2))));
 test('wrong SHA, invalid GLB identity and duplicate part rejected',()=>{
  const v=d.variants[0], b=read(v.model.slice(2)), changed=Buffer.from(b);

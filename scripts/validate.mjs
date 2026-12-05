@@ -1,6 +1,7 @@
 import { createHash } from 'node:crypto';
 const expect = (ok, error) => { if (!ok) throw Error(error); };
 export const sha256 = x => createHash('sha256').update(x).digest('hex');
+const releaseStates = new Set(['DRAFT_ONLY', 'PUBLIC_EXHIBITION_APPROVED']);
 export function siblingAsset(name) {
   return typeof name === 'string' && /^assets\/[a-z0-9][a-z0-9._-]*$/i.test(name);
 }
@@ -19,7 +20,7 @@ export function verifyCatalogue(cat) {
     expect(study.display === undefined && study.model === undefined, 'Research entries must not auto-publish models');
   }
   for (const item of cat.works) {
-    expect(item.version && item.creator && item.rights.release === 'DRAFT_ONLY', 'Missing provenance or release status');
+    expect(item.version && item.creator && releaseStates.has(item.rights?.release), 'Missing provenance or release status');
     for (const f of ['model','partIndex','poster']) expect(siblingAsset(item.display[f]), 'Invalid asset path');
     expect(/^[a-f0-9]{64}$/.test(item.display.sha256) && Number.isSafeInteger(item.display.bytes), 'Invalid asset identity');
     expect(item.studyIds.every(id => cat.studies.some(x => x.id === id)), 'Broken study reference');
