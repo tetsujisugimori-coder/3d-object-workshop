@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>3D造形工房｜展示資料館</title>
+<link rel="stylesheet" href="./style.css">
+<script type="importmap">{"imports":{"three":"./vendor/build/three.module.js","three/addons/":"./vendor/addons/"}}</script>
+<script type="module" src="./gallery.mjs"></script>
+</head>
+<body>
+<a class="skip" href="#main">本文へ</a>
+<header class="mast">
+  <a class="brand" href="#gallery" aria-label="3D造形工房 ホーム"><span class="glyph" aria-hidden="true">◇</span><span>3D造形工房 <small>OBJECT WORKSHOP</small></span></a>
+  <nav aria-label="主ナビゲーション"><a href="#gallery" id="gallery-link">作品展示室</a><a href="#research" id="research-link">研究資料館</a></nav>
+</header>
+<main id="main">
+<section id="gallery">
+  <div class="intro">
+    <p class="eyebrow">STAGE 0–1 / DIGITAL COLLECTION</p>
+    <h1>物のかたちを、<br>手と目で読む。</h1>
+    <p>歴史的物品、工芸品、精密機械。3Dで回して眺め、どのように作られたのかを読み解く展示室です。</p>
+  </div>
+  <section class="listing" aria-labelledby="collection-heading">
+    <div class="section-heading"><div><p class="eyebrow">COLLECTION / 01</p><h2 id="collection-heading">作品一覧</h2></div>
+    <label>分類 <select id="category"><option value="">すべて</option></select></label></div>
+    <ul id="work-list" class="catalog-list"></ul>
+    <p id="catalog-status" role="status">作品台帳を読み込み中です。</p>
+  </section>
+  <article id="work-detail" aria-labelledby="work-title" hidden>
+    <div class="section-heading"><div><p class="eyebrow" id="work-id"></p><h2 id="work-title"></h2><p id="work-summary"></p></div></div>
+    <div class="exhibit">
+      <div class="viewport">
+        <img id="poster" hidden alt="正面の蓋を開いたウォルサム懐中時計の参考模型">
+        <div id="view" role="img" aria-label="回転できる懐中時計の3D模型"></div>
+        <p id="load" role="status">3D模型を読み込み中です。</p>
+      </div>
+      <aside class="toolbar" aria-label="模型の操作">
+        <label>表示状態<select id="mode" disabled>
+          <option value="closed">完全組立</option><option value="front" selected>表蓋を開く</option>
+          <option value="rear">裏蓋を開く</option><option value="movement">内部機構のみ</option>
+          <option value="explode">分解</option><option value="section">断面（クリッピング）</option>
+          <option value="single">部品単独</option>
+        </select></label>
+        <fieldset id="camera-controls" disabled><legend>視点</legend><div class="buttons">
+          <button data-camera="front">正面</button><button data-camera="back">背面</button><button data-camera="side">側面</button>
+          <button data-camera="top">上面</button><button data-camera="reset">初期化</button>
+          <button data-zoom="1" aria-label="拡大">＋</button><button data-zoom="-1" aria-label="縮小">−</button>
+        </div></fieldset>
+        <label>部品<select id="part" disabled><option value="">選択なし</option></select></label>
+        <p id="info" aria-live="polite">ドラッグで回転、ピンチまたは＋・−で拡大・縮小できます。</p>
+        <div class="buttons"><button type="button" id="run" aria-pressed="false" disabled>再生</button><button type="button" id="power" aria-pressed="false" disabled>動力経路</button><button type="button" id="glass" aria-pressed="true" disabled>風防</button></div>
+        <label>再生速度<select id="speed" disabled><option value="1">1倍</option><option value="4" selected>4倍</option><option value="12">12倍</option></select></label>
+        <p class="caution">動作は教育展示用の簡略表現です。実機の精度・摩擦・巻き上げ機構は検証していません。</p>
+      </aside>
+    </div>
+    <dl class="metadata" id="work-meta"></dl>
+    <p class="source" id="work-sources"></p>
+  </article>
+</section>
+<section id="research" hidden>
+  <div class="intro"><p class="eyebrow">RESEARCH ARCHIVE / AI3D</p><h1>造形の結果を比べる。</h1><p>成功した技術と、目的を満たさなかった表現を同じ台帳に残します。作品の表示可否と研究上の価値は別の判断です。</p></div>
+  <section aria-labelledby="compare-heading">
+    <div class="section-heading"><div><p class="eyebrow">COMPARISON</p><h2 id="compare-heading">研究事例の比較</h2></div></div>
+    <p>技術的に表示できることは、史実への再現性、美観、制作目的への適合を保証しません。別対象・別条件の事例をAI間の順位付けには使いません。</p>
+    <p id="research-status" role="status">研究台帳を読み込み中です。</p>
+    <div class="compare-picker"><label>左の事例 <select id="compare-left"></select></label><label>右の事例 <select id="compare-right"></select></label></div>
+    <div class="compare-grid" id="comparison"></div>
+    <h2 class="all-heading">全事例</h2>
+    <ul id="study-list" class="catalog-list"></ul>
+    <article id="study-detail" class="study-detail" hidden></article>
+  </section>
+</section>
+<noscript><p>作品・研究台帳と3D表示にはJavaScriptが必要です。</p></noscript>
+</main>
+<footer><span>3D Object Workshop</span><span>制作・展示・供給・研究</span></footer>
+</body>
+</html>

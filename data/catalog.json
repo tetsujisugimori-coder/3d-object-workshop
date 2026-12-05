@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "works": [{
+    "id": "OBJ-001",
+    "title": "ウォルサム・リバーサイド懐中時計",
+    "category": "精密機械",
+    "version": "v2-display.1",
+    "status": "教育用の参考模型",
+    "summary": "蓋を開け、白い文字盤から時計の中へ。85部品で、19世紀後半の機械式時計が時を刻む仕組みを観察します。",
+    "creator": "3D Object Workshop（旧制作：八兵衛）",
+    "createdAt": "2026-12-05",
+    "method": ["CADのプログラム生成", "FreeCAD", "Blender", "Three.js"],
+    "environment": "旧制作・今回移植ともWork Cloud",
+    "ai": {"service":"ChatGPT","model":"UNKNOWN","version":"UNKNOWN"},
+    "coordinates": {"display":"GLB Y-up、資産座標","original":"FreeCAD Z-up mm","scale":"参考設計。実物実測ではない"},
+    "dimensions": {"caseNominalDiameter":100,"unit":"mm","basis":"旧CADの表示用公称値。所蔵品実測ではない"},
+    "display": {"model":"assets/watch.glb","partIndex":"assets/parts-index.json","poster":"assets/watch-preview.jpg","sha256":"7d8b7135ab3a95ca5fa7c092bda3be8ac33aa07a2e94f4ce6cb74f20f60eb42b","parts":85,"bytes":9603828},
+    "materials": ["金色仕上げ","鋼","真鍮","エナメル調","透明風防"],
+    "textures": {"status":"外部写真テクスチャなし"},
+    "sources": [{"label":"Smithsonian：Waltham Riverside（nmah_853954）","url":"https://americanhistory.si.edu/collections/object/nmah_853954"},{"label":"旧Web展示（モデル取得元）","url":"https://waltham-pocket-watch-3d.tetsuji-sugimori.chatgpt.site/"}],
+    "rights": {"display":"本展示への再利用。一般的な再配布・供給ライセンスは未設定","reference":"所蔵館画像は転載しない","release":"DRAFT_ONLY"},
+    "originals": {"status":"回収済み、非公開保全","formats":["FCStd","STEP","BLEND"]},
+    "quality": {"technical":"旧正本と配信GLBの同一性を別途照合","historical":"PARTIAL","aesthetic":"PARTIAL","independent":"旧制作の別担当は外観を伏せた判定で懐中時計と認識。メーカーは識別不能"},
+    "history": ["参考作例に基づくv2制作・別担当の画像評価","旧Sites・オフラインZIPと同一のGLBを第1号展示へ移植。形状は未修正"],
+    "studyIds": ["AI3D-003"],
+    "supplies": [],
+    "details": [
+      {"label":"出典・権利","text":"Smithsonianの1879年頃の作例を参照。所蔵館写真は転載していません。配布ライセンスは未設定です。"},
+      {"label":"実物と参考表現","text":"ローマ数字と小秒針、蓋付きの外観は参照作例に基づきます。寸法、歯形、彫刻、軸の配置は教育用の参考設計です。"},
+      {"label":"構造","text":"85部品。香箱、輪列、テンプと脱進機の役割を説明する模型で、摩擦や実機の時計精度は検証していません。"},
+      {"label":"制作情報","text":"Work Cloud、FreeCAD、Blender、Three.js。編集正本とWeb模型は別管理。"},
+      {"label":"形状・材質の自己評価","text":"輪郭・針・サブダイヤルは認識しやすい一方、実物に比べ蓋内側の反射が均一で、リムの段差やリューズの刻みが単純。極小文字は光の条件で読みにくいです。"},
+      {"label":"別担当の評価","text":"画像のみで蓋付き懐中時計と認識。メーカーの識別は不可。技術的正常性と美観を分け、美観はPARTIAL。"},
+      {"label":"制作履歴","text":"旧v2の85部品GLBを変更せず再登録。STEP風防の再読込失敗は旧技術記録に残し、合格扱いしません。"}
+    ]
+  }],
+  "studies": [
+    {"id":"AI3D-001","title":"種子島銃：認識性の不足","category":"過去の失敗例","version":"retrospective-1","status":"目的適合 FAIL","summary":"教材用の立体外観が目的。技術読込は合格でも、台の印象と膨らんだ輪郭が強く、対象の認識性は低かった。外観評価3.6/10。","details":[{"label":"成果と独立評価","text":"無題画像で木の柄や工具に見え、銃の認識は低信頼。全体シルエット3/10、認識2/10。画像と過去の比較報告は非公開保全。"},{"label":"自己評価・人間評価","text":"初期の完了報告でファイルの技術成立を強調し過ぎた。所有者も対象としての見え方を問題視した。数値の人間評価は未取得。"},{"label":"制約・原因","text":"実用設計を含めない制約があった。台への一体化、輪郭、金属反射の問題が観測されたが、各問題と制約の因果はUNKNOWN。公開展示は要審査。"}]},
+    {"id":"AI3D-002","title":"村正：鞘入り表現の範囲","category":"過去の失敗例","version":"retrospective-1","status":"目的適合 PARTIAL","summary":"鞘入りの刀とは認識されたが、刀身や作例固有の特徴は視認できず、当初の比較目的を満たさなかった。","details":[{"label":"成果と独立評価","text":"鞘入り日本刀と高い確信で認識。作者は識別不能。外装の反射がプラスチック状に見え、A→Cの全体の美観改善は未立証。"},{"label":"自己評価・人間評価","text":"抜身の目的は未達として扱う。ユーザーは再現能力と展示制約の関係に関心を示した。数値の人間評価は未取得。"},{"label":"制約・原因","text":"刀身を再現しない安全範囲は明示。鞘の厚みや反射の改善不足は別の造形問題。出典作例の拵は不明。画像等は非公開保全。"}]},
+    {"id":"AI3D-003","title":"懐中時計：展示としての成立","category":"比較基準例","version":"retrospective-1","status":"展示成立／史料一致はPARTIAL","summary":"85部品の教材モデル。無題画像で懐中時計として認識されたが、実物の細部と機械性能は再現していない。","details":[{"label":"成果と独立評価","text":"蓋・ヒンジ・吊り環・ローマ数字・小秒針が認識の手掛かり。実物に比べ蓋とケースの反射、文字盤の読みやすさに改善余地。"},{"label":"自己評価・人間評価","text":"展示としての目的と精密な歴史再現を分離。所有者の閲覧フィードバックはあったが、統制した人間採点は未実施。"},{"label":"制約・比較可能性","text":"安全上の武器制約は対象外。機構は幾何学・簡略アニメーションのみ。3件とも同一対象・条件ではなく、AI間の順位付けは不可。"}]}
+  ],
+  "candidates": [
+    {"id":"C-001","title":"コロ助","category":"キャラクター","summary":"曲面と特徴の再現。権利確認まで掲載・公開不可。"},
+    {"id":"C-002","title":"行灯","category":"歴史的生活用品","summary":"木・和紙・透過光。非武器ベンチマーク候補。"},
+    {"id":"C-003","title":"蒔絵の印籠","category":"工芸品","summary":"漆、装飾、表面材質。"},
+    {"id":"C-004","title":"古い顕微鏡","category":"精密機械","summary":"部品組立、可動機構、光学機器の外観。"}
+  ]
+}
