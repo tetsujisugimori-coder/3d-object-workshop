@@ -1,5 +1,8 @@
 {
   "schemaVersion": 1,
+  "linkedExhibits": [
+    {"id":"OBJ-002","studyId":"AI3D-004","title":"木製角行灯","category":"歴史的生活用品","version":"comparison-1","page":"andon.html","registry":"assets/andon-study.json","release":"DRAFT_ONLY"}
+  ],
   "works": [{
     "id": "OBJ-001",
     "title": "ウォルサム・リバーサイド懐中時計",

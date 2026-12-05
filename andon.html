@@ -1,0 +1,16 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>角行灯の二つの作り方｜3D造形工房</title><link rel="stylesheet" href="./style.css"><link rel="stylesheet" href="./andon.css">
+<script type="importmap">{"imports":{"three":"./vendor/build/three.module.js","three/addons/":"./vendor/addons/"}}</script>
+<script type="module" src="./andon.mjs"></script></head>
+<body><a class="skip" href="#main">本文へ</a><header class="mast"><a class="brand" href="./index.html">◇　3D造形工房</a><nav aria-label="主ナビゲーション"><a href="./index.html#gallery">作品展示室</a><a href="./index.html#research">研究資料館</a></nav></header>
+<main id="main"><div class="intro"><p class="eyebrow">OBJ-002 / AI3D-004</p><h1>角行灯の二つの作り方</h1>
+<p>同じ資料を出発点に、部品を組むFreeCADと、紙を通る光を作るBlender。両模型を同じ視点で回して比べます。</p></div>
+<section aria-label="3D模型の比較">
+<div class="andon-controls"><label>版 <select id="revision"><option value="variants">修正後</option><option value="first">初回版</option></select></label><button id="light" aria-pressed="false">点灯</button><button id="interior" aria-pressed="false">前板を上げる</button><button id="front">正面</button><button id="reset">斜め</button><button id="in" aria-label="拡大">＋</button><button id="out" aria-label="縮小">−</button></div>
+<p id="comparison-status" role="status">読み込み中</p>
+<div class="andon-grid"><article><h2>FreeCAD <small>A</small></h2><div class="andon-canvas" id="view-a" aria-label="FreeCADの角行灯"></div><p>寸法と部品の分離を重視。</p></article><article><h2>Blender <small>B</small></h2><div class="andon-canvas" id="view-b" aria-label="Blenderの角行灯"></div><p>木・和紙と照明を重視。</p></article></div>
+<p class="caution">Webの点灯は、紙材質の発光を調整した視覚近似です。Blenderネイティブの透過・影をGLBが再現するという意味ではありません。修正後の前板は45 mmだけ上がります。初回は静止比較です。どちらも実物の構造試験ではありません。</p>
+</section>
+<section><h2>共通資料と評価</h2><p><a href="https://www.city.mihara.hiroshima.jp/soshiki/50/168390.html">三原市久井歴史民俗資料館の角行灯</a>。屋内用、江戸から大正。幅240 × 奥行250 × 高さ365 mm。木枠・和紙・取っ手・油火・手前板のスライドが資料で確認できます。接合方法・紙厚・色・灯火の位置は模型上の仮定です。所蔵館写真は転載していません。</p>
+<div id="comparison-evaluation"></div></section>
+</main><footer><span>3D Object Workshop</span><span>展示用参考模型／正式供給なし</span></footer></body></html>
