@@ -1,0 +1,1067 @@
+{
+  "parts": [
+    {
+      "id": "CaseBand",
+      "label": "ケース中胴・研磨した曲面",
+      "material": "gold",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "role": "static",
+      "family": "case"
+    },
+    {
+      "id": "CaseAccent",
+      "label": "中胴の細い色帯",
+      "material": "brass",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "role": "static",
+      "family": "case"
+    },
+    {
+      "id": "CrystalBezel",
+      "label": "風防の座と縁",
+      "material": "gold",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "role": "static",
+      "family": "case"
+    },
+    {
+      "id": "Crystal",
+      "label": "薄い凸面風防",
+      "material": "glass",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "role": "glass",
+      "family": "case"
+    },
+    {
+      "id": "FrontCover",
+      "label": "表蓋・緩い膨らみ",
+      "material": "gold",
+      "pivot": [
+        -25.22,
+        0,
+        6.14
+      ],
+      "role": "lidFront",
+      "family": "case"
+    },
+    {
+      "id": "RearCover",
+      "label": "裏蓋・緩い膨らみ",
+      "material": "gold",
+      "pivot": [
+        -25.22,
+        0,
+        -5.38
+      ],
+      "role": "lidRear",
+      "family": "case"
+    },
+    {
+      "id": "FrontCoverRim",
+      "label": "表蓋の外周装飾",
+      "material": "brass",
+      "pivot": [
+        -25.22,
+        0,
+        6.14
+      ],
+      "role": "lidFront",
+      "family": "case"
+    },
+    {
+      "id": "RearCoverRim",
+      "label": "裏蓋の外周装飾",
+      "material": "brass",
+      "pivot": [
+        -25.22,
+        0,
+        -5.38
+      ],
+      "role": "lidRear",
+      "family": "case"
+    },
+    {
+      "id": "FrontHingeBase",
+      "label": "ケース枢軸・外側 Front",
+      "material": "gold",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "role": "static",
+      "family": "case"
+    },
+    {
+      "id": "FrontHingePivot",
+      "label": "共通枢軸ピン Front",
+      "material": "steel",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "role": "static",
+      "family": "case"
+    },
+    {
+      "id": "FrontHingeLeaf",
+      "label": "開閉の中駒 Front",
+      "material": "gold",
+      "pivot": [
+        -25.22,
+        0,
+        6.14
+      ],
+      "role": "lidFront",
+      "family": "case"
+    },
+    {
+      "id": "FrontHingeLeafAnchor",
+      "label": "枢軸と蓋の小金具 Front",
+      "material": "gold",
+      "pivot": [
+        -25.22,
+        0,
+        6.14
+      ],
+      "role": "lidFront",
+      "family": "case"
+    },
+    {
+      "id": "RearHingeBase",
+      "label": "ケース枢軸・外側 Rear",
+      "material": "gold",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "role": "static",
+      "family": "case"
+    },
+    {
+      "id": "RearHingePivot",
+      "label": "共通枢軸ピン Rear",
+      "material": "steel",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "role": "static",
+      "family": "case"
+    },
+    {
+      "id": "RearHingeLeaf",
+      "label": "開閉の中駒 Rear",
+      "material": "gold",
+      "pivot": [
+        -25.22,
+        0,
+        -5.38
+      ],
+      "role": "lidRear",
+      "family": "case"
+    },
+    {
+      "id": "RearHingeLeafAnchor",
+      "label": "枢軸と蓋の小金具 Rear",
+      "material": "gold",
+      "pivot": [
+        -25.22,
+        0,
+        -5.38
+      ],
+      "role": "lidRear",
+      "family": "case"
+    },
+    {
+      "id": "Pendant",
+      "label": "ケース首・巻真の外装",
+      "material": "gold",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "role": "static",
+      "family": "case"
+    },
+    {
+      "id": "Crown",
+      "label": "巻き上げリューズ",
+      "material": "gold",
+      "pivot": [
+        0,
+        27.9,
+        0
+      ],
+      "role": "crown",
+      "family": "case"
+    },
+    {
+      "id": "CrownFlutes",
+      "label": "リューズの微細な条",
+      "material": "brass",
+      "pivot": [
+        0,
+        27.9,
+        0
+      ],
+      "role": "crown",
+      "family": "case"
+    },
+    {
+      "id": "Bow",
+      "label": "吊り環・つやの異なる楕円",
+      "material": "gold",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "role": "static",
+      "family": "case"
+    },
+    {
+      "id": "EnamelDial",
+      "label": "白いエナメル文字盤",
+      "material": "enamel",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "role": "static",
+      "family": "case"
+    },
+    {
+      "id": "MinuteTrackOuter",
+      "label": "外周目盛の罫線",
+      "material": "dark",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "role": "static",
+      "family": "case"
+    },
+    {
+      "id": "MinuteAndHourTicks",
+      "label": "60分目盛と時位置",
+      "material": "dark",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "role": "static",
+      "family": "case"
+    },
+    {
+      "id": "HourMark0",
+      "label": "XII 時位置",
+      "material": "dark",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "role": "static",
+      "family": "case"
+    },
+    {
+      "id": "HourMark1",
+      "label": "I 時位置",
+      "material": "dark",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "role": "static",
+      "family": "case"
+    },
+    {
+      "id": "HourMark2",
+      "label": "II 時位置",
+      "material": "dark",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "role": "static",
+      "family": "case"
+    },
+    {
+      "id": "HourMark3",
+      "label": "III 時位置",
+      "material": "dark",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "role": "static",
+      "family": "case"
+    },
+    {
+      "id": "HourMark4",
+      "label": "IIII 時位置",
+      "material": "dark",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "role": "static",
+      "family": "case"
+    },
+    {
+      "id": "HourMark5",
+      "label": "V 時位置",
+      "material": "dark",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "role": "static",
+      "family": "case"
+    },
+    {
+      "id": "HourMark7",
+      "label": "VII 時位置",
+      "material": "dark",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "role": "static",
+      "family": "case"
+    },
+    {
+      "id": "HourMark8",
+      "label": "VIII 時位置",
+      "material": "dark",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "role": "static",
+      "family": "case"
+    },
+    {
+      "id": "HourMark9",
+      "label": "IX 時位置",
+      "material": "dark",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "role": "static",
+      "family": "case"
+    },
+    {
+      "id": "HourMark10",
+      "label": "X 時位置",
+      "material": "dark",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "role": "static",
+      "family": "case"
+    },
+    {
+      "id": "HourMark11",
+      "label": "XI 時位置",
+      "material": "dark",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "role": "static",
+      "family": "case"
+    },
+    {
+      "id": "SecondsMedallion",
+      "label": "小秒の縁取り",
+      "material": "dark",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "role": "static",
+      "family": "case"
+    },
+    {
+      "id": "SecondsTicks",
+      "label": "小秒の60目盛",
+      "material": "dark",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "role": "static",
+      "family": "case"
+    },
+    {
+      "id": "HourHand",
+      "label": "時針・先のふくらみを見せる指針",
+      "material": "accent",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "role": "handHour",
+      "family": "case"
+    },
+    {
+      "id": "MinuteHand",
+      "label": "分針・細い指針",
+      "material": "accent",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "role": "handMinute",
+      "family": "case"
+    },
+    {
+      "id": "SecondsHand",
+      "label": "小秒針・細い青みの指針",
+      "material": "accent",
+      "pivot": [
+        0,
+        -10.59,
+        0
+      ],
+      "role": "handSecond",
+      "family": "case"
+    },
+    {
+      "id": "DialPivot",
+      "label": "中心の頭と小秒軸の頭",
+      "material": "gold",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "role": "static",
+      "family": "case"
+    },
+    {
+      "id": "FrontOrnament",
+      "label": "放射文と点刻風の装飾（参考意匠）",
+      "material": "brass",
+      "pivot": [
+        -25.22,
+        0,
+        6.14
+      ],
+      "role": "lidFront",
+      "family": "case"
+    },
+    {
+      "id": "RearOrnament",
+      "label": "放射文と点刻風の装飾（参考意匠）",
+      "material": "brass",
+      "pivot": [
+        -25.22,
+        0,
+        -5.38
+      ],
+      "role": "lidRear",
+      "family": "case"
+    },
+    {
+      "id": "Wheel0",
+      "label": "香箱歯車",
+      "material": "gold",
+      "role": "gear",
+      "pivot": [
+        -9.02,
+        0.0,
+        0
+      ],
+      "rate": 3.8580246913580246e-05,
+      "family": "movement"
+    },
+    {
+      "id": "Pinion1",
+      "label": "第1軸の小歯車",
+      "material": "steel",
+      "role": "gear",
+      "pivot": [
+        0.0,
+        0.0,
+        0
+      ],
+      "rate": -0.0002777777777777778,
+      "family": "movement"
+    },
+    {
+      "id": "Wheel1",
+      "label": "二番車",
+      "material": "gold",
+      "role": "gear",
+      "pivot": [
+        0.0,
+        0.0,
+        0
+      ],
+      "rate": -0.0002777777777777778,
+      "family": "movement"
+    },
+    {
+      "id": "Pinion2",
+      "label": "第2軸の小歯車",
+      "material": "steel",
+      "role": "gear",
+      "pivot": [
+        5.877415917773516,
+        4.115410930818755,
+        0
+      ],
+      "rate": 0.0016666666666666668,
+      "family": "movement"
+    },
+    {
+      "id": "Wheel2",
+      "label": "三番車",
+      "material": "gold",
+      "role": "gear",
+      "pivot": [
+        5.877415917773516,
+        4.115410930818755,
+        0
+      ],
+      "rate": 0.0016666666666666668,
+      "family": "movement"
+    },
+    {
+      "id": "Pinion3",
+      "label": "第3軸の小歯車",
+      "material": "steel",
+      "role": "gear",
+      "pivot": [
+        5.877415917773516,
+        -2.4845890691812444,
+        0
+      ],
+      "rate": -0.016666666666666666,
+      "family": "movement"
+    },
+    {
+      "id": "Wheel3",
+      "label": "四番車（秒）",
+      "material": "gold",
+      "role": "gear",
+      "pivot": [
+        5.877415917773516,
+        -2.4845890691812444,
+        0
+      ],
+      "rate": -0.016666666666666666,
+      "family": "movement"
+    },
+    {
+      "id": "Pinion4",
+      "label": "第4軸の小歯車",
+      "material": "steel",
+      "role": "gear",
+      "pivot": [
+        5.877415917773516,
+        -7.544589069181245,
+        0
+      ],
+      "rate": 0.16666666666666666,
+      "family": "movement"
+    },
+    {
+      "id": "BarrelWall",
+      "label": "香箱側壁",
+      "material": "brass",
+      "role": "power",
+      "pivot": [
+        -9.02,
+        0.0,
+        0
+      ],
+      "rate": 3.8580246913580246e-05,
+      "family": "movement"
+    },
+    {
+      "id": "BarrelCover",
+      "label": "香箱蓋（分解表示で内部を観察）",
+      "material": "gold",
+      "role": "power",
+      "pivot": [
+        -9.02,
+        0.0,
+        0
+      ],
+      "rate": 3.8580246913580246e-05,
+      "family": "movement"
+    },
+    {
+      "id": "Mainspring",
+      "label": "主ぜんまい（巻き姿の固定形）",
+      "material": "spring",
+      "role": "power",
+      "pivot": [
+        -9.02,
+        0.0,
+        0
+      ],
+      "rate": 0,
+      "family": "movement"
+    },
+    {
+      "id": "Arbor0",
+      "label": "主軸",
+      "material": "steel",
+      "role": "axle",
+      "pivot": [
+        -9.02,
+        0.0,
+        0
+      ],
+      "rate": 3.8580246913580246e-05,
+      "family": "movement"
+    },
+    {
+      "id": "Jewel0",
+      "label": "軸受 1",
+      "material": "ruby",
+      "role": "jewel",
+      "pivot": [
+        -9.02,
+        0.0,
+        0
+      ],
+      "rate": 0,
+      "family": "movement"
+    },
+    {
+      "id": "Arbor1",
+      "label": "軸 2",
+      "material": "steel",
+      "role": "axle",
+      "pivot": [
+        0.0,
+        0.0,
+        0
+      ],
+      "rate": -0.0002777777777777778,
+      "family": "movement"
+    },
+    {
+      "id": "Jewel1",
+      "label": "軸受 2",
+      "material": "ruby",
+      "role": "jewel",
+      "pivot": [
+        0.0,
+        0.0,
+        0
+      ],
+      "rate": 0,
+      "family": "movement"
+    },
+    {
+      "id": "Arbor2",
+      "label": "軸 3",
+      "material": "steel",
+      "role": "axle",
+      "pivot": [
+        5.877415917773516,
+        4.115410930818755,
+        0
+      ],
+      "rate": 0.0016666666666666668,
+      "family": "movement"
+    },
+    {
+      "id": "Jewel2",
+      "label": "軸受 3",
+      "material": "ruby",
+      "role": "jewel",
+      "pivot": [
+        5.877415917773516,
+        4.115410930818755,
+        0
+      ],
+      "rate": 0,
+      "family": "movement"
+    },
+    {
+      "id": "Arbor3",
+      "label": "軸 4",
+      "material": "steel",
+      "role": "axle",
+      "pivot": [
+        5.877415917773516,
+        -2.4845890691812444,
+        0
+      ],
+      "rate": -0.016666666666666666,
+      "family": "movement"
+    },
+    {
+      "id": "Jewel3",
+      "label": "軸受 4",
+      "material": "ruby",
+      "role": "jewel",
+      "pivot": [
+        5.877415917773516,
+        -2.4845890691812444,
+        0
+      ],
+      "rate": 0,
+      "family": "movement"
+    },
+    {
+      "id": "Arbor4",
+      "label": "軸 5",
+      "material": "steel",
+      "role": "axle",
+      "pivot": [
+        5.877415917773516,
+        -7.544589069181245,
+        0
+      ],
+      "rate": 0.16666666666666666,
+      "family": "movement"
+    },
+    {
+      "id": "Jewel4",
+      "label": "軸受 5",
+      "material": "ruby",
+      "role": "jewel",
+      "pivot": [
+        5.877415917773516,
+        -7.544589069181245,
+        0
+      ],
+      "rate": 0,
+      "family": "movement"
+    },
+    {
+      "id": "Arbor5",
+      "label": "軸 6",
+      "material": "steel",
+      "role": "axle",
+      "pivot": [
+        -4.1,
+        -12.1,
+        0
+      ],
+      "rate": 0,
+      "family": "movement"
+    },
+    {
+      "id": "Jewel5",
+      "label": "軸受 6",
+      "material": "ruby",
+      "role": "jewel",
+      "pivot": [
+        -4.1,
+        -12.1,
+        0
+      ],
+      "rate": 0,
+      "family": "movement"
+    },
+    {
+      "id": "Arbor6",
+      "label": "軸 7",
+      "material": "steel",
+      "role": "axle",
+      "pivot": [
+        1.5,
+        -8.75,
+        0
+      ],
+      "rate": 0,
+      "family": "movement"
+    },
+    {
+      "id": "Jewel6",
+      "label": "軸受 7",
+      "material": "ruby",
+      "role": "jewel",
+      "pivot": [
+        1.5,
+        -8.75,
+        0
+      ],
+      "rate": 0,
+      "family": "movement"
+    },
+    {
+      "id": "MainPlate",
+      "label": "地板",
+      "material": "brass",
+      "role": "plate",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "rate": 0,
+      "family": "movement"
+    },
+    {
+      "id": "BroadBridge",
+      "label": "四分の三地板を想起させる補助受け（推定）",
+      "material": "gold",
+      "role": "bridge",
+      "pivot": [
+        0.0,
+        5.599999999999904,
+        -1.8599999999999999
+      ],
+      "rate": 0,
+      "family": "movement"
+    },
+    {
+      "id": "TrainBridge",
+      "label": "輪列受け（展示側）",
+      "material": "silver",
+      "role": "bridge",
+      "pivot": [
+        12.1,
+        11.1,
+        -2.17
+      ],
+      "rate": 0,
+      "family": "movement"
+    },
+    {
+      "id": "BalanceCock",
+      "label": "テンプ受け（展示側）",
+      "material": "silver",
+      "role": "bridge",
+      "pivot": [
+        -11.475,
+        -13.75,
+        -3.3300000000000005
+      ],
+      "rate": 0,
+      "family": "movement"
+    },
+    {
+      "id": "Screw0",
+      "label": "受けのねじ頭",
+      "material": "steel",
+      "role": "screw",
+      "pivot": [
+        -13.7,
+        9.0,
+        -3.8600000000000003
+      ],
+      "rate": 0,
+      "family": "movement"
+    },
+    {
+      "id": "Screw1",
+      "label": "受けのねじ頭",
+      "material": "steel",
+      "role": "screw",
+      "pivot": [
+        11.1,
+        13.0,
+        -2.1100000000000003
+      ],
+      "rate": 0,
+      "family": "movement"
+    },
+    {
+      "id": "Screw2",
+      "label": "受けのねじ頭",
+      "material": "steel",
+      "role": "screw",
+      "pivot": [
+        -12.5,
+        -13.5,
+        -3.5599999999999996
+      ],
+      "rate": 0,
+      "family": "movement"
+    },
+    {
+      "id": "Screw3",
+      "label": "受けのねじ頭",
+      "material": "steel",
+      "role": "screw",
+      "pivot": [
+        15.8,
+        -5.8,
+        -1.9100000000000001
+      ],
+      "rate": 0,
+      "family": "movement"
+    },
+    {
+      "id": "EscapeWheel",
+      "label": "ガンギ車（歯形は説明用）",
+      "material": "gold",
+      "role": "escape",
+      "pivot": [
+        5.877415917773516,
+        -7.544589069181245,
+        0
+      ],
+      "rate": 0.16666666666666666,
+      "family": "movement"
+    },
+    {
+      "id": "Pallet",
+      "label": "アンクル（固定位置・動きは模式）",
+      "material": "steel",
+      "role": "pallet",
+      "pivot": [
+        1.5,
+        -8.75,
+        0
+      ],
+      "rate": 0,
+      "family": "movement"
+    },
+    {
+      "id": "PalletJewel0",
+      "label": "アンクル石",
+      "material": "ruby",
+      "role": "pallet",
+      "pivot": [
+        1.5,
+        -8.75,
+        0
+      ],
+      "rate": 0,
+      "family": "movement"
+    },
+    {
+      "id": "PalletJewel1",
+      "label": "アンクル石",
+      "material": "ruby",
+      "role": "pallet",
+      "pivot": [
+        1.5,
+        -8.75,
+        0
+      ],
+      "rate": 0,
+      "family": "movement"
+    },
+    {
+      "id": "BalanceWheel",
+      "label": "テンプ（慣性輪）",
+      "material": "gold",
+      "role": "balance",
+      "pivot": [
+        -4.1,
+        -12.1,
+        0
+      ],
+      "rate": 0,
+      "family": "movement"
+    },
+    {
+      "id": "Hairspring",
+      "label": "ひげぜんまい（固定形）",
+      "material": "spring",
+      "role": "spring",
+      "pivot": [
+        -4.1,
+        -12.1,
+        0
+      ],
+      "rate": 0,
+      "family": "movement"
+    },
+    {
+      "id": "WindingStem",
+      "label": "巻真（概念）",
+      "material": "steel",
+      "role": "stem",
+      "pivot": [
+        0,
+        14,
+        0
+      ],
+      "rate": 0,
+      "family": "movement"
+    },
+    {
+      "id": "WindingClutch",
+      "label": "巻上げ側クラッチの模式形",
+      "material": "gold",
+      "role": "winding",
+      "pivot": [
+        -2.3,
+        14.600000000000001,
+        -0.62
+      ],
+      "rate": 0,
+      "family": "movement"
+    },
+    {
+      "id": "SettingYoke",
+      "label": "時刻調整切替レバーの模式形",
+      "material": "steel",
+      "role": "setting",
+      "pivot": [
+        3.5,
+        14.6,
+        -0.63
+      ],
+      "rate": 0,
+      "family": "movement"
+    },
+    {
+      "id": "MotionWheel",
+      "label": "針を送る車（表示用・別歯車比）",
+      "material": "brass",
+      "role": "setting",
+      "pivot": [
+        1.96,
+        0.0,
+        0.7
+      ],
+      "rate": 0,
+      "family": "movement"
+    }
+  ]
+}
