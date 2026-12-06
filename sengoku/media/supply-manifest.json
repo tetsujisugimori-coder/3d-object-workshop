@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "revision": "p02-candidate",
+  "historic_attribution": "reference_inference_not_verified_use",
+  "basis": {
+    "head": "a8a1d5a495783ccef90a7bfe3a030d65b6a7b771",
+    "tree": "1e2a96786c2c71c38fff7a109e9b794dbc704a7f"
+  },
+  "axis": "right-handed glTF Y-up",
+  "units": "m",
+  "attachment": {
+    "nobori": {
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "use": "pole foot on terrain",
+      "pole_span_y_m": [
+        0,
+        2.81
+      ]
+    },
+    "sashimono": {
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "use": "reference body-back attachment datum; not ground placement",
+      "pole_span_y_m": [
+        -0.28,
+        1.16
+      ],
+      "fitted_to_human_or_armor": false
+    }
+  },
+  "assets": [
+    {
+      "filename": "nobori.glb",
+      "asset": "HOBJ-006-P01",
+      "kind": "nobori",
+      "grade": "display",
+      "crest": "none",
+      "source_sha256": "75ecb015eb49b3d343b5e50ea40b506f71eb06a6ff9226e1ba0c65860fe0ba60",
+      "triangles": 6868,
+      "bytes": 264068,
+      "sha256": "fc88a75e1e28b466578a1a42d3858048d45cd2a77356b687f6062a1a0657fd8c",
+      "parts": 22
+    },
+    {
+      "filename": "nobori-hojo.glb",
+      "asset": "HOBJ-006-P01",
+      "kind": "nobori",
+      "grade": "display",
+      "crest": "hojo",
+      "source_sha256": "75ecb015eb49b3d343b5e50ea40b506f71eb06a6ff9226e1ba0c65860fe0ba60",
+      "triangles": 7318,
+      "bytes": 295840,
+      "sha256": "b01d1dd4cc672a3b4150337240c7ae3f4cc50554fc18b4b8f79f7b8cae52d6b1",
+      "parts": 23
+    },
+    {
+      "filename": "nobori-toyotomi.glb",
+      "asset": "HOBJ-006-P01",
+      "kind": "nobori",
+      "grade": "display",
+      "crest": "toyotomi",
+      "source_sha256": "75ecb015eb49b3d343b5e50ea40b506f71eb06a6ff9226e1ba0c65860fe0ba60",
+      "triangles": 11720,
+      "bytes": 643244,
+      "sha256": "17eeef4e8742102c076090ae2cc83eae6e4d7456f8f3d33ca37fa72b44bc7f52",
+      "parts": 23
+    },
+    {
+      "filename": "nobori-lite.glb",
+      "asset": "HOBJ-006-P01",
+      "kind": "nobori",
+      "grade": "landscape",
+      "crest": "none",
+      "source_sha256": "02d79f8e1c9a4d7d111f25581e11070dea8734dd8d351572e38e7b84df879d17",
+      "triangles": 2180,
+      "bytes": 54672,
+      "sha256": "02d79f8e1c9a4d7d111f25581e11070dea8734dd8d351572e38e7b84df879d17",
+      "parts": 22
+    },
+    {
+      "filename": "sashimono.glb",
+      "asset": "HOBJ-005-P01",
+      "kind": "sashimono",
+      "grade": "display",
+      "crest": "none",
+      "source_sha256": "10e73ec72480405497c8941e2b8d561f564dc04c279ea1682f762d9a2f666ea5",
+      "triangles": 6868,
+      "bytes": 264224,
+      "sha256": "98ae128d113494ca999d094cbea5262bd748dd16f174f51d0d020b4a0f3f10b3",
+      "parts": 22
+    },
+    {
+      "filename": "sashimono-hojo.glb",
+      "asset": "HOBJ-005-P01",
+      "kind": "sashimono",
+      "grade": "display",
+      "crest": "hojo",
+      "source_sha256": "10e73ec72480405497c8941e2b8d561f564dc04c279ea1682f762d9a2f666ea5",
+      "triangles": 7318,
+      "bytes": 296004,
+      "sha256": "931759c39d42ff14ecc515dc46b49a009e81a3b8e25219c23a4f793d1c1fd3b7",
+      "parts": 23
+    },
+    {
+      "filename": "sashimono-toyotomi.glb",
+      "asset": "HOBJ-005-P01",
+      "kind": "sashimono",
+      "grade": "display",
+      "crest": "toyotomi",
+      "source_sha256": "10e73ec72480405497c8941e2b8d561f564dc04c279ea1682f762d9a2f666ea5",
+      "triangles": 11720,
+      "bytes": 643416,
+      "sha256": "66ea2c055e0fb4e27db0984a1e400de70ac0c028bd3fead21317e184ff50d18f",
+      "parts": 23
+    },
+    {
+      "filename": "sashimono-lite.glb",
+      "asset": "HOBJ-005-P01",
+      "kind": "sashimono",
+      "grade": "landscape",
+      "crest": "none",
+      "source_sha256": "d3cac2498c4757602cc487f30820040db66d6b012c4633e300c392282b4b5323",
+      "triangles": 2180,
+      "bytes": 54828,
+      "sha256": "d3cac2498c4757602cc487f30820040db66d6b012c4633e300c392282b4b5323",
+      "parts": 22
+    }
+  ]
+}

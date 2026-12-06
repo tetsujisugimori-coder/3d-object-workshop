@@ -9,7 +9,7 @@ const temp=mkdtempSync(join(tmpdir(),'sengoku-'));
 try{
 const bundle=join(temp,'viewer.js');
 execFileSync(bundler,[join(base,'viewer.mjs'),'--bundle','--format=esm','--minify','--alias:three='+join(base,'../vendor/build/three.module.js'),'--alias:three/addons='+join(base,'../vendor/addons'),'--outfile='+bundle]);
-const uris=Object.fromEntries(['nobori.glb','sashimono.glb','plain.jpg','crest.jpg','rear.jpg','detail.jpg','exploded.jpg'].map(f=>[f,'data:'+(f.endsWith('.glb')?'model/gltf-binary':'image/jpeg')+';base64,'+readFileSync(join(base,'media',f)).toString('base64')]));
+const uris=Object.fromEntries(['nobori.glb','nobori-hojo.glb','nobori-toyotomi.glb','sashimono.glb','sashimono-hojo.glb','sashimono-toyotomi.glb','plain.jpg','crest.jpg','rear.jpg','detail.jpg','exploded.jpg'].map(f=>[f,'data:'+(f.endsWith('.glb')?'model/gltf-binary':'image/jpeg')+';base64,'+readFileSync(join(base,'media',f)).toString('base64')]));
 const html=readFileSync(join(base,'index.html'),'utf8')
 .replace(/<script type="importmap">[^<]+<\/script>/,'')
 .replace('<script type="module" src="./viewer.mjs"></script>',()=>'<script>globalThis.sengokuInline='+JSON.stringify(uris)+'</script><script type="module">'+readFileSync(bundle,'utf8').replace(/<\/script/gi,'<\\/script')+'</script>')

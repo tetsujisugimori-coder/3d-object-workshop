@@ -17,13 +17,14 @@ const box=new T.Box3(),target=new T.Vector3();
 function render(){if(ready)r.render(sc,c);}
 function refresh(reset=false){
  const type=glyph.value;
- for(const [key,g] of models){
-  g.visible=id==='pair'||id===key;g.position.set(id==='pair'?(key==='nobori'?-0.58:.69):0,id==='pair'&&key==='sashimono'?.67:0,0);
+ for(const [n,g] of models){
+  const [key,style]=n.split(':');
   const mark=type==='comparison'?(key==='nobori'?'hojo':'toyotomi'):type;
+  g.visible=(id==='pair'||id===key)&&style===mark;
+  g.position.set(id==='pair'?(key==='nobori'?-0.58:.69):0,id==='pair'&&key==='sashimono'?.67:0,0);
   g.traverse(obj=>{
    if(!obj.isMesh||obj.userData.stand)return;
    if(!obj.userData.orig)obj.userData.orig=obj.position.clone();
-   obj.visible=!obj.name.includes('_mark_')||obj.name.endsWith('_'+mark);
    obj.position.copy(obj.userData.orig);
    if(explode)obj.position.x+=obj.name.includes('_tie_')?.25:/_cloth|_hem_|_mark_/.test(obj.name)?.49:0;
    if(obj.morphTargetInfluences)obj.morphTargetInfluences.fill(0);
@@ -41,7 +42,7 @@ function refresh(reset=false){
   c.position.copy(target).add(new T.Vector3(...dirs[view]).normalize().multiplyScalar(7));o.target.copy(target);o.update();
  }
  render();status.textContent='3D参考模型を表示中。正面・背面・側面を切り替え、ドラッグで回転できます。';
- window.sengoku={state:'ready',id,view,glyph:type,wind:+wind.value,explode,camera:c.position.toArray(),calls:r.info.render.calls};
+ window.sengoku={state:'ready',id,view,glyph:type,wind:+wind.value,explode,camera:c.position.toArray(),calls:r.info.render.calls,assets:[...models].filter(([,g])=>g.visible).map(([n])=>n)};
 }
 for(const b of document.querySelectorAll('[data-model]'))b.onclick=()=>{id=b.dataset.model;refresh(true);};
 for(const b of document.querySelectorAll('[data-view]'))b.onclick=()=>{view=b.dataset.view;refresh(true);};
@@ -50,14 +51,16 @@ try {
  r=new T.WebGLRenderer({antialias:true});r.setPixelRatio(Math.min(2,window.devicePixelRatio||1));r.toneMapping=T.ACESFilmicToneMapping;
  c=new T.OrthographicCamera(-2,2,2,-2,.05,60);o=new OrbitControls(c,r.domElement);o.enablePan=false;o.minZoom=.7;o.maxZoom=5;o.addEventListener('change',render);
  const l=new GLTFLoader();
- for(const id of ['nobori','sashimono']){
-  const g=(await l.loadAsync(uri(id+'.glb'))).scene,b=new T.Box3().setFromObject(g);
-  if(g.children.length!==24||Math.abs(b.max.y-(id==='nobori'?2.81:1.16))>.0004||!g.children.some(o=>o.morphTargetInfluences?.length===2))throw new Error('模型契約不一致');
+ const variants=['nobori','sashimono'].flatMap(id=>['none','hojo','toyotomi'].map(style=>({id,style})));
+ await Promise.all(variants.map(async({id,style})=>{
+  const g=(await l.loadAsync(uri(id+(style==='none'?'':'-'+style)+'.glb'))).scene,b=new T.Box3().setFromObject(g);
+  const marks=g.children.filter(o=>o.name.includes('_mark_')).map(o=>o.name);
+  if(g.children.length!==(style==='none'?22:23)||(style==='none'?marks.length!==0:marks.length!==1||marks[0]!==id+'_mark_'+style)||Math.abs(b.max.y-(id==='nobori'?2.81:1.16))>.0004||!g.children.some(o=>o.morphTargetInfluences?.length===2))throw new Error('模型契約不一致');
   // Clearly modern exhibit stand; absent in all GLB and Blender authoring masters.
   const stand=new T.Mesh(new T.CylinderGeometry(.14,.16,.045,32),new T.MeshStandardMaterial({color:0x4f5c59,roughness:.8}));
   stand.userData.stand=true;stand.position.y=id==='nobori'?.0225:-.3025;g.add(stand);
-  models.set(id,g);sc.add(g);
- }
+  models.set(id+':'+style,g);sc.add(g);
+ }));
  r.domElement.setAttribute('aria-label','戦国の旗の参考3D模型');stage.append(r.domElement);
  ready=true;poster.hidden=true;const fit=()=>{r.setSize(stage.clientWidth,stage.clientHeight);refresh(true);};new ResizeObserver(fit).observe(stage);fit();
 }catch(err){r?.dispose();status.textContent='3D非対応か模型を読み込めないため、実制作画像を表示しています。';window.sengoku={state:'fallback',error:String(err)};}

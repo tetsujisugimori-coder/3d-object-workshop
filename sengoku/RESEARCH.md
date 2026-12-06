@@ -15,18 +15,19 @@ Issue #9（親 #7、生活用品 #8 は待機）。錦の御旗 #11 とは別時
 |HOBJ-006-P01|700×1760 mm|0～2810 mm|地表と主竿軸の交点|
 |HOBJ-005-P01|340×850 mm|−280～1160 mm|人物背面の装着基準点。展示の台差とは別|
 CAD正本ではなく Blender 編集正本。メートル、Blender Z-up、GLB Y-up、正面は GLB +Z。横竿・主竿・節・上辺4/脇4の取付布・縁・本布・紋を編集可能。再寸法変更は make.py の P を編集して再出力。衣服や鎧との固定ではなく、装着原点だけを定義。
-鑑賞GLBは各24メッシュ。インポート後、`*_mark_hojo` と `*_mark_toyotomi` は選択表示（一方のみまたは両方非表示）。鑑賞GLBを汎用ビューアーでそのまま開くと両紋表示になるため、既定で無紋・静的・22メッシュの `-lite.glb` を景観配置用とする。展示土台は配信GLBに含めない。無風・微風・強風の形状切替は教育展示の視覚表現であり、物理演算や連続アニメーションではない。
+鑑賞GLBは無紋22部材、紋付き23部材。無紋、三鱗、五七桐を別のファイルに分離し、紋付きファイルにはその紋だけを含む。旧 #13 固定版の各24部材GLBは履歴と原証拠に保持し、公開・正式供給の対象外とする。exclusive.py は不要な紋ノード・メッシュ・専用accessor・binary領域を物理的に除外し、共通形状、材質、位置、形態キーのデータを再利用する。景観用 -lite.glb は既存供給候補をバイト単位で確認してそのまま追加。無紋・静的・22部材／2,180三角形のみ。家紋付き景観GLBや実装着を意味しない。展示土台は配信GLBに含めない。無風・微風・強風は教育展示用の形状切替で、物理演算や連続風ではない。
 制作データ・手続き生成形状と画像は新規。Three.jsは既存の工房vendorを使用。参照図版の転載なし。保存・公開・供給は個別に承認を確認する。
 
 ## 再生成・確認
 ```sh
-blender -b -t 6 -P sengoku/make.py -- /absolute/path/to/output
-python3 sengoku/check.py /absolute/path/to/output
-cp /absolute/path/to/output/{nobori.glb,sashimono.glb,plain.jpg,crest.jpg,rear.jpg,detail.jpg,exploded.jpg} sengoku/media/
-node sengoku/standalone.mjs /absolute/path/to/esbuild /absolute/path/to/Sengoku-Flags-Study.html
+# 元の混在GLBは旧 #13 の固定版、軽量GLBは照合済みの編集保全ZIPを使用。
+python3 sengoku/exclusive.py /path/to/pr13/sengoku/media /path/to/editing-archive-assets sengoku/media
+python3 sengoku/check.py sengoku/media /path/to/pr13/sengoku/media
+(cd sengoku && sha256sum -c PUBLISHED.sha256)
+node sengoku/standalone.mjs /absolute/path/to/esbuild /absolute/path/to/Sengoku-Flags-Exclusive.html
 node scripts/build.mjs /absolute/path/to/site
 ```
 単一HTMLは追加通信・サーバー・ZIP展開不要。画像モードでは自由回転と風切替は利用できない。動的切替・故障対照は browser.cjs。Work Cloudで制作・試験。iPhone実機は未確認。正式CIと供給は未実施。手続きと機材を確定後に正式審査する。
 
 ## 先行供給票（未供給）
-用途は歴史景観・展示比較。HOBJ-006-P01 は地表原点、HOBJ-005-P01 は人物背面ローカル原点。任意寸法の変更は別版として記録する。景観用の軽量GLBは無紋・固定形状。山中城との座標合わせ、設置位置・服飾上の取り合わせ・史実適合・ライセンスの最終指定は未審査。編集正本と軽量GLBは所有者保全用の成果物に別置き。紋・色の採用や実際の配置をこの票では許可しない。
+用途は歴史景観・展示比較。HOBJ-006-P01 は地表原点、HOBJ-005-P01 は人物背面ローカル原点。任意寸法の変更は別版として記録する。景観用の軽量GLBは無紋・固定形状。山中城との座標合わせ、設置位置・服飾上の取り合わせ・史実適合・ライセンスの最終指定は未審査。編集正本は所有者保全用の成果物に別置き。軽量GLBは候補配信資産に同梱し、ID・版・SHA-256・三角形数・原点を media/supply-manifest.json に記録。紋・色の採用や実際の配置をこの票では許可しない。

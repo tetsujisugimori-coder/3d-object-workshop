@@ -1,28 +1,43 @@
-"""Check fixed GLB geometry/data contract without Blender or dependencies."""
-import json, struct, sys, hashlib
+"""Validate PR #13 proposed supply manifest, model exclusivity and failure controls."""
+import json,sys
 from pathlib import Path
-def parse(p):
- b=p.read_bytes(); magic,version,size=struct.unpack_from('<4sII',b)
- assert (magic,version,size)==(b'glTF',2,len(b))
- n,typ=struct.unpack_from('<I4s',b,12);assert typ==b'JSON'
- j=json.loads(b[20:20+n]);assert n+28+struct.unpack_from('<I',b,20+n)[0]==len(b)
- return b,j
+from exclusive import FIXED,STYLES,chosen,inspect,need,sha
+
+def verify(root):
+    rows=json.loads((root/"supply-manifest.json").read_text())["assets"]
+    seen=set()
+    for r in rows:
+        kind=r["kind"]; style=r["crest"]
+        need(kind in FIXED and style in STYLES and r["grade"] in ("display","landscape"),"unknown type")
+        lite=r["grade"]=="landscape"; key=(kind,"lite" if lite else style)
+        need(key not in seen and (not lite or style=="none"),"duplicate or light crest")
+        expected=kind+("-lite" if lite else "-"+style if style!="none" else "")+".glb"
+        need(r["filename"]==expected and r["asset"]==FIXED[kind][2],"asset filename or ID mismatch")
+        val=inspect((root/expected).read_bytes(),kind,style,lite)
+        need(all(val[x]==r[x] for x in val),"manifest differs")
+        need(r["source_sha256"]==FIXED[kind][1 if lite else 0],"source mismatch")
+        need(not lite or val["triangles"]==2180,"light budget")
+        print(expected, val)
+        seen.add(key)
+    need(len(seen)==8,"incomplete manifest")
+    return rows
+
 root=Path(sys.argv[1])
-for name,zmin,zmax in [('nobori',0,2.81),('sashimono',-.28,1.16)]:
- counts=[]
- for k in ['', '-lite']:
-  p=root/(name+k+'.glb');b,j=parse(p)
-  assert not j.get('images')
-  assert len(j['nodes'])==(22 if k else 24)
-  assert sum('_mark_' in n['name'] for n in j['nodes'])==(0 if k else 2)
-  assert sum('_tie_' in n['name'] for n in j['nodes'])==8
-  acc=j['accessors'];tri=sum(acc[p['indices']]['count']//3 for m in j['meshes'] for p in m['primitives']);counts.append(tri)
-  morphs=[p.get('targets',[]) for m in j['meshes'] for p in m['primitives']]
-  assert sum(bool(t) for t in morphs)==(0 if k else 11)
-  for t in morphs: assert len(t) in (0,2)
-  pole=next(n for n in j['nodes'] if n['name'].startswith(name+'_pole') and 'joint' not in n['name'])
-  a=acc[j['meshes'][pole['mesh']]['primitives'][0]['attributes']['POSITION']]
-  assert abs((max(a['max'])-min(a['min']))-(zmax-zmin))<.0001
-  assert abs(pole['translation'][1]-(zmax+zmin)/2)<.0001
-  print(p.name,len(b),tri,hashlib.sha256(b).hexdigest())
- assert counts[1]/counts[0]<.50
+rows=verify(root)
+def reject(fn,tag):
+    try:
+        fn()
+    except (ValueError,StopIteration):
+        print("rejected",tag)
+    else:
+        raise RuntimeError("negative accepted: "+tag)
+plain=(root/"nobori.glb").read_bytes()
+hojo=(root/"nobori-hojo.glb").read_bytes()
+reject(lambda:inspect(hojo,"nobori","none"),"crest in plain")
+reject(lambda:inspect(hojo,"nobori","toyotomi"),"wrong family")
+reject(lambda:inspect(plain[:-1],"nobori","none"),"truncated binary")
+reject(lambda:chosen(hojo,"none"),"different source contract")
+if len(sys.argv)>2:
+    p=(Path(sys.argv[2])/"nobori.glb").read_bytes()
+    need(sha(p)==FIXED["nobori"][0],"negative source mismatch")
+    reject(lambda:inspect(p,"nobori","hojo"),"two crests in generic viewer")
