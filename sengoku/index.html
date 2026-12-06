@@ -1,0 +1,15 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>戦国旗類・幟と背負い式旗指物</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#171d1d;color:#f5edda;font:16px/1.65 system-ui,sans-serif}header,main{max-width:1160px;margin:auto;padding:1rem 1.3rem}header small{color:#d8bd81;letter-spacing:.14em}h1{font:clamp(1.55rem,4vw,2.8rem) Georgia,serif;margin:.1rem 0}.bar{display:flex;gap:.5rem;flex-wrap:wrap;margin:.45rem 0}button,select{padding:.38rem .72rem;border:1px solid #687775;background:#293433;color:#fff;border-radius:5px;cursor:pointer;font:inherit}[aria-pressed=true]{background:#ddc48d;color:#211d14}.stage{height:clamp(360px,62vh,740px);position:relative;background:#303a38;overflow:hidden;border:1px solid #5f6b63}.stage img{position:absolute;width:100%;height:100%;object-fit:contain}.stage canvas{display:block;width:100%;height:100%;touch-action:none}a{color:#e6ca88}aside{border-left:3px solid #c2a470;padding-left:.75rem}figure{margin:1rem 0}figure img{max-width:100%;max-height:50vh}summary{cursor:pointer}</style>
+<header><a href="../" id="workshop">3D造形工房</a><br><small>HISTORICAL OBJECTS / SENGOKU STUDY 01</small><h1>幟と背負い式旗指物</h1>戦国旗類の組み替え模型。現存品の複製ではありません。</header>
+<main><div class="bar" aria-label="模型"><button data-model="pair">2種比較</button><button data-model="nobori">幟</button><button data-model="sashimono">背負い式</button></div>
+<div class="bar"><label>紋 <select id="glyph"><option value="none">無紋</option><option value="comparison">三鱗（幟）／五七桐（背負い式）</option><option value="hojo">三鱗（参考）</option><option value="toyotomi">五七桐（参考）</option></select></label>
+<label>布の演出 <select id="wind"><option value="0">無風</option><option value="1">微風</option><option value="2">強風</option></select></label></div>
+<div class="bar" aria-label="視点"><button data-view="angle">斜め</button><button data-view="front">正面</button><button data-view="rear">背面</button><button data-view="side">側面</button><button id="explode">部品分解</button></div>
+<div class="stage" id="stage"><img id="poster" alt="Blenderで撮影した2種の旗" src="./media/plain.jpg"></div><p id="status" role="status">3Dを準備しています。3D非対応時は実制作画像を表示します。</p>
+<aside><b>根拠と推定：</b>旗指物・幟の形式、三鱗・五七桐の比較資料は確認済み。1590年山中城でのこの旗の使用、配色・旗寸法・取付方法は未確認です。土台は観賞用の演出。風は頂点の静的形状の切替で、実布の物理計算ではありません。</aside>
+<details><summary>背面・取付・分解の実制作画像を見る</summary><figure><img alt="紋を付けた比較" data-photo="crest" loading="lazy"><figcaption>三鱗と五七桐の組み替え例</figcaption></figure><figure><img alt="紋のある旗の背面" data-photo="rear" loading="lazy"><figcaption>同じ比較の背面</figcaption></figure><figure><img alt="布と横竿の接続" data-photo="detail" loading="lazy"><figcaption>布・横竿・取付部</figcaption></figure><figure><img alt="幟の分解図" data-photo="exploded" loading="lazy"><figcaption>幟の分離確認（撮影用の配置）</figcaption></figure></details>
+<details><summary>参考資料</summary><p>東京国立博物館 F-20138-4（安土桃山〜江戸期の四半旗）、神奈川県立歴史博物館（江戸期の三鱗紋旗指物）、大阪歴史博物館（豊臣期の五七桐文飾瓦）。図版は転載していません。</p></details>
+</main>
+<script type="importmap">{"imports":{"three":"../vendor/build/three.module.js","three/addons/":"../vendor/addons/"}}</script><script type="module" src="./viewer.mjs"></script>
+</html>
