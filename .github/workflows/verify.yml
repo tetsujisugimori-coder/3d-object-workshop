@@ -1,4 +1,4 @@
-name: Stage 1 展示検証
+name: 工房共通検証
 on:
   pull_request:
     types: [opened, synchronize, reopened]
@@ -16,23 +16,57 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
           persist-credentials: false
+      - name: チェックアウト直後の実体
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p evidence
+          {
+            printf 'HEAD=%s\ntree=%s\nref=%s\nworkflow=%s\nworkflow_sha=%s\nrun_id=%s\nattempt=%s\n' \
+              "$(git rev-parse HEAD)" "$(git rev-parse 'HEAD^{tree}')" "$GITHUB_REF" "$GITHUB_WORKFLOW_REF" \
+              "$GITHUB_WORKFLOW_SHA" "$GITHUB_RUN_ID" "$GITHUB_RUN_ATTEMPT"
+            test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+            uname -srmo
+            grep -E '^(NAME|VERSION_ID)=' /etc/os-release
+          } | tee evidence/identity.log
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 24.22.3
-      - name: 固定版・データ契約・ビルド
+      - name: 単体・固定資産コンテナ・本番配信バイト
+        id: static
         shell: bash
         run: |
-          mkdir -p evidence
-          { git rev-parse HEAD 'HEAD^{tree}'; node --version; } | tee evidence/identity.log
-          node --test scripts/catalog.test.mjs scripts/andon.test.mjs | tee evidence/catalog.log
+          set -euo pipefail
+          node --version | tee evidence/node.log
+          node --test scripts/*.test.mjs | tee evidence/catalog.log
+          if [ -f nishiki/check.mjs ]; then node --test nishiki/check.mjs | tee evidence/nishiki.log; fi
           node scripts/build.mjs /tmp/workshop-pages/workshop
-      - name: 二つの実ブラウザー
+          node scripts/exhibit-contract.mjs . /tmp/workshop-pages/workshop > evidence/release.json
+      - name: 固定ブラウザーと単一HTML生成
+        id: browsers
         shell: bash
         run: |
-          EVIDENCE="$PWD/evidence"
-          npm install --no-audit --no-fund --prefix /tmp/ws-pw playwright@1.56.1
+          set -euo pipefail
+          npm install --no-audit --no-fund --prefix /tmp/ws-pw playwright@1.56.1 esbuild@0.25.12
           /tmp/ws-pw/node_modules/.bin/playwright install --with-deps chromium webkit
+          mkdir -p /tmp/workshop-offline
+          for exhibit in nishiki sengoku; do
+            if [ -f "$exhibit/standalone.mjs" ]; then
+              node "$exhibit/standalone.mjs" /tmp/ws-pw/node_modules/.bin/esbuild "/tmp/workshop-offline/$exhibit.html"
+              if [ -f scripts/audit-offline-viewer.mjs ]; then
+                node scripts/audit-offline-viewer.mjs "/tmp/workshop-offline/$exhibit.html" > "evidence/$exhibit-offline-static.json"
+              fi
+            fi
+          done
+          (cd /tmp/workshop-offline; shopt -s nullglob; for f in *.html; do sha256sum "$f"; done) > evidence/offline-sha256.txt
+      - name: ChromiumとWebKitの共通検証・作品別既存回帰
+        shell: bash
+        run: |
+          set -euo pipefail
+          EVIDENCE="$PWD/evidence"
           export PLAYWRIGHT_MODULE=/tmp/ws-pw/node_modules/playwright
+          export WORKSHOP_MANIFEST="$EVIDENCE/release.json"
+          export WORKSHOP_OFFLINE=/tmp/workshop-offline
           python3 -m http.server --bind 127.0.0.1 --directory /tmp/workshop-pages 8784 > "$EVIDENCE/server.log" 2>&1 &
           server=$!
           trap 'kill "$server" || true' EXIT
@@ -40,10 +74,22 @@ jobs:
             if curl -fsS http://127.0.0.1:8784/workshop/ >/dev/null; then break; fi
             sleep 1
           done
-          node scripts/browser-smoke.cjs http://127.0.0.1:8784/workshop/ chromium evidence/chromium | tee evidence/chromium.log
-          node scripts/andon-browser.cjs http://127.0.0.1:8784/workshop/ chromium evidence/chromium-andon | tee evidence/chromium-andon.log
-          node scripts/browser-smoke.cjs http://127.0.0.1:8784/workshop/ webkit evidence/webkit | tee evidence/webkit.log
-          node scripts/andon-browser.cjs http://127.0.0.1:8784/workshop/ webkit evidence/webkit-andon | tee evidence/webkit-andon.log
+          base=http://127.0.0.1:8784/workshop/
+          curl -fsS "$base" >/dev/null
+          status=0
+          for engine in chromium webkit; do
+            node scripts/exhibit-browser.cjs "$base" "$engine" "evidence/$engine-common" 2>&1 | tee "evidence/$engine-common.log" || status=1
+            node scripts/browser-smoke.cjs "$base" "$engine" "evidence/$engine" 2>&1 | tee "evidence/$engine.log" || status=1
+            node scripts/andon-browser.cjs "$base" "$engine" "evidence/$engine-andon" 2>&1 | tee "evidence/$engine-andon.log" || status=1
+          done
+          exit "$status"
+      - name: 追試用エビデンス目録
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -s evidence/identity.log
+          ( cd evidence; find . -type f ! -name SHA256SUMS -print0 | sort -z | xargs -0 -r sha256sum > SHA256SUMS; sha256sum --check SHA256SUMS )
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         if: always()
         with:
