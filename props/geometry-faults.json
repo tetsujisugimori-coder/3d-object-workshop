@@ -1,0 +1,62 @@
+[
+  [
+    "001",
+    "axis tilt 90deg",
+    "rejected"
+  ],
+  [
+    "001",
+    "floor penetration 30mm",
+    "rejected"
+  ],
+  [
+    "001",
+    "white/missing material",
+    "rejected"
+  ],
+  [
+    "002",
+    "axis tilt 90deg",
+    "rejected"
+  ],
+  [
+    "002",
+    "floor penetration 30mm",
+    "rejected"
+  ],
+  [
+    "002",
+    "white/missing material",
+    "rejected"
+  ],
+  [
+    "003",
+    "axis tilt 90deg",
+    "rejected"
+  ],
+  [
+    "003",
+    "floor penetration 30mm",
+    "rejected"
+  ],
+  [
+    "003",
+    "white/missing material",
+    "rejected"
+  ],
+  [
+    "004",
+    "axis tilt 90deg",
+    "rejected"
+  ],
+  [
+    "004",
+    "floor penetration 30mm",
+    "rejected"
+  ],
+  [
+    "004",
+    "white/missing material",
+    "rejected"
+  ]
+]

@@ -1,0 +1,50 @@
+[
+  [
+    "chromium",
+    "141.0.7390.0",
+    1280,
+    "PASS",
+    "four models both LOD, explode, views, offline without HTTP"
+  ],
+  [
+    "chromium",
+    "141.0.7390.0",
+    390,
+    "PASS",
+    "four models both LOD, explode, views, offline without HTTP"
+  ],
+  [
+    "chromium",
+    "disabled WebGL",
+    "PASS"
+  ],
+  [
+    "chromium",
+    "same-size corrupt GLB",
+    "PASS"
+  ],
+  [
+    "webkit",
+    "26.0",
+    1280,
+    "PASS",
+    "four models both LOD, explode, views, offline without HTTP"
+  ],
+  [
+    "webkit",
+    "26.0",
+    390,
+    "PASS",
+    "four models both LOD, explode, views, offline without HTTP"
+  ],
+  [
+    "webkit",
+    "disabled WebGL",
+    "PASS"
+  ],
+  [
+    "webkit",
+    "same-size corrupt GLB",
+    "PASS"
+  ]
+]
