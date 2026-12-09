@@ -1,0 +1,71 @@
+{
+  "browserChannel": "chrome",
+  "browserVersion": "158.0.8127.108",
+  "url": "http://127.0.0.1:8793/research/antigravity-phase1/viewer/",
+  "viewports": {
+    "pc": {
+      "width": 1280,
+      "height": 850,
+      "scrollWidth": 1280,
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "pass": true
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "pass": true
+    }
+  },
+  "fallbacks": {
+    "missing-404": {
+      "status": "error",
+      "fallbackImageVisible": true,
+      "pass": true
+    },
+    "corrupt-glb": {
+      "status": "error",
+      "fallbackImageVisible": true,
+      "pass": true
+    }
+  },
+  "modelsTested": [
+    {
+      "id": "ANT-crate",
+      "lastVariant": "v1",
+      "calls": 14,
+      "triangles": 192
+    },
+    {
+      "id": "ANT-yumi-nuriyumi",
+      "lastVariant": "v1",
+      "calls": 4,
+      "triangles": 144
+    },
+    {
+      "id": "ANT-yumi-shigetou",
+      "lastVariant": "v1",
+      "calls": 4,
+      "triangles": 144
+    },
+    {
+      "id": "ANT-armor-commander",
+      "lastVariant": "v1",
+      "calls": 54,
+      "triangles": 3824
+    },
+    {
+      "id": "ANT-armor-ashigaru",
+      "lastVariant": "v1",
+      "calls": 27,
+      "triangles": 1716
+    },
+    {
+      "id": "ANT-matchlock",
+      "lastVariant": "v1",
+      "calls": 10,
+      "triangles": 640
+    }
+  ]
+}

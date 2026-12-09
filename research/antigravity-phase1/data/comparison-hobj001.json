@@ -1,0 +1,151 @@
+{
+  "comparisonSubject": "戦国期物資保管用木箱（450x300x250 mm）同一条件比較",
+  "existing_HOBJ001_display": {
+    "file": "HOBJ-001-display.glb",
+    "bytes": 72452,
+    "sha256": "bec8d653ac7a8de7ed093f385b99cc99910357667f58b3d914a34f206e508e01",
+    "vertices": 1736,
+    "triangles": 1440,
+    "materials": 5,
+    "images": 0,
+    "normalsValid": true,
+    "selfContained": true,
+    "boundsMinM": [
+      -0.225,
+      0.0,
+      -0.15
+    ],
+    "boundsMaxM": [
+      0.225,
+      0.25,
+      0.15
+    ],
+    "extentsM": [
+      0.45,
+      0.25,
+      0.3
+    ],
+    "groups": {
+      "box": 16
+    }
+  },
+  "existing_HOBJ001_light": {
+    "file": "HOBJ-001-light.glb",
+    "bytes": 61076,
+    "sha256": "153fff9ad96c011f9ab06d44930762402b34690c4035e4055475e8f9fb6288b5",
+    "vertices": 1496,
+    "triangles": 1296,
+    "materials": 4,
+    "images": 0,
+    "normalsValid": true,
+    "selfContained": true,
+    "boundsMinM": [
+      -0.225,
+      0.0,
+      -0.15
+    ],
+    "boundsMaxM": [
+      0.225,
+      0.25,
+      0.15
+    ],
+    "extentsM": [
+      0.45,
+      0.25,
+      0.3
+    ],
+    "groups": {
+      "box": 12
+    }
+  },
+  "antigravity_v1": {
+    "file": "ANT-crate-v1.glb",
+    "bytes": 569496,
+    "sha256": "800e9aec4132667beacce7c000119f3f390305177d6c45d5a8d7114829c393fb",
+    "vertices": 288,
+    "triangles": 144,
+    "materials": 2,
+    "images": 2,
+    "normalsValid": true,
+    "selfContained": true,
+    "boundsMinM": [
+      -0.225,
+      0.0,
+      -0.15
+    ],
+    "boundsMaxM": [
+      0.225,
+      0.25,
+      0.15
+    ],
+    "extentsM": [
+      0.45,
+      0.25,
+      0.3
+    ],
+    "groups": {
+      "Crate_Body": 9,
+      "Crate_Lid": 3
+    }
+  },
+  "antigravity_v2_display": {
+    "file": "ANT-crate-display.glb",
+    "bytes": 936844,
+    "sha256": "25a5adf23f447eee3cff118f29e0ada5ffb5ecb6187cb8b219cf6d497aecd9f0",
+    "vertices": 4128,
+    "triangles": 2088,
+    "materials": 4,
+    "images": 3,
+    "normalsValid": true,
+    "selfContained": true,
+    "boundsMinM": [
+      -0.225,
+      0.0,
+      -0.15
+    ],
+    "boundsMaxM": [
+      0.225,
+      0.2505,
+      0.15
+    ],
+    "extentsM": [
+      0.45,
+      0.2505,
+      0.3
+    ],
+    "groups": {
+      "Crate_Body": 13,
+      "Crate_Lid": 9
+    }
+  },
+  "antigravity_v2_light": {
+    "file": "ANT-crate-light.glb",
+    "bytes": 109656,
+    "sha256": "1cbf944a94870385ade881150c23ebce87532a5ff5dfe811ef2e411fad94d14f",
+    "vertices": 2916,
+    "triangles": 972,
+    "materials": 3,
+    "images": 0,
+    "normalsValid": true,
+    "selfContained": true,
+    "boundsMinM": [
+      -0.225,
+      0.0,
+      -0.15
+    ],
+    "boundsMaxM": [
+      0.225,
+      0.25,
+      0.15
+    ],
+    "extentsM": [
+      0.45,
+      0.25,
+      0.3
+    ],
+    "groups": {
+      "Crate_Body": 13,
+      "Crate_Lid": 5
+    }
+  }
+}

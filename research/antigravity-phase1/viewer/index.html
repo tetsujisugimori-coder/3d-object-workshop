@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>3D造形工房｜Antigravity第1次 歴史的物品 比較展示室</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+<script type="importmap">
+{
+  "imports": {
+    "three": "../../../vendor/build/three.module.js",
+    "three/addons/": "../../../vendor/addons/"
+  }
+}
+</script>
+<script type="module" src="./exhibit.mjs"></script>
+</head>
+<body>
+<a class="skip" href="#main">本文へ</a>
+<header class="mast">
+  <div class="brand">
+    <span class="glyph" aria-hidden="true">◆</span>
+    <div>
+      <strong>3D造形工房｜Antigravity第1次 研究展示室</strong>
+      <small>HISTORICAL ARTIFACT &amp; AI 3D CAPABILITY COMPARISON</small>
+    </div>
+  </div>
+  <nav aria-label="ページ切替">
+    <a href="../../../index.html">工房ホーム</a>
+    <a href="#exhibit-section">3D比較展示</a>
+    <a href="#yamanaka-section">山中城R7適合性</a>
+    <a href="#crate-compare-section">木箱同一条件比較</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <p class="eyebrow">PHASE 1 / BLENDER 4.3.2 + GOOGLE ANTIGRAVITY</p>
+    <h1>戦国末期（1590年前後）の歴史的物品とAI造形能力の比較研究</h1>
+    <p>木箱（比較対照）・和弓・戦国甲冑（武将／足軽）・火縄銃（非機能・外観限定CG）を、編集可能なBlender正本・高品質GLB・軽量GLB・初版v1で比較閲覧できます。すべての武具は博物館展示用の非機能シルエットであり、実用品・製造設計ではありません。</p>
+  </section>
+
+  <section id="exhibit-section" class="panel">
+    <div class="section-head">
+      <h2>1. 作品一覧と3D比較ビューアー</h2>
+      <p id="status" role="status" class="status-pill">台帳を読み込み中…</p>
+    </div>
+
+    <div id="model-cards" class="cards" role="list" aria-label="制作作品一覧"></div>
+
+    <div class="viewer-layout">
+      <div class="stage-wrap">
+        <div id="viewport" class="viewport" role="img" aria-label="3Dモデルの対話ビューアー">
+          <img id="fallback-img" hidden alt="3D読込失敗時の代替サムネイル画像">
+        </div>
+        <div class="telemetry" id="telemetry">描画呼出: - / 三角形: - / GPU: -</div>
+      </div>
+
+      <aside class="controls" aria-label="展示操作パネル">
+        <label>展示作品
+          <select id="model-select"></select>
+        </label>
+
+        <label>版・品質切替
+          <select id="variant-select">
+            <option value="display">高品質版 (v2 display + テクスチャ)</option>
+            <option value="light">軽量版 (v2 light / Web最適化)</option>
+            <option value="v1">初版 (v1 baseline / 修正前)</option>
+          </select>
+        </label>
+
+        <div class="field-group">
+          <span>視点切替</span>
+          <div class="btn-row">
+            <button type="button" data-cam="front">正面</button>
+            <button type="button" data-cam="side">側面</button>
+            <button type="button" data-cam="back">背面</button>
+            <button type="button" data-cam="oblique">斜視</button>
+          </div>
+          <div class="btn-row">
+            <button type="button" id="zoom-in">拡大 ＋</button>
+            <button type="button" id="zoom-out">縮小 −</button>
+            <button type="button" id="reset-cam">視点初期化</button>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <span>表示モード</span>
+          <div class="btn-row">
+            <button type="button" id="wireframe-btn" aria-pressed="false">ワイヤーフレーム</button>
+            <button type="button" id="explode-btn" aria-pressed="false">部品展開</button>
+          </div>
+          <label>材質表示
+            <select id="material-mode">
+              <option value="pbr">標準材質 (PBR/テクスチャ)</option>
+              <option value="clay">単色マット (形状確認)</option>
+              <option value="normals">法線カラー確認</option>
+            </select>
+          </label>
+          <label>背景切替
+            <select id="bg-mode">
+              <option value="workshop">暗緑（工房標準 #2a332b）</option>
+              <option value="gallery">明灰（図録 #d9ded8）</option>
+              <option value="night">濃紺（展示照明 #171d26）</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="field-group">
+          <label>部品別表示（甲冑・構成部位）
+            <select id="part-select">
+              <option value="ALL">全部品を表示</option>
+            </select>
+          </label>
+        </div>
+
+        <p class="hint">ドラッグで回転、ホイール/ピンチで拡大縮小。右ドラッグで平行移動できます。</p>
+      </aside>
+    </div>
+
+    <div class="tabs" role="tablist" aria-label="詳細資料タブ">
+      <button type="button" role="tab" aria-selected="true" data-tab="specs">モデル仕様</button>
+      <button type="button" role="tab" aria-selected="false" data-tab="sources">史料・推定区分</button>
+      <button type="button" role="tab" aria-selected="false" data-tab="logs">制作ログ・v1→v2改善</button>
+      <button type="button" role="tab" aria-selected="false" data-tab="qa">品質評価・確認画像</button>
+    </div>
+
+    <div id="tab-specs" class="tab-panel"></div>
+    <div id="tab-sources" class="tab-panel" hidden></div>
+    <div id="tab-logs" class="tab-panel" hidden></div>
+    <div id="tab-qa" class="tab-panel" hidden></div>
+  </section>
+
+  <section id="crate-compare-section" class="panel">
+    <h2>2. 木箱（ANT-crate）と既存工房作品（HOBJ-001）の同一条件比較</h2>
+    <p>450×300×250 mm・底面原点（minY=0）の同一仕様で比較した結果です。</p>
+    <div id="crate-compare-table"></div>
+  </section>
+
+  <section id="yamanaka-section" class="panel">
+    <h2>3. 山中城R7 施設台帳に対する試験配置・適合性評価（展示仮説）</h2>
+    <p>山中城R7の施設寸法（本丸・二ノ丸・元西櫓・岱崎出丸）に対する適合性診断です。実地盤支持・史実配置・正式供給ではありません。</p>
+    <div id="yamanaka-table"></div>
+  </section>
+</main>
+
+<footer>
+  <span>3D Object Workshop｜Antigravity Phase 1 Research</span>
+  <span>Blender 4.3.2 / Three.js / 非機能展示・正式供給未承認（Draft）</span>
+</footer>
+</body>
+</html>

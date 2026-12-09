@@ -1,0 +1,356 @@
+{
+  "ANT-crate": {
+    "id": "ANT-crate",
+    "title": "木箱（比較対照）",
+    "v1": {
+      "file": "ANT-crate-v1.glb",
+      "bytes": 569496,
+      "sha256": "800e9aec4132667beacce7c000119f3f390305177d6c45d5a8d7114829c393fb",
+      "vertices": 288,
+      "triangles": 144,
+      "materials": 2,
+      "imagesEmbedded": 2,
+      "meshNodes": 12,
+      "extentsM": [
+        0.45,
+        0.25,
+        0.3
+      ],
+      "minY_m": 0.0
+    },
+    "v2_display": {
+      "file": "ANT-crate-display.glb",
+      "bytes": 936844,
+      "sha256": "25a5adf23f447eee3cff118f29e0ada5ffb5ecb6187cb8b219cf6d497aecd9f0",
+      "vertices": 4128,
+      "triangles": 2088,
+      "materials": 4,
+      "imagesEmbedded": 3,
+      "meshNodes": 22,
+      "extentsM": [
+        0.45,
+        0.2505,
+        0.3
+      ],
+      "minY_m": 0.0
+    },
+    "v2_light": {
+      "file": "ANT-crate-light.glb",
+      "bytes": 109656,
+      "sha256": "1cbf944a94870385ade881150c23ebce87532a5ff5dfe811ef2e411fad94d14f",
+      "vertices": 2916,
+      "triangles": 972,
+      "materials": 3,
+      "imagesEmbedded": 0,
+      "meshNodes": 18,
+      "extentsM": [
+        0.45,
+        0.25,
+        0.3
+      ],
+      "minY_m": 0.0
+    },
+    "blend": {
+      "file": "ANT-crate.blend",
+      "bytes": 1490736,
+      "sha256": "fb39d1ec2ff54f0da605ba8291e5eedb0e70d4964422f6bb4fbf06dcf7e1a08a"
+    },
+    "triReductionPct": 53.4,
+    "byteReductionPct": 88.3
+  },
+  "ANT-yumi-nuriyumi": {
+    "id": "ANT-yumi-nuriyumi",
+    "title": "和弓（黒漆塗弓・共通基準）",
+    "v1": {
+      "file": "ANT-yumi-nuriyumi-v1.glb",
+      "bytes": 213440,
+      "sha256": "23bab155c56cfaf2210ebc032332cc0bfebed13dac1ba1ac7611cfe20641c53a",
+      "vertices": 108,
+      "triangles": 96,
+      "materials": 2,
+      "imagesEmbedded": 2,
+      "meshNodes": 2,
+      "extentsM": [
+        0.1967,
+        2.1609,
+        0.026
+      ],
+      "minY_m": 0.0
+    },
+    "v2_display": {
+      "file": "ANT-yumi-nuriyumi-display.glb",
+      "bytes": 803008,
+      "sha256": "f019a2244ceddb7ef11ab54b58f8bae2a26fa8630b0978a5fdf7d5c4aa985022",
+      "vertices": 1068,
+      "triangles": 784,
+      "materials": 5,
+      "imagesEmbedded": 5,
+      "meshNodes": 8,
+      "extentsM": [
+        0.295,
+        2.2144,
+        0.22
+      ],
+      "minY_m": 0.0
+    },
+    "v2_light": {
+      "file": "ANT-yumi-nuriyumi-light.glb",
+      "bytes": 29456,
+      "sha256": "4fe40145ebeba39e221e49eb5f52d0dfb83f3f7cce546d7b7d16cc7353642417",
+      "vertices": 611,
+      "triangles": 270,
+      "materials": 5,
+      "imagesEmbedded": 0,
+      "meshNodes": 8,
+      "extentsM": [
+        0.295,
+        2.2141,
+        0.22
+      ],
+      "minY_m": 0.0
+    },
+    "blend": {
+      "file": "ANT-yumi-nuriyumi.blend",
+      "bytes": 1384448,
+      "sha256": "472e98479f6a521ccee4e5e0cacb19c427588a47b51a5c6f478e44dad8421981"
+    },
+    "triReductionPct": 65.6,
+    "byteReductionPct": 96.3
+  },
+  "ANT-yumi-shigetou": {
+    "id": "ANT-yumi-shigetou",
+    "title": "和弓（重籐弓・比較候補）",
+    "v1": {
+      "file": "ANT-yumi-shigetou-v1.glb",
+      "bytes": 213440,
+      "sha256": "23bab155c56cfaf2210ebc032332cc0bfebed13dac1ba1ac7611cfe20641c53a",
+      "vertices": 108,
+      "triangles": 96,
+      "materials": 2,
+      "imagesEmbedded": 2,
+      "meshNodes": 2,
+      "extentsM": [
+        0.1967,
+        2.1609,
+        0.026
+      ],
+      "minY_m": 0.0
+    },
+    "v2_display": {
+      "file": "ANT-yumi-shigetou-display.glb",
+      "bytes": 832584,
+      "sha256": "c2c1046bec0465d4a1923bb654bca0f7d7e70fe0c2b5a9f07cf7d4ebc04fba0d",
+      "vertices": 1708,
+      "triangles": 1304,
+      "materials": 5,
+      "imagesEmbedded": 5,
+      "meshNodes": 18,
+      "extentsM": [
+        0.295,
+        2.2144,
+        0.22
+      ],
+      "minY_m": 0.0
+    },
+    "v2_light": {
+      "file": "ANT-yumi-shigetou-light.glb",
+      "bytes": 45620,
+      "sha256": "2784bec45402c0aeca8aae433b62059119cc558c8996bf0281d3244be9955880",
+      "vertices": 851,
+      "triangles": 390,
+      "materials": 5,
+      "imagesEmbedded": 0,
+      "meshNodes": 18,
+      "extentsM": [
+        0.295,
+        2.2141,
+        0.22
+      ],
+      "minY_m": 0.0
+    },
+    "blend": {
+      "file": "ANT-yumi-shigetou.blend",
+      "bytes": 1451888,
+      "sha256": "0b5065c417888d5f0d9364802ef37b2705e796858528414a76510aecfe07f9e8"
+    },
+    "triReductionPct": 70.1,
+    "byteReductionPct": 94.5
+  },
+  "ANT-armor-commander": {
+    "id": "ANT-armor-commander",
+    "title": "戦国甲冑（武将用当世具足）",
+    "v1": {
+      "file": "ANT-armor-commander-v1.glb",
+      "bytes": 1413572,
+      "sha256": "eabcb749c56426cbf0245ace235916a06247fd9eae56cef45af908bb707e245c",
+      "vertices": 4356,
+      "triangles": 3776,
+      "materials": 5,
+      "imagesEmbedded": 8,
+      "meshNodes": 52,
+      "extentsM": [
+        0.6001,
+        1.652,
+        0.36
+      ],
+      "minY_m": 0.0
+    },
+    "v2_display": {
+      "file": "ANT-armor-commander-display.glb",
+      "bytes": 1704464,
+      "sha256": "a8e2d30126b383ca590248cc310f780d3c219ded698d1e7ea8fd0d7d33b39239",
+      "vertices": 9960,
+      "triangles": 8148,
+      "materials": 6,
+      "imagesEmbedded": 10,
+      "meshNodes": 91,
+      "extentsM": [
+        0.6001,
+        1.652,
+        0.3758
+      ],
+      "minY_m": 0.0
+    },
+    "v2_light": {
+      "file": "ANT-armor-commander-light.glb",
+      "bytes": 196212,
+      "sha256": "1d77eeeb74c3ebf7c29cd33298147cb796454bb731535e3290b94136da2177de",
+      "vertices": 4022,
+      "triangles": 2468,
+      "materials": 6,
+      "imagesEmbedded": 0,
+      "meshNodes": 69,
+      "extentsM": [
+        0.6044,
+        1.6521,
+        0.3593
+      ],
+      "minY_m": 0.00053
+    },
+    "blend": {
+      "file": "ANT-armor-commander.blend",
+      "bytes": 2640332,
+      "sha256": "2d3cf052be24b8405f31b069931dbfc54348f8feb1921481d745a26883ea94da"
+    },
+    "triReductionPct": 69.7,
+    "byteReductionPct": 88.5
+  },
+  "ANT-armor-ashigaru": {
+    "id": "ANT-armor-ashigaru",
+    "title": "戦国甲冑（足軽用御貸具足）",
+    "v1": {
+      "file": "ANT-armor-ashigaru-v1.glb",
+      "bytes": 1049648,
+      "sha256": "a1d44650372d3d99e6047b755a085e0cf61d8b1f511daeff3f3ad232aa5683c1",
+      "vertices": 2052,
+      "triangles": 1668,
+      "materials": 4,
+      "imagesEmbedded": 6,
+      "meshNodes": 25,
+      "extentsM": [
+        0.6001,
+        1.6,
+        0.38
+      ],
+      "minY_m": 0.0
+    },
+    "v2_display": {
+      "file": "ANT-armor-ashigaru-display.glb",
+      "bytes": 1106704,
+      "sha256": "a113c68790fef80cb52d25ec8b8d9672a0bfa20a798956306bc533db17f6b7a4",
+      "vertices": 3496,
+      "triangles": 2896,
+      "materials": 4,
+      "imagesEmbedded": 6,
+      "meshNodes": 32,
+      "extentsM": [
+        0.6001,
+        1.6,
+        0.4056
+      ],
+      "minY_m": 0.0
+    },
+    "v2_light": {
+      "file": "ANT-armor-ashigaru-light.glb",
+      "bytes": 92920,
+      "sha256": "f377bf5f4ff36f80cac031c16cee44e341f7f50f591315c0fc2ca257e778b2d9",
+      "vertices": 1849,
+      "triangles": 1108,
+      "materials": 4,
+      "imagesEmbedded": 0,
+      "meshNodes": 32,
+      "extentsM": [
+        0.6044,
+        1.5995,
+        0.4042
+      ],
+      "minY_m": 0.00053
+    },
+    "blend": {
+      "file": "ANT-armor-ashigaru.blend",
+      "bytes": 2046532,
+      "sha256": "a3a45cb76f709b9bd4cc906f866f4c76347be7f77883a9e3d0ba9fda1efc54e4"
+    },
+    "triReductionPct": 61.7,
+    "byteReductionPct": 91.6
+  },
+  "ANT-matchlock": {
+    "id": "ANT-matchlock",
+    "title": "火縄銃（非機能・外観限定展示CG）",
+    "v1": {
+      "file": "ANT-matchlock-v1.glb",
+      "bytes": 882660,
+      "sha256": "0b988cc62ba15d5015e52c0539a4c2854e8a1d734266ec1769953fdef06cd40a",
+      "vertices": 1168,
+      "triangles": 592,
+      "materials": 4,
+      "imagesEmbedded": 6,
+      "meshNodes": 8,
+      "extentsM": [
+        1.25,
+        0.35,
+        0.16
+      ],
+      "minY_m": 0.0
+    },
+    "v2_display": {
+      "file": "ANT-matchlock-display.glb",
+      "bytes": 938792,
+      "sha256": "8cda2f7fa97c76b45b69424ac8289c36b3898e895997975d63ab8a0c7e22c5ff",
+      "vertices": 2626,
+      "triangles": 1508,
+      "materials": 4,
+      "imagesEmbedded": 6,
+      "meshNodes": 17,
+      "extentsM": [
+        1.2662,
+        0.3645,
+        0.16
+      ],
+      "minY_m": 0.0
+    },
+    "v2_light": {
+      "file": "ANT-matchlock-light.glb",
+      "bytes": 75520,
+      "sha256": "72b012879223de8f294e8771bb7ae6dd092f3e5b0906336b044aef92a383d02b",
+      "vertices": 1756,
+      "triangles": 674,
+      "materials": 4,
+      "imagesEmbedded": 0,
+      "meshNodes": 17,
+      "extentsM": [
+        1.2661,
+        0.3645,
+        0.1597
+      ],
+      "minY_m": 0.0
+    },
+    "blend": {
+      "file": "ANT-matchlock.blend",
+      "bytes": 1522568,
+      "sha256": "48fd64fb231aad9f7a0c99648569d2e508ea4b23d550f2b98b8e8db17b70aab3"
+    },
+    "triReductionPct": 55.3,
+    "byteReductionPct": 92.0
+  }
+}

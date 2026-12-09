@@ -1,0 +1,100 @@
+[
+  {
+    "file": "wood_aged_albedo.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 277257,
+    "sha256": "baa5a090b23faf5f5081022ef47c0dec58dacb9a634724ee59f9c7c375ed8325"
+  },
+  {
+    "file": "wood_aged_rough.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 265004,
+    "sha256": "0993ad03567da789180af5193698ae2440cff3004f11f0a141d1e7bff15e992d"
+  },
+  {
+    "file": "wood_stock_albedo.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 234467,
+    "sha256": "320640997a8d609887655b9d3ce1ad46be700c19e9829156dc7f1fa80971adfe"
+  },
+  {
+    "file": "wood_stock_rough.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 265726,
+    "sha256": "d4c3940963870809578c5889e61c5bc339aea80a6f657f56bba38e808822ab5a"
+  },
+  {
+    "file": "urushi_black_albedo.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 70764,
+    "sha256": "5227056f7abf84671e48424447fa083e7e2613f923fc3e422b9e5ca6f2334985"
+  },
+  {
+    "file": "urushi_black_rough.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 137357,
+    "sha256": "45f25c86e2cb4a79596c653e063023b9e47718781da1e498230d741848c7ee9c"
+  },
+  {
+    "file": "iron_patina_albedo.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 103442,
+    "sha256": "03ad3de5ebacb918ee330a1c43f789edf7e22dca728cb1b2235f1fa8c867e8ae"
+  },
+  {
+    "file": "iron_patina_rough.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 159997,
+    "sha256": "a8d1cc6e52455d7cd96cc536e2887dd9ec787345efcb965e05a526f38c183fd0"
+  },
+  {
+    "file": "odoshi_navy_albedo.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 134519,
+    "sha256": "7fcc333319f95566b6abac821b68a10795c6418621c8e93432261d49acfcd958"
+  },
+  {
+    "file": "odoshi_navy_rough.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 50520,
+    "sha256": "ce00f91e522385a31a69b20a4d8a231010be94aedc65ff995b61a7addd2dcaf6"
+  },
+  {
+    "file": "hemp_indigo_albedo.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 211507,
+    "sha256": "6ab4e554d8887504c48f75f2005395ebba3611c18bfdc2213370f7cb2310a115"
+  },
+  {
+    "file": "rattan_wrap_albedo.png",
+    "width": 256,
+    "height": 256,
+    "bytes": 38375,
+    "sha256": "189c0a9ba1fc576725502361f95aed86868d616a3aa705daf2756213e131a8a6"
+  },
+  {
+    "file": "brass_aged_albedo.png",
+    "width": 256,
+    "height": 256,
+    "bytes": 31631,
+    "sha256": "fc01c9663f6c8863b13146cf23471101372bf0c50685cbdfcba0a47fc09240c9"
+  },
+  {
+    "file": "brass_aged_rough.png",
+    "width": 256,
+    "height": 256,
+    "bytes": 30180,
+    "sha256": "f67c9c7e35ced057822029d43c30d6b4304d154fd1e979cb8e06375da080dd48"
+  }
+]
