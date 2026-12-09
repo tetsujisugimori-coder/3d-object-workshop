@@ -1,0 +1,11 @@
+<!doctype html><html lang="ja"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>山中城・生活用品研究室</title><style>
+*{box-sizing:border-box}body{margin:0;background:#eeeade;color:#21352b;font:15px/1.55 system-ui,sans-serif}header{background:#203b31;color:#faf2d9;padding:14px max(calc((100vw - 1100px)/2),13px)}h1{margin:0;font-size:clamp(22px,4vw,32px)}small{display:block;color:#ded9ae}main{max-width:1100px;margin:auto;padding:10px}.tools{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:5px}button,select{min-height:41px;border:1px solid #84966e;border-radius:5px;background:#fffaf0;color:#223b30;padding:5px 9px;font:inherit}button[aria-pressed=true]{background:#285342;color:white}#view{height:clamp(330px,60vh,720px);background:#c8d5ca}canvas{display:block;width:100%;height:100%;touch-action:none}#legend{margin:8px 0;padding:8px;border-left:3px solid #aa7735}#error{color:#762b1e}a{color:#285342}.tag{background:#aa7735;color:#fff;padding:.14em .4em;border-radius:4px}
+</style>
+<header><small>生活用品・第3次 / 3D造形工房</small><h1>炊く、貯める、運ぶ。</h1>山中城の実物復元ではなく、道具の用途・配置を考える展示です。</header>
+<main><div class=tools id=sets aria-label="展示を選ぶ"></div><div class=tools>
+<label>道具 <select id=single aria-label=単品><option value="">セットを見る</option></select></label>
+<button id=detail aria-pressed=false>軽量版</button><button id=explode aria-pressed=false>部品の展開</button><button id=home>視点を戻す</button></div>
+<div id=view aria-label="3Dモデル"></div><div id=legend role=status></div><div id=error role=alert></div>
+<p>ドラッグで回転・ホイール／ピンチで拡大。寸法は展示模型の値です。地形：国土地理院の標高データを加工。<a href="https://github.com/tetsujisugimori-coder/yamanaka-historical-terrain/pull/97">山中城R6</a> / <a href="https://www.city.mishima.shizuoka.jp/page/1301.html">三島市文化財課</a></p><p><a href="placement-phase3.json">接地の原表（JSON）</a> · <a href="heritage.html">出典と確度</a> · <a href="museum/exhibit.html">弓形・箙の鑑賞展示</a> · <a href="flags/">旗の描画研究</a> · <a href="IPHONE-TEST.md">iPhone試験票</a></p></main>
+<script type=importmap>{"imports":{"three":"./vendor/build/three.module.js","three/addons/":"./vendor/addons/"}}</script><script type=module src=scene.js></script></html>
