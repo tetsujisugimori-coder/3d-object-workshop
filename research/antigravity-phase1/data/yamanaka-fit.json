@@ -1,0 +1,241 @@
+{
+  "schema": "yamanaka-r7-compatibility-v1",
+  "r7Version": "R7-study-1",
+  "r7BaseSha": "0f521739fb55ba296b0235914c888af8df6cb314",
+  "crs": "EPSG:6676",
+  "note": "R7正式モデルや公開サイトは変更せず、R7施設台帳寸法・座標に対する適合性評価のみを実施。すべての配置は展示仮説。",
+  "scenarios": [
+    {
+      "scenarioId": "YAM-SCEN-01",
+      "name": "物資保管場所（二ノ丸・仮設蔵）",
+      "facilityId": "y7-ninomaru",
+      "assets": [
+        "ANT-crate"
+      ],
+      "placementMode": "建物床面仮設（r7-scenery.js floor y+0.47m）",
+      "historicalBasis": "三島市公式1301（西ノ丸・兵糧庫で生活遺物比較的多数）。二ノ丸での木箱実在は未確認（展示仮説）。",
+      "facilityName": "二ノ丸（北条丸）",
+      "facilityDimsM": [
+        7.5,
+        1.5,
+        4.7
+      ],
+      "eavesClearanceBudgetM": 2.43,
+      "demGroundSlopeRangeM": 0.829,
+      "totalLightTriangles": 972,
+      "totalLightBytes": 109656,
+      "assetChecks": [
+        {
+          "assetId": "ANT-crate",
+          "lightTriangles": 972,
+          "lightBytes": 109656,
+          "extentsM": [
+            0.45,
+            0.25,
+            0.3
+          ],
+          "minY_m": 0.0,
+          "eavesClearanceM": 2.18,
+          "fitsInteriorHeight": true,
+          "fitsFloorArea": true,
+          "outdoorSlopeWarning": false
+        }
+      ],
+      "adoptionStatus": "HYPOTHESIS_ONLY_NOT_SUPPLIED"
+    },
+    {
+      "scenarioId": "YAM-SCEN-02",
+      "name": "建物内部（本丸・詰所仮説空間）",
+      "facilityId": "y7-honmaru",
+      "assets": [
+        "ANT-armor-commander",
+        "ANT-yumi-nuriyumi",
+        "ANT-crate"
+      ],
+      "placementMode": "建物床面仮設（r7-scenery.js floor y+0.47m）",
+      "historicalBasis": "三島市公式1301（甲冑基本セット出土報告）。本丸建物内での武将具足展示は展示仮説。",
+      "facilityName": "本丸",
+      "facilityDimsM": [
+        11,
+        1.5,
+        8
+      ],
+      "eavesClearanceBudgetM": 3.05,
+      "demGroundSlopeRangeM": 0.3084,
+      "totalLightTriangles": 3710,
+      "totalLightBytes": 335324,
+      "assetChecks": [
+        {
+          "assetId": "ANT-armor-commander",
+          "lightTriangles": 2468,
+          "lightBytes": 196212,
+          "extentsM": [
+            0.6044,
+            1.6521,
+            0.3593
+          ],
+          "minY_m": 0.00053,
+          "eavesClearanceM": 1.398,
+          "fitsInteriorHeight": true,
+          "fitsFloorArea": true,
+          "outdoorSlopeWarning": false
+        },
+        {
+          "assetId": "ANT-yumi-nuriyumi",
+          "lightTriangles": 270,
+          "lightBytes": 29456,
+          "extentsM": [
+            0.295,
+            2.2141,
+            0.22
+          ],
+          "minY_m": 0.0,
+          "eavesClearanceM": 0.836,
+          "fitsInteriorHeight": true,
+          "fitsFloorArea": true,
+          "outdoorSlopeWarning": false
+        },
+        {
+          "assetId": "ANT-crate",
+          "lightTriangles": 972,
+          "lightBytes": 109656,
+          "extentsM": [
+            0.45,
+            0.25,
+            0.3
+          ],
+          "minY_m": 0.0,
+          "eavesClearanceM": 2.8,
+          "fitsInteriorHeight": true,
+          "fitsFloorArea": true,
+          "outdoorSlopeWarning": false
+        }
+      ],
+      "adoptionStatus": "HYPOTHESIS_ONLY_NOT_SUPPLIED"
+    },
+    {
+      "scenarioId": "YAM-SCEN-03",
+      "name": "武具保管・見張り場所（元西櫓周辺）",
+      "facilityId": "y7-motonishi-yagura",
+      "assets": [
+        "ANT-armor-ashigaru",
+        "ANT-matchlock",
+        "ANT-yumi-nuriyumi"
+      ],
+      "placementMode": "建物床面または架台仮設（展示仮説）",
+      "historicalBasis": "三島市公式1301（西櫓・出丸で武器武具出土顕著、堀底から鉄砲玉出土）。火縄銃は非機能展示CGのみ。",
+      "facilityName": "元西櫓",
+      "facilityDimsM": [
+        5,
+        1.5,
+        4.5
+      ],
+      "eavesClearanceBudgetM": 2.43,
+      "demGroundSlopeRangeM": 0.1265,
+      "totalLightTriangles": 2052,
+      "totalLightBytes": 197896,
+      "assetChecks": [
+        {
+          "assetId": "ANT-armor-ashigaru",
+          "lightTriangles": 1108,
+          "lightBytes": 92920,
+          "extentsM": [
+            0.6044,
+            1.5995,
+            0.4042
+          ],
+          "minY_m": 0.00053,
+          "eavesClearanceM": 0.831,
+          "fitsInteriorHeight": true,
+          "fitsFloorArea": true,
+          "outdoorSlopeWarning": false
+        },
+        {
+          "assetId": "ANT-matchlock",
+          "lightTriangles": 674,
+          "lightBytes": 75520,
+          "extentsM": [
+            1.2661,
+            0.3645,
+            0.1597
+          ],
+          "minY_m": 0.0,
+          "eavesClearanceM": 2.066,
+          "fitsInteriorHeight": true,
+          "fitsFloorArea": true,
+          "outdoorSlopeWarning": false
+        },
+        {
+          "assetId": "ANT-yumi-nuriyumi",
+          "lightTriangles": 270,
+          "lightBytes": 29456,
+          "extentsM": [
+            0.295,
+            2.2141,
+            0.22
+          ],
+          "minY_m": 0.0,
+          "eavesClearanceM": 0.216,
+          "fitsInteriorHeight": true,
+          "fitsFloorArea": true,
+          "outdoorSlopeWarning": false
+        }
+      ],
+      "adoptionStatus": "HYPOTHESIS_ONLY_NOT_SUPPLIED"
+    },
+    {
+      "scenarioId": "YAM-SCEN-04",
+      "name": "人物展示組合せ候補（西ノ丸・岱崎出丸）",
+      "facilityId": "y7-daizaki",
+      "assets": [
+        "ANT-armor-ashigaru",
+        "ANT-yumi-shigetou"
+      ],
+      "placementMode": "屋外参考景観（1m DEM参考標高上・傾斜未補正の要検証）",
+      "historicalBasis": "出丸での武具出土報告に基づく人物装備規模比較。重籐弓は時代外比較候補のため正式採用不可。",
+      "facilityName": "岱崎出丸",
+      "facilityDimsM": [
+        19,
+        1.6,
+        4
+      ],
+      "eavesClearanceBudgetM": null,
+      "demGroundSlopeRangeM": 0.7089,
+      "totalLightTriangles": 1498,
+      "totalLightBytes": 138540,
+      "assetChecks": [
+        {
+          "assetId": "ANT-armor-ashigaru",
+          "lightTriangles": 1108,
+          "lightBytes": 92920,
+          "extentsM": [
+            0.6044,
+            1.5995,
+            0.4042
+          ],
+          "minY_m": 0.00053,
+          "eavesClearanceM": null,
+          "fitsInteriorHeight": true,
+          "fitsFloorArea": true,
+          "outdoorSlopeWarning": true
+        },
+        {
+          "assetId": "ANT-yumi-shigetou",
+          "lightTriangles": 390,
+          "lightBytes": 45620,
+          "extentsM": [
+            0.295,
+            2.2141,
+            0.22
+          ],
+          "minY_m": 0.0,
+          "eavesClearanceM": null,
+          "fitsInteriorHeight": true,
+          "fitsFloorArea": true,
+          "outdoorSlopeWarning": true
+        }
+      ],
+      "adoptionStatus": "HYPOTHESIS_ONLY_NOT_SUPPLIED"
+    }
+  ]
+}
