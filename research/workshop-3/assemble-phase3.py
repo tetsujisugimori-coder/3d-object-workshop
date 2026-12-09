@@ -1,6 +1,6 @@
 from glb_metrics import *
 from copy import deepcopy
-o=json.loads((root/'household-data.json').read_text())
+o=json.loads((root/'household-baseline.json').read_text())
 baseline=deepcopy(o)
 for f,v in baseline['metrics'].items(): assert hashlib.sha256((root/'assets'/f).read_bytes()).hexdigest()==v['sha256']
 def asset(k,n): 
@@ -26,11 +26,13 @@ for kind in ['height','board','plinth','relocate']:
    else: h=sample(x,z)
   else:
    h=sample(x,z);level=max(h)+(0.075 if kind=='board' else 0.144 if kind=='plinth' else 0)
+  for old in ['proxyCornersMaxUndersideM','proxyCornersMaxOverlapM']:
+   if old in item:item['baseline_'+old]=item.pop(old)
   if kind in {'board','plinth'}:
    t=.075 if kind=='board' else .144
    item['support']={'x':(a[0]+b[0])/2,'z':(a[2]+b[2])/2,'width':b[0]-a[0]+.004,'depth':b[2]-a[2]+.004,'height':t}
    item['supportGroundGapM']=max(h)-min(h)
-  item.update(xyz=[x,level-a[1],z],gapM=max(0,level-min(h)),overlapM=max(0,max(h)-level),samples=len(h))
+  item.update(groundMinM=min(h),groundMaxM=max(h),xyz=[x,level-a[1],z],gapM=max(0,level-min(h)),overlapM=max(0,max(h)-level),samples=len(h))
  d['limitations']='R6現況1m DEMと模型外接範囲内81点。床・歩行・斜面の安定性は未確認。敷板・台座上面は水平だが下面の浮きは残る。場所変更は貯水桶のみ、他の配置との干渉未試験。'
  o['placements']['nino-'+kind]=d;records[kind]=d['objects']
 (root/'placement-phase3.json').write_text(json.dumps(records,ensure_ascii=False,indent=2))
