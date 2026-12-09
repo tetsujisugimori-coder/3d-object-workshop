@@ -1,0 +1,7 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>旗の遠景描画比較・隔離</title><style>*{box-sizing:border-box}body{margin:0;color:#eee8db;background:#142921;font:15px system-ui,sans-serif}main{max-width:1040px;margin:auto;padding:12px}header{padding-bottom:10px}label{display:inline-block;margin:3px}canvas{display:block;width:100%;height:clamp(300px,61vh,680px)}#view{height:clamp(300px,61vh,680px)}select,button{font:inherit;min-height:35px}pre{white-space:pre-wrap;word-break:break-word}</style>
+<script type="importmap">{"imports":{"three":"./vendor/build/three.module.js","three/addons/":"./vendor/addons/"}}</script></head><body><main>
+<header><h1>無紋旗の遠景描画比較</h1><p>形状・視野外処理・描画統計の差を比較する試験。軍勢や合戦の再現ではありません。</p>
+<label>個数 <select id="n"><option>10</option><option>100</option><option selected>500</option><option>1000</option><option>3000</option></select></label>
+<label>方式 <select id="mode"><option value="basis">通常</option><option value="instance">インスタンシング</option><option value="lod">距離別簡略</option><option value="billboard">板状表示</option></select></label>
+<label><input type="checkbox" id="culling" checked>視野外除外</label> <button id="run" disabled>測定</button></header>
+<div id="status" role="status">読み込み中</div><div id="view"></div><pre id="result" aria-live="polite"></pre></main><script type="module" src="./study.mjs"></script></body></html>
