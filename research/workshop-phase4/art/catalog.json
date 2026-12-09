@@ -9,12 +9,12 @@
     "native": {
       "name": "kamado.blend",
       "bytes": 680460,
-      "sha256": "5c32d5a806bb720b381bde7a998fcf3d9499cc9a8d209d4bdcce6f8214959ebe"
+      "sha256": "af7a4d195a0ffbfb089a142bc9f654aa79cd41839df6ec65d70534cd02d24c3d"
     },
     "display": {
       "name": "kamado.glb",
-      "bytes": 138340,
-      "sha256": "0d1ded0ac3415d7778fc224422ecc2cb2b6253dd94ef499ced09c5a7a2237ac5",
+      "bytes": 138360,
+      "sha256": "3cd7318637c5942203ca563ee0c9720cc82bf225e00450eb409c95a224bb2743",
       "triangles": 2372,
       "materials": [
         "粘土",
@@ -27,8 +27,8 @@
     },
     "light": {
       "name": "kamado-lite.glb",
-      "bytes": 96612,
-      "sha256": "f5744b7892d5c5e1dd6454385a3fb6e0baf73980f0ccbd045f02c60db2902fe0",
+      "bytes": 96632,
+      "sha256": "e0264b22f4a150b97ab92b47d90e2ac473dbf8b2408db214bea677e17418d9e5",
       "triangles": 1014,
       "materials": [
         "粘土",
