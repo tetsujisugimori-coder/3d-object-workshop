@@ -1,0 +1,9 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>山中城・生活小物の比較工房</title>
+<style>body{margin:0;background:#151a17;color:#f7efde;font:16px system-ui}main{max-width:1050px;margin:auto;padding:1rem}h1{margin:.3rem 0}p{max-width:72ch}canvas{width:100%;height:min(53vh,560px);display:block;touch-action:none}select,button{font:inherit;padding:.55rem;margin:.25rem;border:1px solid #aca78a;border-radius:.4rem}section{background:#262c24;border:1px solid #7f8264;padding:.6rem;margin:1rem 0}dl{display:grid;grid-template-columns:max-content 1fr;gap:.2rem .6rem}dd{margin:0;overflow-wrap:anywhere}</style>
+<script type="importmap">{"imports":{"three":"../../vendor/build/three.module.js","three/addons/":"../../vendor/addons/"}}</script>
+<main><h1>山中城・生活小物の比較工房</h1><p>木箱・結桶・米俵・竹籠を同じ縮尺で比較します。合成した平床上の参考試作です。山中城での設置・正式供給は未確定です。</p>
+<label>展示 <select id="model"><option value="all">4品の組立比較</option><option value="001">木箱</option><option value="002">結桶</option><option value="003">米俵</option><option value="004">竹籠</option></select></label>
+<label>モデル <select id="quality"><option value="display">詳細</option><option value="light">軽量</option></select></label>
+<button id="orbit">回転</button><button id="zoom">拡大</button><button id="home">視点を戻す</button>
+<section><div id="stage"></div><p id="status" role="status">読込中</p><dl id="notes"></dl></section>
+<p>地面の格子は 10 cm。高さは床からの値。出典・編集方針は <a style="color:#fbd398" href="../README.md">試作記録</a> を参照。ドラッグで回転、ホイール・ピンチで拡縮できます。</p></main><script type="module" src="./view.mjs"></script></html>
