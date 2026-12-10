@@ -1,0 +1,30 @@
+<!doctype html><meta charset="utf-8"><title>木箱の比較計測</title>
+<style>body{margin:0}</style>
+<script type="importmap">{"imports":{"three":"../phase3/vendor/build/three.module.js","three/addons/":"../phase3/vendor/addons/"}}</script>
+<script type="module">
+import * as T from 'three';
+import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+const raf=()=>new Promise(r=>requestAnimationFrame(r));
+const round=x=>Math.round(x*100)/100;
+window.crateBench=async(url)=>{
+ const now=performance.now.bind(performance),start=now();
+ const res=await fetch(url,{cache:'no-store'});if(!res.ok)throw new Error(String(res.status));
+ const buf=await res.arrayBuffer(),afterFetch=now();
+ const obj=(await new GLTFLoader().parseAsync(buf,'')).scene,afterDecode=now();
+ const sha=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',buf)),v=>v.toString(16).padStart(2,'0')).join('');
+ const r=new T.WebGLRenderer({antialias:false});
+ r.setSize(640,420); r.setPixelRatio(1);document.body.append(r.domElement);
+ const gl=r.getContext(), debug=gl.getExtension('WEBGL_debug_renderer_info');
+ const renderer=debug?gl.getParameter(debug.UNMASKED_RENDERER_WEBGL):null;
+ const sc=new T.Scene();
+ sc.background=new T.Color(0x7a837c);
+ const dl=new T.DirectionalLight(0xffffff,2.2);dl.position.set(2,3,4);
+ sc.add(obj,new T.HemisphereLight(0xf2ead9,0x796f66,2),dl);
+ const c=new T.PerspectiveCamera(37,640/420,.01,100);c.position.set(1.4,1.2,1.6);c.lookAt(0,.28,0);
+ await raf();const first=now();r.render(sc,c);const submitted=now();
+ // Next animation callback is a visual opportunity, not a verified scan-out.
+ await raf();const next=now();
+ if(gl.isContextLost()||gl.getError()!==gl.NO_ERROR)throw new Error('WebGL error');
+ return {url,sha,bytes:buf.byteLength,fetchMs:round(afterFetch-start),decodeMs:round(afterDecode-afterFetch),fetchAndDecodeMs:round(afterDecode-start),firstSubmitMs:round(submitted-first),fetchToFirstFrameOpportunityMs:round(next-start), calls:r.info.render.calls,triangles:r.info.render.triangles, textures:r.info.memory.textures,canv:[r.domElement.width,r.domElement.height],renderer,ua:navigator.userAgent};
+};
+</script>

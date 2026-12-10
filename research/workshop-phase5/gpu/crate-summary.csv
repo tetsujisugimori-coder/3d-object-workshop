@@ -1,0 +1,6 @@
+asset,SHA-256,bytes,calls,triangles,textures,valid_trials,median_fetchMs,median_decodeMs,median_fetchAndDecodeMs,median_firstSubmitMs,median_fetchToFirstFrameOpportunityMs
+../phase3/assets/HOBJ-001-display.glb,bec8d653ac7a8de7ed093f385b99cc99910357667f58b3d914a34f206e508e01,72452,16,1440,0,3,4.9,8.8,13.7,17,61.5
+../crate/display.glb,25a5adf23f447eee3cff118f29e0ada5ffb5ecb6187cb8b219cf6d497aecd9f0,936844,22,2088,3,3,9.2,27.3,35.5,57.2,121.2
+../crate/light.glb,1cbf944a94870385ade881150c23ebce87532a5ff5dfe811ef2e411fad94d14f,109656,18,972,0,3,3.5,8.8,12.7,11.8,47.1
+../crate/exact.glb,3fff76bb701a6e5f1d06441049394a5769e1f5b5a64dbe29d232a3e52a76ce81,39668,18,972,0,3,4,5.3,10.4,11.1,61
+../phase3/assets/HOBJ-001-light.glb,153fff9ad96c011f9ab06d44930762402b34690c4035e4055475e8f9fb6288b5,61076,12,1296,0,3,5.7,5.8,11.3,10,54.4

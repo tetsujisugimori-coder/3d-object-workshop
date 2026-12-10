@@ -1,0 +1,366 @@
+{
+  "producer": "Blender 4.3.2 / Work Cloud",
+  "scope": "self-review; 6 native loads, 12 GLB imports, 6 PNG loads; AABB and triangle count, not topology, visual quality, or industrial contact acceptance",
+  "models": {
+    "sieve": {
+      "native": {
+        "objectCount": 70,
+        "triangles": 15496,
+        "computedBoundsBlenderM": [
+          [
+            -0.215,
+            -0.215,
+            -0.0
+          ],
+          [
+            0.21499036,
+            0.215,
+            0.054
+          ]
+        ],
+        "bytes": 137368
+      },
+      "normal": {
+        "objectCount": 1,
+        "triangles": 15496,
+        "computedBoundsBlenderM": [
+          [
+            -0.215,
+            -0.215,
+            -0.0
+          ],
+          [
+            0.21499036,
+            0.215,
+            0.054
+          ]
+        ],
+        "bytes": 285820
+      },
+      "light": {
+        "objectCount": 1,
+        "triangles": 2944,
+        "computedBoundsBlenderM": [
+          [
+            -0.215,
+            -0.215,
+            0.0
+          ],
+          [
+            0.2149497,
+            0.215,
+            0.05326585
+          ]
+        ],
+        "bytes": 58140
+      },
+      "render": {
+        "imageSize": [
+          560,
+          420
+        ],
+        "bytes": 480129
+      }
+    },
+    "paddle": {
+      "native": {
+        "objectCount": 4,
+        "triangles": 424,
+        "computedBoundsBlenderM": [
+          [
+            -0.049,
+            -0.17200001,
+            -0.0
+          ],
+          [
+            0.049,
+            0.15705998,
+            0.01593969
+          ]
+        ],
+        "bytes": 91784
+      },
+      "normal": {
+        "objectCount": 1,
+        "triangles": 424,
+        "computedBoundsBlenderM": [
+          [
+            -0.049,
+            -0.17200001,
+            -0.0
+          ],
+          [
+            0.049,
+            0.15705998,
+            0.01593969
+          ]
+        ],
+        "bytes": 9756
+      },
+      "light": {
+        "objectCount": 1,
+        "triangles": 156,
+        "computedBoundsBlenderM": [
+          [
+            -0.049,
+            -0.17200001,
+            -0.0
+          ],
+          [
+            0.049,
+            0.15705998,
+            0.0147782
+          ]
+        ],
+        "bytes": 4000
+      },
+      "render": {
+        "imageSize": [
+          560,
+          420
+        ],
+        "bytes": 390745
+      }
+    },
+    "broom": {
+      "native": {
+        "objectCount": 70,
+        "triangles": 3332,
+        "computedBoundsBlenderM": [
+          [
+            -0.10984015,
+            -0.3600353,
+            -0.0
+          ],
+          [
+            0.11066025,
+            0.38421255,
+            0.03849272
+          ]
+        ],
+        "bytes": 122224
+      },
+      "normal": {
+        "objectCount": 1,
+        "triangles": 3332,
+        "computedBoundsBlenderM": [
+          [
+            -0.10984015,
+            -0.3600353,
+            -0.0
+          ],
+          [
+            0.11066025,
+            0.38421255,
+            0.03849272
+          ]
+        ],
+        "bytes": 66868
+      },
+      "light": {
+        "objectCount": 1,
+        "triangles": 1138,
+        "computedBoundsBlenderM": [
+          [
+            -0.11002882,
+            -0.36003444,
+            -0.0
+          ],
+          [
+            0.08747838,
+            0.37614521,
+            0.0381338
+          ]
+        ],
+        "bytes": 25304
+      },
+      "render": {
+        "imageSize": [
+          560,
+          420
+        ],
+        "bytes": 400471
+      }
+    },
+    "rope": {
+      "native": {
+        "objectCount": 4,
+        "triangles": 9644,
+        "computedBoundsBlenderM": [
+          [
+            -0.16917041,
+            -0.12365582,
+            -0.0
+          ],
+          [
+            0.12873317,
+            0.13390629,
+            0.01628762
+          ]
+        ],
+        "bytes": 168003
+      },
+      "normal": {
+        "objectCount": 1,
+        "triangles": 9644,
+        "computedBoundsBlenderM": [
+          [
+            -0.16917041,
+            -0.12365582,
+            -0.0
+          ],
+          [
+            0.12873317,
+            0.13390629,
+            0.01628762
+          ]
+        ],
+        "bytes": 176536
+      },
+      "light": {
+        "objectCount": 1,
+        "triangles": 1588,
+        "computedBoundsBlenderM": [
+          [
+            -0.16917041,
+            -0.12350422,
+            -0.0
+          ],
+          [
+            0.12858643,
+            0.13325711,
+            0.01534528
+          ]
+        ],
+        "bytes": 30620
+      },
+      "render": {
+        "imageSize": [
+          560,
+          420
+        ],
+        "bytes": 445373
+      }
+    },
+    "trough": {
+      "native": {
+        "objectCount": 1,
+        "triangles": 1276,
+        "computedBoundsBlenderM": [
+          [
+            -0.17131543,
+            -0.1248225,
+            0.0
+          ],
+          [
+            0.17131543,
+            0.1301775,
+            0.0654
+          ]
+        ],
+        "bytes": 103712
+      },
+      "normal": {
+        "objectCount": 1,
+        "triangles": 1276,
+        "computedBoundsBlenderM": [
+          [
+            -0.17131543,
+            -0.1248225,
+            0.0
+          ],
+          [
+            0.17131543,
+            0.1301775,
+            0.0654
+          ]
+        ],
+        "bytes": 27844
+      },
+      "light": {
+        "objectCount": 1,
+        "triangles": 556,
+        "computedBoundsBlenderM": [
+          [
+            -0.17,
+            -0.1248225,
+            0.0
+          ],
+          [
+            0.17,
+            0.1301775,
+            0.0654
+          ]
+        ],
+        "bytes": 13580
+      },
+      "render": {
+        "imageSize": [
+          560,
+          420
+        ],
+        "bytes": 405920
+      }
+    },
+    "rack": {
+      "native": {
+        "objectCount": 23,
+        "triangles": 2084,
+        "computedBoundsBlenderM": [
+          [
+            -0.19310866,
+            -0.1825,
+            0.0
+          ],
+          [
+            0.19310866,
+            0.1825,
+            0.0628
+          ]
+        ],
+        "bytes": 94472
+      },
+      "normal": {
+        "objectCount": 1,
+        "triangles": 2084,
+        "computedBoundsBlenderM": [
+          [
+            -0.19310866,
+            -0.1825,
+            0.0
+          ],
+          [
+            0.19310866,
+            0.1825,
+            0.0628
+          ]
+        ],
+        "bytes": 133452
+      },
+      "light": {
+        "objectCount": 1,
+        "triangles": 620,
+        "computedBoundsBlenderM": [
+          [
+            -0.19310866,
+            -0.1825,
+            0.0
+          ],
+          [
+            0.19310866,
+            0.1825,
+            0.0628
+          ]
+        ],
+        "bytes": 39012
+      },
+      "render": {
+        "imageSize": [
+          560,
+          420
+        ],
+        "bytes": 432275
+      }
+    }
+  }
+}
