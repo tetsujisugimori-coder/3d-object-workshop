@@ -1,0 +1,19 @@
+<!doctype html><html lang=ja><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1">
+<title>造形工房｜反復描画計測室</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#16211d;color:#eff2e9;font:16px system-ui}main{max-width:1050px;margin:auto;padding:20px}h1{margin:.6rem 0}p{line-height:1.5;color:#d0ded1}a{color:#fece89}.controls{display:flex;gap:12px;align-items:end;flex-wrap:wrap}label{display:grid;gap:4px;min-width:75px}button,select{border:1px solid #abc6af;background:#283b32;color:#fff;padding:8px;border-radius:5px;font:inherit}button:disabled{opacity:.55}#view{width:100%;height:clamp(240px,55vh,510px);border:1px solid #749181;margin-top:14px}canvas{display:block}pre{white-space:pre-wrap;overflow-wrap:anywhere;color:#f0d4a5}a:focus,button:focus,select:focus{outline:3px solid #faad44}
+</style>
+<script type=importmap>{"imports":{"three":"../phase3/vendor/build/three.module.js","three/addons/":"../phase3/vendor/addons/"}}</script>
+<main>
+<small>第5次 I/J ｜ 隔離研究 ｜ 比較用合成シーン</small><h1>反復描画計測室</h1>
+<p>個別描画・インスタンス・統合は同じ形と配置を比較します。軽量化、LOD、カリングは画質や投入量が変わる別枠です。大規模条件は段階式です。</p>
+<div class=controls>
+<label>物品<select id=kind><option value=flag>旗（固定版）<option value=crate>木箱<option value=bucket>結桶<option value=basket>竹籠<option value=bale>俵<option value=fence>柵（試験形状）<option value=tree>樹木（試験形状）<option value=stone>石（試験形状）</select></label>
+<label>個数<select id=count><option>1<option>10<option>100<option>500<option>1000<option>3000<option>5000<option>10000</select></label>
+<label>描画方式<select id=mode><option value=instance>インスタンシング<option value=individual>個別描画<option value=merge>メッシュ統合<option value=light>軽量モデル<option value=lod>距離LOD<option value=lod-stable>距離LOD（±10%不感帯）<option value=cull>個別＋視錐台カリング</select></label>
+<label>カメラ<select id=motion><option value=0>固定・全体<option value=1>移動・近接</select></label>
+<button id=run disabled>計測</button><button id=stop disabled>停止</button><button id=save>JSONを保存</button>
+</div><div id=view aria-label="比較シーン"></div>
+<p id=status role=status>準備中</p><pre id=result>未計測</pre>
+<details><summary>結果の読み方</summary><p>フレーム間隔は画面更新・ブラウザー制御も含みます。JS送信時間はGPU単独時間ではありません。GPUタイマーとJSヒープが利用できないときは値を空欄にします。GPU全メモリはブラウザーから測れません。バッファ推定値はテクスチャ・ブラウザー内部・ドライバーを含みません。端末・タブ・電源条件の違う結果は同列に比較しません。</p></details>
+<p><a href="./DEVICE-TEST.md">Windows・iPhone試験票</a> · <a href="../phase3/flags/results-phase3.json">第3次の旗 原票索引</a></p></main><script type=module src="./bench.js"></script></html>

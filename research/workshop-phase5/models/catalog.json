@@ -1,0 +1,434 @@
+{
+  "sieve": {
+    "id": "W5-SIEVE",
+    "name": "平竹ざる",
+    "note": "低い縁と面状の編み目を持つ水切り用。従来の深い竹籠とは別用途。",
+    "level": "展示仮説・山中城未確認",
+    "history": "UNKNOWN",
+    "source": "https://jmapps.ne.jp/tsuruga/det.html?data_id=824",
+    "sourceLimits": "敦賀市立博物館の旧商家の細目ざるは用途・編組の比較。材・形・年代を戦国東国へ転用しない。",
+    "version": "1",
+    "units": "m",
+    "coordinates": "Blender Z-up / glTF Y-up",
+    "native": {
+      "path": "blend/sieve.blend",
+      "byteSize": 137368,
+      "sha256": "a71a88e8a64013f65c922978fc3f6e0c77c3d665089c0431d799074a21933708"
+    },
+    "support": {
+      "axis": "GLB +Y",
+      "nominalPlaneM": 0,
+      "kind": "display bottom envelope, not contact or load certification",
+      "dimensionsM": {
+        "x": 0.42999036,
+        "y": 0.054,
+        "z": 0.43
+      }
+    },
+    "normal": {
+      "path": "glb/sieve.glb",
+      "byteSize": 285820,
+      "sha256": "127f3eaad6044e2a2abbe37c644d9edcb03bccd7b3a1fa046275838c02744b05",
+      "vertices": 7888,
+      "triangles": 15496,
+      "primitives": 4,
+      "meshBoundsBlender": [
+        [
+          -0.215,
+          -0.215,
+          -0.0
+        ],
+        [
+          0.21499036,
+          0.215,
+          0.054
+        ]
+      ]
+    },
+    "render": {
+      "path": "renders/sieve.png",
+      "byteSize": 480129,
+      "sha256": "83ea56f9cf86848680aa76e72697d912a2eca37e3ea5783f0f6bcf9cc1d4b01a"
+    },
+    "light": {
+      "path": "glb/sieve-light.glb",
+      "byteSize": 58140,
+      "sha256": "6456cbd9398642b0977c906718e22a369fc91cc570ee7a8cff9c424e5998c013",
+      "vertices": 1540,
+      "triangles": 2944,
+      "primitives": 4,
+      "meshBoundsBlender": [
+        [
+          -0.215,
+          -0.215,
+          0.0
+        ],
+        [
+          0.2149497,
+          0.215,
+          0.05326585
+        ]
+      ]
+    }
+  },
+  "paddle": {
+    "id": "W5-PADDLE",
+    "name": "木べら",
+    "note": "浅いヘラ先と握りが一体の炊事用。既存の柄杓のような汲み取り用ではない。",
+    "level": "展示仮説・山中城未確認",
+    "history": "UNKNOWN",
+    "source": "https://bunkazai.pref.fukui.lg.jp/search_category/content?detail_id=582-0",
+    "sourceLimits": "一乗谷出土の生活用木製品は時代比較。木べら自体の形・用途は裏付けない。",
+    "version": "1",
+    "units": "m",
+    "coordinates": "Blender Z-up / glTF Y-up",
+    "native": {
+      "path": "blend/paddle.blend",
+      "byteSize": 91784,
+      "sha256": "d250dfba0a4bc8d4b9b050dffe84e7727e1eb026bd4afd753af24459a8b64e8c"
+    },
+    "support": {
+      "axis": "GLB +Y",
+      "nominalPlaneM": 0,
+      "kind": "display bottom envelope, not contact or load certification",
+      "dimensionsM": {
+        "x": 0.098,
+        "y": 0.01593969,
+        "z": 0.32905998999999997
+      }
+    },
+    "normal": {
+      "path": "glb/paddle.glb",
+      "byteSize": 9756,
+      "sha256": "465a201f926878ea91a369ca5565d576a8a5005b6ebdffc0ad20583b12bb5084",
+      "vertices": 220,
+      "triangles": 424,
+      "primitives": 2,
+      "meshBoundsBlender": [
+        [
+          -0.049,
+          -0.17200001,
+          -0.0
+        ],
+        [
+          0.049,
+          0.15705998,
+          0.01593969
+        ]
+      ]
+    },
+    "render": {
+      "path": "renders/paddle.png",
+      "byteSize": 390745,
+      "sha256": "ddc3a5dc99f04d77d2411573f85ecf8c4279d9f8c1847afed8c038e4be90d316"
+    },
+    "light": {
+      "path": "glb/paddle-light.glb",
+      "byteSize": 4000,
+      "sha256": "ecc9ff22cad63ae7799216b48f827bad8dda657afaca9a60fae238874c7248f3",
+      "vertices": 80,
+      "triangles": 156,
+      "primitives": 1,
+      "meshBoundsBlender": [
+        [
+          -0.049,
+          -0.17200001,
+          -0.0
+        ],
+        [
+          0.049,
+          0.15705998,
+          0.0147782
+        ]
+      ]
+    }
+  },
+  "broom": {
+    "id": "W5-BROOM",
+    "name": "束穂箒",
+    "note": "掃除場面用。穂先を開き、柄との境を三巻きで表現。",
+    "level": "展示仮説・山中城未確認",
+    "history": "UNKNOWN",
+    "source": "https://www.city.nagano.nagano.jp/museum/pdf/dayori/128.pdf#page=8",
+    "sourceLimits": "長野市立博物館による後世の藁細工の比較。材種と箒の戦国期形状は未確認。",
+    "version": "1",
+    "units": "m",
+    "coordinates": "Blender Z-up / glTF Y-up",
+    "native": {
+      "path": "blend/broom.blend",
+      "byteSize": 122224,
+      "sha256": "246d4243e8c54e1986739121a1cbe66bca55c8f6bf67e3f716b44af8095e684f"
+    },
+    "support": {
+      "axis": "GLB +Y",
+      "nominalPlaneM": 0,
+      "kind": "display bottom envelope, not contact or load certification",
+      "dimensionsM": {
+        "x": 0.22050039999999999,
+        "y": 0.03849272,
+        "z": 0.74424785
+      }
+    },
+    "normal": {
+      "path": "glb/broom.glb",
+      "byteSize": 66868,
+      "sha256": "3a95f4b068d793cd62b57423badf44788953a743a375e67f25d2a70b876f0b0d",
+      "vertices": 1806,
+      "triangles": 3332,
+      "primitives": 4,
+      "meshBoundsBlender": [
+        [
+          -0.10984015,
+          -0.3600353,
+          -0.0
+        ],
+        [
+          0.11066025,
+          0.38421255,
+          0.03849272
+        ]
+      ]
+    },
+    "render": {
+      "path": "renders/broom.png",
+      "byteSize": 400471,
+      "sha256": "92ad65c3facfe0b5102e4ebb1455a8f3f3667ea40be3be2c7d712090413b9828"
+    },
+    "light": {
+      "path": "glb/broom-light.glb",
+      "byteSize": 25304,
+      "sha256": "585f5b5ba648ee9073930ee9baccec61418bf57577a8522ae271dfc309670289",
+      "vertices": 623,
+      "triangles": 1138,
+      "primitives": 4,
+      "meshBoundsBlender": [
+        [
+          -0.11002882,
+          -0.36003444,
+          -0.0
+        ],
+        [
+          0.08747838,
+          0.37614521,
+          0.0381338
+        ]
+      ]
+    }
+  },
+  "rope": {
+    "id": "W5-ROPE",
+    "name": "束ね縄",
+    "note": "物資受入で荷造りするための縄の巻き束。",
+    "level": "展示仮説・山中城未確認",
+    "history": "UNKNOWN",
+    "source": "https://jmapps.ne.jp/tsuruga/det.html?data_id=1429",
+    "sourceLimits": "敦賀市立博物館収蔵の縄は後世の民具比較。寸法、撚り、原料、荷造り用途を山中城の史実とはしない。",
+    "version": "1",
+    "units": "m",
+    "coordinates": "Blender Z-up / glTF Y-up",
+    "native": {
+      "path": "blend/rope.blend",
+      "byteSize": 168003,
+      "sha256": "77e0862eb9f17a158fdc7ea0d1766d2a1db6449c695900c480a563db80945b9f"
+    },
+    "support": {
+      "axis": "GLB +Y",
+      "nominalPlaneM": 0,
+      "kind": "display bottom envelope, not contact or load certification",
+      "dimensionsM": {
+        "x": 0.29790358,
+        "y": 0.01628762,
+        "z": 0.25756211
+      }
+    },
+    "normal": {
+      "path": "glb/rope.glb",
+      "byteSize": 176536,
+      "sha256": "52b795dd7457d74dddecd59c8e9be0a1193da1393f01ad10a1cf9417bc5238b8",
+      "vertices": 4830,
+      "triangles": 9644,
+      "primitives": 3,
+      "meshBoundsBlender": [
+        [
+          -0.16917041,
+          -0.12365582,
+          -0.0
+        ],
+        [
+          0.12873317,
+          0.13390629,
+          0.01628762
+        ]
+      ]
+    },
+    "render": {
+      "path": "renders/rope.png",
+      "byteSize": 445373,
+      "sha256": "22da98b4115f4a5ebcd0803f6e1686a84bd22f79107a151c8fd877148beacbc4"
+    },
+    "light": {
+      "path": "glb/rope-light.glb",
+      "byteSize": 30620,
+      "sha256": "eeac34a9c7c750f4831e0706e3aa16ec68d276027f23432785a9d29d88037302",
+      "vertices": 798,
+      "triangles": 1588,
+      "primitives": 2,
+      "meshBoundsBlender": [
+        [
+          -0.16917041,
+          -0.12350422,
+          -0.0
+        ],
+        [
+          0.12858643,
+          0.13325711,
+          0.01534528
+        ]
+      ]
+    }
+  },
+  "trough": {
+    "id": "W5-TROUGH",
+    "name": "小型木製こね鉢",
+    "note": "側壁と内底を一体で表現した開口の広いこね鉢。深い臼や個人用の椀とは別用途。",
+    "level": "展示仮説・山中城未確認",
+    "history": "UNKNOWN",
+    "source": "https://asakura-museum.pref.fukui.lg.jp/database_list/046_archaeologicaldata/detail.php?id=214",
+    "sourceLimits": "一乗谷の曲物は戦国期の木製容器の比較。この刳物形状、用途、樹種を裏付けない。",
+    "version": "1",
+    "units": "m",
+    "coordinates": "Blender Z-up / glTF Y-up",
+    "native": {
+      "path": "blend/trough.blend",
+      "byteSize": 103712,
+      "sha256": "c28e93031bba1fcedf53b3dcfe212371bd117e01b0c7e1da1822fe463d6cc8e5"
+    },
+    "support": {
+      "axis": "GLB +Y",
+      "nominalPlaneM": 0,
+      "kind": "display bottom envelope, not contact or load certification",
+      "dimensionsM": {
+        "x": 0.34263086,
+        "y": 0.0654,
+        "z": 0.255
+      }
+    },
+    "normal": {
+      "path": "glb/trough.glb",
+      "byteSize": 27844,
+      "sha256": "5a4af00537933864c142c652ef8eb3cd4b2f7b4dc49d6e99706c29d166f7a126",
+      "vertices": 832,
+      "triangles": 1276,
+      "primitives": 3,
+      "meshBoundsBlender": [
+        [
+          -0.17131543,
+          -0.1248225,
+          0.0
+        ],
+        [
+          0.17131543,
+          0.1301775,
+          0.0654
+        ]
+      ]
+    },
+    "render": {
+      "path": "renders/trough.png",
+      "byteSize": 405920,
+      "sha256": "da4b97cc4b9ad8af1d86d2fde4189b91b175d38280acd94344a8236923681630"
+    },
+    "light": {
+      "path": "glb/trough-light.glb",
+      "byteSize": 13580,
+      "sha256": "499cd72b4d944b643e972a474ded3f399a4e6ee82e718bedf8d94eb8dcdcbce7",
+      "vertices": 364,
+      "triangles": 556,
+      "primitives": 3,
+      "meshBoundsBlender": [
+        [
+          -0.17,
+          -0.1248225,
+          0.0
+        ],
+        [
+          0.17,
+          0.1301775,
+          0.0654
+        ]
+      ]
+    }
+  },
+  "rack": {
+    "id": "W5-RACK",
+    "name": "水切りすのこ",
+    "note": "床置きで濡れた道具を乾かす低い桟付きの台。腰掛および筵とは別用途。",
+    "level": "展示仮説・山中城未確認",
+    "history": "UNKNOWN",
+    "source": "https://jmapps.ne.jp/tsuruga/det.html?data_id=886",
+    "sourceLimits": "敦賀市立博物館の足つきざるに水切れの説明あり。用途の傍証にとどまり、すのこの存在・仕様は未確認。",
+    "version": "1",
+    "units": "m",
+    "coordinates": "Blender Z-up / glTF Y-up",
+    "native": {
+      "path": "blend/rack.blend",
+      "byteSize": 94472,
+      "sha256": "e672f77e6e2d5760802c127564f68c9f2e1f01fb248c1c8523bc855f0704662a"
+    },
+    "support": {
+      "axis": "GLB +Y",
+      "nominalPlaneM": 0,
+      "kind": "display bottom envelope, not contact or load certification",
+      "dimensionsM": {
+        "x": 0.38621732,
+        "y": 0.0628,
+        "z": 0.365
+      }
+    },
+    "normal": {
+      "path": "glb/rack.glb",
+      "byteSize": 133452,
+      "sha256": "550a4703ccdc344d2ab3b96b11c9f56155b53d45038f72a6155a39e72d839603",
+      "vertices": 3680,
+      "triangles": 2084,
+      "primitives": 3,
+      "meshBoundsBlender": [
+        [
+          -0.19310866,
+          -0.1825,
+          0.0
+        ],
+        [
+          0.19310866,
+          0.1825,
+          0.0628
+        ]
+      ]
+    },
+    "render": {
+      "path": "renders/rack.png",
+      "byteSize": 432275,
+      "sha256": "2e9082d9ae1c434331bc630abff2111e12bc6ec55d4850abeff7b231d2d81b65"
+    },
+    "light": {
+      "path": "glb/rack-light.glb",
+      "byteSize": 39012,
+      "sha256": "21de747f2e9a1ef5e6e5bffeaac258416cd9dafc1588f174ff897ab034b5c2de",
+      "vertices": 1004,
+      "triangles": 620,
+      "primitives": 3,
+      "meshBoundsBlender": [
+        [
+          -0.19310866,
+          -0.1825,
+          0.0
+        ],
+        [
+          0.19310866,
+          0.1825,
+          0.0628
+        ]
+      ]
+    }
+  }
+}
