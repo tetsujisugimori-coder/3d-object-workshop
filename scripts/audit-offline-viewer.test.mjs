@@ -1,0 +1,13 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {auditHTML} from './audit-offline-viewer.mjs';
+const glb = Buffer.alloc(20); glb.write('glTF'); glb.writeUInt32LE(2,4); glb.writeUInt32LE(20,8);
+const image = '<img alt="正面" src="data:image/jpeg;base64,/9j/">';
+const payload = '<script>const model="data:model/gltf-binary;base64,'+glb.toString('base64')+'"</script>';
+const run = input => auditHTML(Buffer.from(input));
+test('静的埋込契約の正常対照',()=>assert.equal(run(image+payload).status,'PASS'));
+test('外部起動スクリプトの拒否',()=>assert.equal(run(image+payload+'<script src="./remote.js"></script>').status,'FAIL'));
+test('GLB長の異常を拒否',()=>{const bad=Buffer.from(glb);bad.writeUInt32LE(999,8);assert.match(run(image+payload.replace(glb.toString('base64'),bad.toString('base64'))).problems.join(),/GLB v2/);});
+test('模型欠落・画像欠落を個別に拒否',()=>{assert.equal(run(image).status,'FAIL');assert.equal(run(payload).status,'FAIL');});
+test('任意操作による出典リンクは許容',()=>assert.equal(run(image+payload+'<a href="https://example.com">出典</a>').status,'PASS'));
+test('引用符なしの参照とsrcsetは要確認',()=>{assert.equal(run(image+payload+'<script src=external.mjs></script>').status,'FAIL');assert.equal(run(image+payload+'<img alt="側面" src="data:image/jpeg;base64,/9j/" srcset="side.jpg">').status,'FAIL');});
