@@ -1,0 +1,314 @@
+{
+  "height": [
+    {
+      "asset": "HOBJ-002",
+      "xyz": [
+        141.45,
+        580.2896087344542,
+        -27.04
+      ],
+      "groundMinM": 580.2601779466789,
+      "groundMaxM": 580.2896087344542,
+      "baseline_proxyCornersMaxUndersideM": 0.01430417035226128,
+      "baseline_proxyCornersMaxOverlapM": 0.014962128008846776,
+      "gapM": 0.02943078777525443,
+      "overlapM": 0,
+      "samples": 81
+    },
+    {
+      "asset": "teoke",
+      "xyz": [
+        141.87,
+        580.2676599775441,
+        -26.82
+      ],
+      "groundMinM": 580.2407457841746,
+      "groundMaxM": 580.2676599775441,
+      "baseline_proxyCornersMaxUndersideM": 0.013457096684760472,
+      "baseline_proxyCornersMaxOverlapM": 0.013457096684760472,
+      "gapM": 0.026914193369520945,
+      "overlapM": 0,
+      "samples": 81
+    },
+    {
+      "asset": "hishaku",
+      "xyz": [
+        142.29,
+        580.244774990756,
+        -26.67
+      ],
+      "groundMinM": 580.2318565675605,
+      "groundMaxM": 580.244774990756,
+      "baseline_proxyCornersMaxUndersideM": 0.006463744939537719,
+      "baseline_proxyCornersMaxOverlapM": 0.006454678255977342,
+      "gapM": 0.01291842319551506,
+      "overlapM": 0,
+      "samples": 81
+    },
+    {
+      "asset": "AGAV-water-vat",
+      "xyz": [
+        142.43,
+        580.3447616924129,
+        -27.26
+      ],
+      "groundMinM": 580.2644142375872,
+      "groundMaxM": 580.3447616924129,
+      "baseline_proxyCornersMaxUndersideM": 0.037908760459686164,
+      "baseline_proxyCornersMaxOverlapM": 0.042438694366069285,
+      "gapM": 0.08034745482575545,
+      "overlapM": 0,
+      "samples": 81
+    }
+  ],
+  "board": [
+    {
+      "asset": "HOBJ-002",
+      "xyz": [
+        141.45,
+        580.3646087344542,
+        -27.04
+      ],
+      "groundMinM": 580.2601779466789,
+      "groundMaxM": 580.2896087344542,
+      "baseline_proxyCornersMaxUndersideM": 0.01430417035226128,
+      "baseline_proxyCornersMaxOverlapM": 0.014962128008846776,
+      "support": {
+        "x": 0.0,
+        "z": 0.0,
+        "width": 0.28399943494796753,
+        "depth": 0.28399943494796753,
+        "height": 0.075
+      },
+      "supportGroundGapM": 0.02943078777525443,
+      "gapM": 0.1044307877752999,
+      "overlapM": 0,
+      "samples": 81
+    },
+    {
+      "asset": "teoke",
+      "xyz": [
+        141.87,
+        580.3426599775441,
+        -26.82
+      ],
+      "groundMinM": 580.2407457841746,
+      "groundMaxM": 580.2676599775441,
+      "baseline_proxyCornersMaxUndersideM": 0.013457096684760472,
+      "baseline_proxyCornersMaxOverlapM": 0.013457096684760472,
+      "support": {
+        "x": 0.0,
+        "z": 0.0,
+        "width": 0.2591853656768799,
+        "depth": 0.25055555188655854,
+        "height": 0.075
+      },
+      "supportGroundGapM": 0.026914193369520945,
+      "gapM": 0.10191419336956642,
+      "overlapM": 0,
+      "samples": 81
+    },
+    {
+      "asset": "hishaku",
+      "xyz": [
+        142.29,
+        580.3197749907561,
+        -26.67
+      ],
+      "groundMinM": 580.2318565675605,
+      "groundMaxM": 580.244774990756,
+      "baseline_proxyCornersMaxUndersideM": 0.006463744939537719,
+      "baseline_proxyCornersMaxOverlapM": 0.006454678255977342,
+      "support": {
+        "x": -0.005305305123329163,
+        "z": 0.0,
+        "width": 0.42338939690589905,
+        "depth": 0.1199999966621399,
+        "height": 0.075
+      },
+      "supportGroundGapM": 0.01291842319551506,
+      "gapM": 0.08791842319556054,
+      "overlapM": 0,
+      "samples": 81
+    },
+    {
+      "asset": "AGAV-water-vat",
+      "xyz": [
+        142.43,
+        580.419761692413,
+        -27.26
+      ],
+      "groundMinM": 580.2644142375872,
+      "groundMaxM": 580.3447616924129,
+      "baseline_proxyCornersMaxUndersideM": 0.037908760459686164,
+      "baseline_proxyCornersMaxOverlapM": 0.042438694366069285,
+      "support": {
+        "x": 0.0,
+        "z": 0.0,
+        "width": 0.6987395205497742,
+        "depth": 0.6987395205497742,
+        "height": 0.075
+      },
+      "supportGroundGapM": 0.08034745482575545,
+      "gapM": 0.15534745482580092,
+      "overlapM": 0,
+      "samples": 81
+    }
+  ],
+  "plinth": [
+    {
+      "asset": "HOBJ-002",
+      "xyz": [
+        141.45,
+        580.4336087344542,
+        -27.04
+      ],
+      "groundMinM": 580.2601779466789,
+      "groundMaxM": 580.2896087344542,
+      "baseline_proxyCornersMaxUndersideM": 0.01430417035226128,
+      "baseline_proxyCornersMaxOverlapM": 0.014962128008846776,
+      "support": {
+        "x": 0.0,
+        "z": 0.0,
+        "width": 0.28399943494796753,
+        "depth": 0.28399943494796753,
+        "height": 0.144
+      },
+      "supportGroundGapM": 0.02943078777525443,
+      "gapM": 0.1734307877752599,
+      "overlapM": 0,
+      "samples": 81
+    },
+    {
+      "asset": "teoke",
+      "xyz": [
+        141.87,
+        580.4116599775441,
+        -26.82
+      ],
+      "groundMinM": 580.2407457841746,
+      "groundMaxM": 580.2676599775441,
+      "baseline_proxyCornersMaxUndersideM": 0.013457096684760472,
+      "baseline_proxyCornersMaxOverlapM": 0.013457096684760472,
+      "support": {
+        "x": 0.0,
+        "z": 0.0,
+        "width": 0.2591853656768799,
+        "depth": 0.25055555188655854,
+        "height": 0.144
+      },
+      "supportGroundGapM": 0.026914193369520945,
+      "gapM": 0.1709141933695264,
+      "overlapM": 0,
+      "samples": 81
+    },
+    {
+      "asset": "hishaku",
+      "xyz": [
+        142.29,
+        580.388774990756,
+        -26.67
+      ],
+      "groundMinM": 580.2318565675605,
+      "groundMaxM": 580.244774990756,
+      "baseline_proxyCornersMaxUndersideM": 0.006463744939537719,
+      "baseline_proxyCornersMaxOverlapM": 0.006454678255977342,
+      "support": {
+        "x": -0.005305305123329163,
+        "z": 0.0,
+        "width": 0.42338939690589905,
+        "depth": 0.1199999966621399,
+        "height": 0.144
+      },
+      "supportGroundGapM": 0.01291842319551506,
+      "gapM": 0.15691842319552052,
+      "overlapM": 0,
+      "samples": 81
+    },
+    {
+      "asset": "AGAV-water-vat",
+      "xyz": [
+        142.43,
+        580.4887616924129,
+        -27.26
+      ],
+      "groundMinM": 580.2644142375872,
+      "groundMaxM": 580.3447616924129,
+      "baseline_proxyCornersMaxUndersideM": 0.037908760459686164,
+      "baseline_proxyCornersMaxOverlapM": 0.042438694366069285,
+      "support": {
+        "x": 0.0,
+        "z": 0.0,
+        "width": 0.6987395205497742,
+        "depth": 0.6987395205497742,
+        "height": 0.144
+      },
+      "supportGroundGapM": 0.08034745482575545,
+      "gapM": 0.2243474548257609,
+      "overlapM": 0,
+      "samples": 81
+    }
+  ],
+  "relocate": [
+    {
+      "asset": "HOBJ-002",
+      "xyz": [
+        141.45,
+        580.2746466064453,
+        -27.04
+      ],
+      "groundMinM": 580.2601779466789,
+      "groundMaxM": 580.2896087344542,
+      "baseline_proxyCornersMaxUndersideM": 0.01430417035226128,
+      "baseline_proxyCornersMaxOverlapM": 0.014962128008846776,
+      "gapM": 0.014468659766407654,
+      "overlapM": 0.014962128008846776,
+      "samples": 81
+    },
+    {
+      "asset": "teoke",
+      "xyz": [
+        141.87,
+        580.2542028808593,
+        -26.82
+      ],
+      "groundMinM": 580.2407457841746,
+      "groundMaxM": 580.2676599775441,
+      "baseline_proxyCornersMaxUndersideM": 0.013457096684760472,
+      "baseline_proxyCornersMaxOverlapM": 0.013457096684760472,
+      "gapM": 0.013457096684760472,
+      "overlapM": 0.013457096684760472,
+      "samples": 81
+    },
+    {
+      "asset": "hishaku",
+      "xyz": [
+        142.29,
+        580.2383203125,
+        -26.67
+      ],
+      "groundMinM": 580.2318565675605,
+      "groundMaxM": 580.244774990756,
+      "baseline_proxyCornersMaxUndersideM": 0.006463744939537719,
+      "baseline_proxyCornersMaxOverlapM": 0.006454678255977342,
+      "gapM": 0.006463744939537719,
+      "overlapM": 0.006454678255977342,
+      "samples": 81
+    },
+    {
+      "asset": "AGAV-water-vat",
+      "xyz": [
+        143.93,
+        580.4640743735326,
+        -28.76
+      ],
+      "groundMinM": 580.4328923465237,
+      "groundMaxM": 580.4952564005416,
+      "baseline_proxyCornersMaxUndersideM": 0.037908760459686164,
+      "baseline_proxyCornersMaxOverlapM": 0.042438694366069285,
+      "gapM": 0.031182027008981095,
+      "overlapM": 0.031182027008981095,
+      "samples": 81
+    }
+  ]
+}
