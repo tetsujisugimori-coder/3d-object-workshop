@@ -1,0 +1,22 @@
+{
+  "moon.glb": {
+    "bytes": 675424,
+    "sha256": "c5c65c2a77d573c47aa228638b9687a52cfaa1e4f74c17a02692b98c94bd288e"
+  },
+  "moon.jpg": {
+    "bytes": 93958,
+    "sha256": "b4347cf88e631825b311cd42b472dd990935824acfa8c8f46deb4dff7920e0f2"
+  },
+  "pair.jpg": {
+    "bytes": 241882,
+    "sha256": "20cf782a60c2927e98bf9dfcd5b90dc2aace8d9f2220c0a2a6ad2272ecd262aa"
+  },
+  "sun.glb": {
+    "bytes": 670492,
+    "sha256": "24dac0434db57b31e4ea9ee8ed084e9ae0da5ddce830cd90d42de793bbc9b699"
+  },
+  "sun.jpg": {
+    "bytes": 93370,
+    "sha256": "d60b898804b0125540e911fce3d35033552541d82e9e5b7a2e20124e69253f41"
+  }
+}
