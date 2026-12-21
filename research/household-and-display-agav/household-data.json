@@ -1,0 +1,502 @@
+{
+  "coordinate": "glTF Y-up / metre; location R6 local X=east Y=elevation Z=south EPSG:6676",
+  "objects": {
+    "HOBJ-001": {
+      "name": "木箱",
+      "display": "HOBJ-001-display.glb",
+      "light": "HOBJ-001-light.glb"
+    },
+    "HOBJ-002": {
+      "name": "結桶",
+      "display": "HOBJ-002-display.glb",
+      "light": "HOBJ-002-light.glb"
+    },
+    "HOBJ-003": {
+      "name": "米俵",
+      "display": "HOBJ-003-display.glb",
+      "light": "HOBJ-003-light.glb"
+    },
+    "HOBJ-004": {
+      "name": "竹籠",
+      "display": "HOBJ-004-display.glb",
+      "light": "HOBJ-004-light.glb"
+    },
+    "hishaku": {
+      "name": "柄杓",
+      "display": "hishaku.glb",
+      "light": "hishaku.glb"
+    },
+    "teoke": {
+      "name": "手桶",
+      "display": "teoke.glb",
+      "light": "teoke.glb"
+    },
+    "AGAV-water-vat": {
+      "name": "大型貯水桶",
+      "display": "AGAV-water-vat-display.glb",
+      "light": "AGAV-water-vat-light.glb"
+    },
+    "AGAV-carrying-pole": {
+      "name": "天秤棒",
+      "display": "AGAV-carrying-pole-display.glb",
+      "light": "AGAV-carrying-pole-light.glb"
+    }
+  },
+  "metrics": {
+    "AGAV-carrying-pole-display.glb": {
+      "bytes": 19176,
+      "sha256": "3ab7491f6200cb05eb1e74d4d32bb3e5421097001e9960f9a602b8e10514d160",
+      "triangles": 580,
+      "meshNodes": 7,
+      "bounds_m": [
+        [
+          -0.8199999928474426,
+          0.0,
+          -0.03500000014901161
+        ],
+        [
+          0.8199999928474426,
+          0.11900000274181366,
+          0.03500000014901161
+        ]
+      ],
+      "nonUnitNormals": 0
+    },
+    "AGAV-carrying-pole-light.glb": {
+      "bytes": 11112,
+      "sha256": "b4c9c2d6da02e199e2fc05fa52013ebe57472790f706b47f5605e30fec0d906b",
+      "triangles": 238,
+      "meshNodes": 7,
+      "bounds_m": [
+        [
+          -0.8199999928474426,
+          0.0005766579997725785,
+          -0.03500000014901161
+        ],
+        [
+          0.8199999928474426,
+          0.11812247335910797,
+          0.03153391182422638
+        ]
+      ],
+      "nonUnitNormals": 0
+    },
+    "AGAV-water-vat-display.glb": {
+      "bytes": 266388,
+      "sha256": "89a3616ee076a545823a67ec674eb696fb0dcfb5644ad412d69e5a245ff8aaff",
+      "triangles": 5936,
+      "meshNodes": 58,
+      "bounds_m": [
+        [
+          -0.3473697602748871,
+          0.0,
+          -0.3473697602748871
+        ],
+        [
+          0.3473697602748871,
+          0.6249822974205017,
+          0.3473697602748871
+        ]
+      ],
+      "nonUnitNormals": 0
+    },
+    "AGAV-water-vat-light.glb": {
+      "bytes": 54732,
+      "sha256": "4ac4c2ded0b8278c6783ef7a953a9c4f6046808a62a421974f159e6bafa0f900",
+      "triangles": 920,
+      "meshNodes": 20,
+      "bounds_m": [
+        [
+          -0.34563344717025757,
+          0.0,
+          -0.34563344717025757
+        ],
+        [
+          0.34563344717025757,
+          0.621999979019165,
+          0.34563344717025757
+        ]
+      ],
+      "nonUnitNormals": 0
+    },
+    "HOBJ-001-display.glb": {
+      "bytes": 72452,
+      "sha256": "bec8d653ac7a8de7ed093f385b99cc99910357667f58b3d914a34f206e508e01",
+      "triangles": 1440,
+      "meshNodes": 16,
+      "bounds_m": [
+        [
+          -0.22500000521540642,
+          0.0,
+          -0.15000000596046448
+        ],
+        [
+          0.22500000521540642,
+          0.24999999660940375,
+          0.15000000596046448
+        ]
+      ],
+      "nonUnitNormals": 0
+    },
+    "HOBJ-001-light.glb": {
+      "bytes": 61076,
+      "sha256": "153fff9ad96c011f9ab06d44930762402b34690c4035e4055475e8f9fb6288b5",
+      "triangles": 1296,
+      "meshNodes": 12,
+      "bounds_m": [
+        [
+          -0.22500000521540642,
+          0.0,
+          -0.15000000596046448
+        ],
+        [
+          0.22500000521540642,
+          0.24999999441206455,
+          0.15000000596046448
+        ]
+      ],
+      "nonUnitNormals": 0
+    },
+    "HOBJ-002-display.glb": {
+      "bytes": 80792,
+      "sha256": "8d606ea9d41705562098398998a15e002a58882990f0f50827a286dd6c485a9f",
+      "triangles": 1476,
+      "meshNodes": 27,
+      "bounds_m": [
+        [
+          -0.13999971747398376,
+          0.0,
+          -0.13999971747398376
+        ],
+        [
+          0.13999971747398376,
+          0.2199999988079071,
+          0.13999971747398376
+        ]
+      ],
+      "nonUnitNormals": 0
+    },
+    "HOBJ-002-light.glb": {
+      "bytes": 61964,
+      "sha256": "74b97c592aef354e92dddcc8c7333fbce1e3ac9ade127882a3e47cdac7d596d4",
+      "triangles": 1044,
+      "meshNodes": 23,
+      "bounds_m": [
+        [
+          -0.13999971747398376,
+          0.0,
+          -0.13999971747398376
+        ],
+        [
+          0.13999971747398376,
+          0.2199999988079071,
+          0.13999971747398376
+        ]
+      ],
+      "nonUnitNormals": 0
+    },
+    "HOBJ-003-display.glb": {
+      "bytes": 136836,
+      "sha256": "9694a0a42fdc4ad5e8e4fade393c8f83c410ad08af0f8514ccd993e815737e31",
+      "triangles": 5300,
+      "meshNodes": 107,
+      "bounds_m": [
+        [
+          -0.3012000024318695,
+          0.0005358983762562275,
+          -0.1899999976158142
+        ],
+        [
+          0.3012000024318695,
+          0.3794640898704529,
+          0.1899999976158142
+        ]
+      ],
+      "nonUnitNormals": 0
+    },
+    "HOBJ-003-light.glb": {
+      "bytes": 52696,
+      "sha256": "6546757eb3b83bab21d9a5968de37ea40258e0d3ff1eda687c011d590bfce1ac",
+      "triangles": 2444,
+      "meshNodes": 29,
+      "bounds_m": [
+        [
+          -0.30000001192092896,
+          0.0005358983762562275,
+          -0.1899999976158142
+        ],
+        [
+          0.30000001192092896,
+          0.3794640898704529,
+          0.1899999976158142
+        ]
+      ],
+      "nonUnitNormals": 0
+    },
+    "HOBJ-004-display.glb": {
+      "bytes": 270072,
+      "sha256": "cbc60796367040419054eea996e069a762ec49d154d2e0b0fb8c9fbb8ba80aec",
+      "triangles": 12084,
+      "meshNodes": 91,
+      "bounds_m": [
+        [
+          -0.1599999964237213,
+          0.0,
+          -0.1599999964237213
+        ],
+        [
+          0.1599999964237213,
+          0.23999999463558197,
+          0.1599999964237213
+        ]
+      ],
+      "nonUnitNormals": 0
+    },
+    "HOBJ-004-light.glb": {
+      "bytes": 141196,
+      "sha256": "893e91f6466d2e29b6201240fffa65440cbe0767ed3549cd26e559454cc635c5",
+      "triangles": 4508,
+      "meshNodes": 68,
+      "bounds_m": [
+        [
+          -0.1599999964237213,
+          0.0,
+          -0.1599999964237213
+        ],
+        [
+          0.1599999964237213,
+          0.23999999463558197,
+          0.1599999964237213
+        ]
+      ],
+      "nonUnitNormals": 0
+    },
+    "hishaku.glb": {
+      "bytes": 16004,
+      "sha256": "78efbbd2f61b4f29712254e8e79b2bc13a0e2b7b837c715e772aad1b55325506",
+      "triangles": 720,
+      "meshNodes": 3,
+      "bounds_m": [
+        [
+          -0.2150000035762787,
+          0.0,
+          -0.057999998331069946
+        ],
+        [
+          0.20438939332962036,
+          0.10689210891723633,
+          0.057999998331069946
+        ]
+      ],
+      "nonUnitNormals": 0
+    },
+    "teoke.glb": {
+      "bytes": 70816,
+      "sha256": "36e9603672d72838457332d271e37ea433a60c21fce75609d46adae7961dc6cc",
+      "triangles": 2036,
+      "meshNodes": 24,
+      "bounds_m": [
+        [
+          -0.12759268283843994,
+          0.0,
+          -0.12327777594327927
+        ],
+        [
+          0.12759268283843994,
+          0.34493473172187805,
+          0.12327777594327927
+        ]
+      ],
+      "nonUnitNormals": 0
+    }
+  },
+  "sets": {
+    "storage": {
+      "name": "物資保管",
+      "members": [
+        [
+          "HOBJ-001",
+          -0.57,
+          0.0
+        ],
+        [
+          "HOBJ-003",
+          0.04,
+          0.02
+        ],
+        [
+          "HOBJ-004",
+          0.67,
+          -0.06
+        ]
+      ],
+      "why": "各用途を比較する仮の床配置。特定の兵糧庫・内容物は想定しない。"
+    },
+    "water": {
+      "name": "水場",
+      "members": [
+        [
+          "HOBJ-002",
+          -0.55,
+          -0.04
+        ],
+        [
+          "teoke",
+          -0.13,
+          0.18
+        ],
+        [
+          "hishaku",
+          0.29,
+          0.33
+        ],
+        [
+          "AGAV-water-vat",
+          0.43,
+          -0.26
+        ]
+      ],
+      "why": "すくう・運ぶ・貯めるを分けた参考展示。井戸や水源位置は未特定。"
+    },
+    "carry": {
+      "name": "運搬準備",
+      "members": [
+        [
+          "HOBJ-004",
+          -0.53,
+          0.25
+        ],
+        [
+          "HOBJ-002",
+          -0.09,
+          0.25
+        ],
+        [
+          "HOBJ-003",
+          0.55,
+          0.22
+        ],
+        [
+          "AGAV-carrying-pole",
+          0,
+          -0.35
+        ]
+      ],
+      "why": "担ぐ直前の床置き参考配置。天秤棒は後世民具からの仮説で、城内の使用を未確認。"
+    }
+  },
+  "placements": {
+    "honmaru": {
+      "name": "本丸・隔離仮配置",
+      "set": "storage",
+      "terrain": "honmaru-R6-A.glb",
+      "anchor": [
+        195,
+        579.4052734375,
+        -52
+      ],
+      "objects": [
+        {
+          "asset": "HOBJ-001",
+          "xyz": [
+            194.43,
+            579.4066607666016,
+            -52.0
+          ],
+          "groundMinM": 579.4057778930321,
+          "groundMaxM": 579.4071459961131,
+          "proxyCornersMaxUndersideM": 0.00088287356948058,
+          "proxyCornersMaxOverlapM": 0.0004852295114687877
+        },
+        {
+          "asset": "HOBJ-003",
+          "xyz": [
+            195.04,
+            579.4046166895143,
+            -51.98
+          ],
+          "groundMinM": 579.404153613282,
+          "groundMaxM": 579.4065726562493,
+          "proxyCornersMaxUndersideM": 0.000998974608592107,
+          "proxyCornersMaxOverlapM": 0.0014200683586977902
+        },
+        {
+          "asset": "HOBJ-004",
+          "xyz": [
+            195.67,
+            579.405033569336,
+            -52.06
+          ],
+          "groundMinM": 579.404135131856,
+          "groundMaxM": 579.4059320068159,
+          "proxyCornersMaxUndersideM": 0.000898437479918357,
+          "proxyCornersMaxOverlapM": 0.000898437479918357
+        }
+      ],
+      "minDistanceToSchematicRouteM": 6.967427198945951,
+      "limitations": "現況Aの1m三角形に対する9点/品のAABB下端診断。実歩行路・建物・小地形・用途・考古学的配置は確認しない。"
+    },
+    "ninomaru": {
+      "name": "二ノ丸（北条丸）・隔離仮配置",
+      "set": "water",
+      "terrain": "ninomaru-R6-A.glb",
+      "anchor": [
+        142,
+        580.2738037109375,
+        -27
+      ],
+      "objects": [
+        {
+          "asset": "HOBJ-002",
+          "xyz": [
+            141.45,
+            580.2746466064453,
+            -27.04
+          ],
+          "groundMinM": 580.2603424360931,
+          "groundMaxM": 580.2896087344542,
+          "proxyCornersMaxUndersideM": 0.01430417035226128,
+          "proxyCornersMaxOverlapM": 0.014962128008846776
+        },
+        {
+          "asset": "teoke",
+          "xyz": [
+            141.87,
+            580.2542028808593,
+            -26.82
+          ],
+          "groundMinM": 580.2407457841746,
+          "groundMaxM": 580.2676599775441,
+          "proxyCornersMaxUndersideM": 0.013457096684760472,
+          "proxyCornersMaxOverlapM": 0.013457096684760472
+        },
+        {
+          "asset": "hishaku",
+          "xyz": [
+            142.29,
+            580.2383203125,
+            -26.67
+          ],
+          "groundMinM": 580.2318565675605,
+          "groundMaxM": 580.244774990756,
+          "proxyCornersMaxUndersideM": 0.006463744939537719,
+          "proxyCornersMaxOverlapM": 0.006454678255977342
+        },
+        {
+          "asset": "AGAV-water-vat",
+          "xyz": [
+            142.43,
+            580.3023229980469,
+            -27.26
+          ],
+          "groundMinM": 580.2644142375872,
+          "groundMaxM": 580.3447616924129,
+          "proxyCornersMaxUndersideM": 0.037908760459686164,
+          "proxyCornersMaxOverlapM": 0.042438694366069285
+        }
+      ],
+      "minDistanceToSchematicRouteM": 5.296322803067221,
+      "limitations": "現況Aの1m三角形に対する9点/品のAABB下端診断。実歩行路・建物・小地形・用途・考古学的配置は確認しない。"
+    }
+  }
+}

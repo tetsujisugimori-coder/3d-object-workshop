@@ -1,0 +1,30 @@
+[
+  {
+    "name": "chromium",
+    "width": 1280,
+    "waterDisplay": 10168,
+    "waterLight": 4720,
+    "checks": "sets/site/light/explode/asset failure/retry and no horizontal overflow"
+  },
+  {
+    "name": "chromium",
+    "width": 390,
+    "waterDisplay": 10168,
+    "waterLight": 4720,
+    "checks": "sets/site/light/explode/asset failure/retry and no horizontal overflow"
+  },
+  {
+    "name": "wpe",
+    "width": 1280,
+    "waterDisplay": 10168,
+    "waterLight": 4720,
+    "checks": "sets/site/light/explode/asset failure/retry and no horizontal overflow"
+  },
+  {
+    "name": "wpe",
+    "width": 390,
+    "waterDisplay": 10168,
+    "waterLight": 4720,
+    "checks": "sets/site/light/explode/asset failure/retry and no horizontal overflow"
+  }
+]

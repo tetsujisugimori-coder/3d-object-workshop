@@ -1,0 +1,56 @@
+{
+  "arrow_motif-lite": {
+    "bytes": 59748,
+    "sha256": "df0c2f781099c274bcf08e0acd61dea915e9a1af700b8eab56b897821a5e5c73",
+    "mesh_primitives": 12,
+    "triangles": 1908
+  },
+  "arrow_motif": {
+    "bytes": 139504,
+    "sha256": "ec44b1b230092007571ecbc28bcbc72ffbdaa733d2c8a544a3999e3be417e8ea",
+    "mesh_primitives": 12,
+    "triangles": 5460
+  },
+  "combined": {
+    "bytes": 463860,
+    "sha256": "d22cefb2eac1ac48ed5095d6760114837087f43a1d8a32a19828a2af803e0406",
+    "mesh_primitives": 34,
+    "triangles": 18896
+  },
+  "decorated-lite": {
+    "bytes": 68488,
+    "sha256": "144010d16682ec1e858faeeb119198e69efaf4232c0fe20747421e5ecffdb5ff",
+    "mesh_primitives": 10,
+    "triangles": 2420
+  },
+  "decorated": {
+    "bytes": 176008,
+    "sha256": "4e1be0c6ef04a2d39e5a1b264fe49fc6e92d219c3a1ad939d953298af77e281d",
+    "mesh_primitives": 10,
+    "triangles": 6920
+  },
+  "plain-lite": {
+    "bytes": 50832,
+    "sha256": "fc92262583d55ba49e22ff84262203379997366b29e92d2c9ff9c514b5c383e8",
+    "mesh_primitives": 6,
+    "triangles": 1804
+  },
+  "plain": {
+    "bytes": 132192,
+    "sha256": "fc66e544aad439547db0bb4475c9e300388b6b10bcd16e4fdc2d00cb74d96562",
+    "mesh_primitives": 6,
+    "triangles": 5160
+  },
+  "quiver-lite": {
+    "bytes": 34364,
+    "sha256": "1ac346df400a1ef068a9fb34f22178327bea22746e3a7b9c5789daedf4a3796b",
+    "mesh_primitives": 6,
+    "triangles": 654
+  },
+  "quiver": {
+    "bytes": 42728,
+    "sha256": "b17033e2515811943c6f3bf47b51ab8024b1f952a1e470df0bf81c84c19ca54a",
+    "mesh_primitives": 6,
+    "triangles": 1356
+  }
+}
