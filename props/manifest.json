@@ -1,0 +1,58 @@
+{
+  "HOBJ-001-display.glb": {
+    "bytes": 72452,
+    "sha256": "bec8d653ac7a8de7ed093f385b99cc99910357667f58b3d914a34f206e508e01",
+    "triangles": 1440,
+    "nodes": 17,
+    "materials": 5
+  },
+  "HOBJ-001-light.glb": {
+    "bytes": 61076,
+    "sha256": "153fff9ad96c011f9ab06d44930762402b34690c4035e4055475e8f9fb6288b5",
+    "triangles": 1296,
+    "nodes": 13,
+    "materials": 4
+  },
+  "HOBJ-002-display.glb": {
+    "bytes": 80792,
+    "sha256": "8d606ea9d41705562098398998a15e002a58882990f0f50827a286dd6c485a9f",
+    "triangles": 1476,
+    "nodes": 28,
+    "materials": 6
+  },
+  "HOBJ-002-light.glb": {
+    "bytes": 61964,
+    "sha256": "74b97c592aef354e92dddcc8c7333fbce1e3ac9ade127882a3e47cdac7d596d4",
+    "triangles": 1044,
+    "nodes": 24,
+    "materials": 6
+  },
+  "HOBJ-003-display.glb": {
+    "bytes": 136836,
+    "sha256": "9694a0a42fdc4ad5e8e4fade393c8f83c410ad08af0f8514ccd993e815737e31",
+    "triangles": 5300,
+    "nodes": 108,
+    "materials": 6
+  },
+  "HOBJ-003-light.glb": {
+    "bytes": 52696,
+    "sha256": "6546757eb3b83bab21d9a5968de37ea40258e0d3ff1eda687c011d590bfce1ac",
+    "triangles": 2444,
+    "nodes": 30,
+    "materials": 6
+  },
+  "HOBJ-004-display.glb": {
+    "bytes": 270072,
+    "sha256": "cbc60796367040419054eea996e069a762ec49d154d2e0b0fb8c9fbb8ba80aec",
+    "triangles": 12084,
+    "nodes": 92,
+    "materials": 4
+  },
+  "HOBJ-004-light.glb": {
+    "bytes": 141196,
+    "sha256": "893e91f6466d2e29b6201240fffa65440cbe0767ed3549cd26e559454cc635c5",
+    "triangles": 4508,
+    "nodes": 69,
+    "materials": 4
+  }
+}
