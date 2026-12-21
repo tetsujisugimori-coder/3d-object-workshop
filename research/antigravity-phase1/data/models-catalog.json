@@ -1,0 +1,960 @@
+{
+  "schema": "antigravity-phase1-v1",
+  "environment": "Galleria Windows 11 / Blender 4.3.2 / Google Antigravity",
+  "safetyNote": "All weapons/armor are non-functional closed-solid museum display CGs. No CAD manufacturing drawings, bore holes, or firing mechanisms.",
+  "texturesTotalBytes": 2010746,
+  "textures": [
+    {
+      "file": "wood_aged_albedo.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 277257,
+      "sha256": "baa5a090b23faf5f5081022ef47c0dec58dacb9a634724ee59f9c7c375ed8325"
+    },
+    {
+      "file": "wood_aged_rough.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 265004,
+      "sha256": "0993ad03567da789180af5193698ae2440cff3004f11f0a141d1e7bff15e992d"
+    },
+    {
+      "file": "wood_stock_albedo.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 234467,
+      "sha256": "320640997a8d609887655b9d3ce1ad46be700c19e9829156dc7f1fa80971adfe"
+    },
+    {
+      "file": "wood_stock_rough.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 265726,
+      "sha256": "d4c3940963870809578c5889e61c5bc339aea80a6f657f56bba38e808822ab5a"
+    },
+    {
+      "file": "urushi_black_albedo.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 70764,
+      "sha256": "5227056f7abf84671e48424447fa083e7e2613f923fc3e422b9e5ca6f2334985"
+    },
+    {
+      "file": "urushi_black_rough.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 137357,
+      "sha256": "45f25c86e2cb4a79596c653e063023b9e47718781da1e498230d741848c7ee9c"
+    },
+    {
+      "file": "iron_patina_albedo.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 103442,
+      "sha256": "03ad3de5ebacb918ee330a1c43f789edf7e22dca728cb1b2235f1fa8c867e8ae"
+    },
+    {
+      "file": "iron_patina_rough.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 159997,
+      "sha256": "a8d1cc6e52455d7cd96cc536e2887dd9ec787345efcb965e05a526f38c183fd0"
+    },
+    {
+      "file": "odoshi_navy_albedo.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 134519,
+      "sha256": "7fcc333319f95566b6abac821b68a10795c6418621c8e93432261d49acfcd958"
+    },
+    {
+      "file": "odoshi_navy_rough.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 50520,
+      "sha256": "ce00f91e522385a31a69b20a4d8a231010be94aedc65ff995b61a7addd2dcaf6"
+    },
+    {
+      "file": "hemp_indigo_albedo.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 211507,
+      "sha256": "6ab4e554d8887504c48f75f2005395ebba3611c18bfdc2213370f7cb2310a115"
+    },
+    {
+      "file": "rattan_wrap_albedo.png",
+      "width": 256,
+      "height": 256,
+      "bytes": 38375,
+      "sha256": "189c0a9ba1fc576725502361f95aed86868d616a3aa705daf2756213e131a8a6"
+    },
+    {
+      "file": "brass_aged_albedo.png",
+      "width": 256,
+      "height": 256,
+      "bytes": 31631,
+      "sha256": "fc01c9663f6c8863b13146cf23471101372bf0c50685cbdfcba0a47fc09240c9"
+    },
+    {
+      "file": "brass_aged_rough.png",
+      "width": 256,
+      "height": 256,
+      "bytes": 30180,
+      "sha256": "f67c9c7e35ced057822029d43c30d6b4304d154fd1e979cb8e06375da080dd48"
+    }
+  ],
+  "models": [
+    {
+      "id": "ANT-crate",
+      "title": "木箱（比較対照）",
+      "category": "生活用品（比較対照）",
+      "originAxis": "Blender Z-up m / GLB Y-up m, origin at bottom-center (minY=0)",
+      "scale": "1:1 Museum Display Scale (approximate historical silhouette)",
+      "method": "Blender 4.3.2 Python procedural geometry + NumPy PBR PNG textures",
+      "aiTool": "Google Antigravity + Blender 4.3.2",
+      "blend": {
+        "file": "ANT-crate.blend",
+        "bytes": 1490736,
+        "sha256": "fb39d1ec2ff54f0da605ba8291e5eedb0e70d4964422f6bb4fbf06dcf7e1a08a"
+      },
+      "v1": {
+        "file": "ANT-crate-v1.glb",
+        "bytes": 569496,
+        "sha256": "800e9aec4132667beacce7c000119f3f390305177d6c45d5a8d7114829c393fb",
+        "vertices": 288,
+        "triangles": 144,
+        "materials": 2,
+        "images": 2,
+        "normalsValid": true,
+        "selfContained": true,
+        "boundsMinM": [
+          -0.225,
+          0.0,
+          -0.15
+        ],
+        "boundsMaxM": [
+          0.225,
+          0.25,
+          0.15
+        ],
+        "extentsM": [
+          0.45,
+          0.25,
+          0.3
+        ],
+        "groups": {
+          "Crate_Body": 9,
+          "Crate_Lid": 3
+        }
+      },
+      "display": {
+        "file": "ANT-crate-display.glb",
+        "bytes": 936844,
+        "sha256": "25a5adf23f447eee3cff118f29e0ada5ffb5ecb6187cb8b219cf6d497aecd9f0",
+        "vertices": 4128,
+        "triangles": 2088,
+        "materials": 4,
+        "images": 3,
+        "normalsValid": true,
+        "selfContained": true,
+        "boundsMinM": [
+          -0.225,
+          0.0,
+          -0.15
+        ],
+        "boundsMaxM": [
+          0.225,
+          0.2505,
+          0.15
+        ],
+        "extentsM": [
+          0.45,
+          0.2505,
+          0.3
+        ],
+        "groups": {
+          "Crate_Body": 13,
+          "Crate_Lid": 9
+        }
+      },
+      "light": {
+        "file": "ANT-crate-light.glb",
+        "bytes": 109656,
+        "sha256": "1cbf944a94870385ade881150c23ebce87532a5ff5dfe811ef2e411fad94d14f",
+        "vertices": 2916,
+        "triangles": 972,
+        "materials": 3,
+        "images": 0,
+        "normalsValid": true,
+        "selfContained": true,
+        "boundsMinM": [
+          -0.225,
+          0.0,
+          -0.15
+        ],
+        "boundsMaxM": [
+          0.225,
+          0.25,
+          0.15
+        ],
+        "extentsM": [
+          0.45,
+          0.25,
+          0.3
+        ],
+        "groups": {
+          "Crate_Body": 13,
+          "Crate_Lid": 5
+        }
+      },
+      "triReductionPct": 53.4,
+      "byteReductionPct": 88.3,
+      "historicalStatus": "先行類例（草戸千軒町遺跡・一乗谷第40次）を参考にした展示仮説。全体寸法450×300×250mm・蓋仕様は推定。",
+      "conjectures": [
+        "全体寸法 450×300×250 mm",
+        "蓋板3枚割り・裏面反り止め桟",
+        "下端の黒ずみ経年変化"
+      ],
+      "knownIssues": [
+        "軽量版はPBR画像テクスチャを省略した単色近似のため木目表現が簡素化",
+        "実画像目視検査により、表示版側板の板目テクスチャ暗線が横板方向に対し縦筋状に現れるUV方向差を確認（次期UV回転改善対象）"
+      ],
+      "v1ToV2Diff": "v1の単純板組（144三角形）に対し、v2では四隅補強縦桟・蓋裏反り止め桟・角面取り・木釘・木口/下端汚れ表現を追加（2,088三角形）。",
+      "sources": [
+        {
+          "label": "広島県：草戸千軒町遺跡指定品目録（木製品PDF）",
+          "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/591434.pdf"
+        },
+        {
+          "label": "朝倉氏遺跡発掘調査報告（一乗谷第40次）",
+          "url": "https://doi.org/10.24484/sitereports.140345"
+        }
+      ],
+      "partGroups": [
+        "Crate_Body",
+        "Crate_Lid"
+      ]
+    },
+    {
+      "id": "ANT-yumi-nuriyumi",
+      "title": "和弓（黒漆塗弓・共通基準）",
+      "category": "武具（非機能展示CG）",
+      "originAxis": "Blender Z-up m / GLB Y-up m, origin at bottom-center (minY=0)",
+      "scale": "1:1 Museum Display Scale (approximate historical silhouette)",
+      "method": "Blender 4.3.2 Python procedural geometry + NumPy PBR PNG textures",
+      "aiTool": "Google Antigravity + Blender 4.3.2",
+      "blend": {
+        "file": "ANT-yumi-nuriyumi.blend",
+        "bytes": 1384448,
+        "sha256": "472e98479f6a521ccee4e5e0cacb19c427588a47b51a5c6f478e44dad8421981"
+      },
+      "v1": {
+        "file": "ANT-yumi-nuriyumi-v1.glb",
+        "bytes": 213440,
+        "sha256": "23bab155c56cfaf2210ebc032332cc0bfebed13dac1ba1ac7611cfe20641c53a",
+        "vertices": 108,
+        "triangles": 96,
+        "materials": 2,
+        "images": 2,
+        "normalsValid": true,
+        "selfContained": true,
+        "boundsMinM": [
+          -0.09837,
+          0.0,
+          -0.013
+        ],
+        "boundsMaxM": [
+          0.09837,
+          2.16089,
+          0.013
+        ],
+        "extentsM": [
+          0.1967,
+          2.1609,
+          0.026
+        ],
+        "groups": {
+          "Yumi_Body": 1,
+          "Yumi_String": 1
+        }
+      },
+      "display": {
+        "file": "ANT-yumi-nuriyumi-display.glb",
+        "bytes": 803008,
+        "sha256": "f019a2244ceddb7ef11ab54b58f8bae2a26fa8630b0978a5fdf7d5c4aa985022",
+        "vertices": 1068,
+        "triangles": 784,
+        "materials": 5,
+        "images": 5,
+        "normalsValid": true,
+        "selfContained": true,
+        "boundsMinM": [
+          -0.1475,
+          0.0,
+          -0.11
+        ],
+        "boundsMaxM": [
+          0.1475,
+          2.21444,
+          0.11
+        ],
+        "extentsM": [
+          0.295,
+          2.2144,
+          0.22
+        ],
+        "groups": {
+          "Yumi_Body": 3,
+          "Yumi_Grip": 1,
+          "Yumi_String": 1,
+          "Display_Stand": 3
+        }
+      },
+      "light": {
+        "file": "ANT-yumi-nuriyumi-light.glb",
+        "bytes": 29456,
+        "sha256": "4fe40145ebeba39e221e49eb5f52d0dfb83f3f7cce546d7b7d16cc7353642417",
+        "vertices": 611,
+        "triangles": 270,
+        "materials": 5,
+        "images": 0,
+        "normalsValid": true,
+        "selfContained": true,
+        "boundsMinM": [
+          -0.1475,
+          0.0,
+          -0.11
+        ],
+        "boundsMaxM": [
+          0.1475,
+          2.21414,
+          0.11
+        ],
+        "extentsM": [
+          0.295,
+          2.2141,
+          0.22
+        ],
+        "groups": {
+          "Yumi_Body": 3,
+          "Yumi_Grip": 1,
+          "Yumi_String": 1,
+          "Display_Stand": 3
+        }
+      },
+      "triReductionPct": 65.6,
+      "byteReductionPct": 96.3,
+      "historicalStatus": "小田原城跡（幸田口跡付近）出土の戦国期漆塗弓（弓胎弓）を一次参考とした共通・実戦用黒漆塗弓モデル。",
+      "conjectures": [
+        "全長約2.21m・握り位置の曲線比",
+        "静止状態の張弦シルエット",
+        "展示用木製架台の付加"
+      ],
+      "knownIssues": [
+        "1590年段階の武将・足軽間の弓構造差は史料不足のため断定せず、共通基準として扱う"
+      ],
+      "v1ToV2Diff": "v1の直線的8角断面（96三角形）を、v2では中反り・姫反りを伴う上下非対称S字曲線、角丸矩形断面、革握り・弭表現・展示台付き（784三角形）へ改修。",
+      "sources": [
+        {
+          "label": "小田原市郷土文化館：展示記録（幸田口跡出土弓）",
+          "url": "https://www.city.odawara.kanagawa.jp/public-i/facilities/kyodo/topics/exhibition2023-1.html"
+        },
+        {
+          "label": "小田原市：北条家定書（和田家文書）",
+          "url": "https://www.city.odawara.kanagawa.jp/public-i/facilities/kyodo/topics/exhibition-wada2022.html"
+        }
+      ],
+      "partGroups": [
+        "Yumi_Body",
+        "Yumi_Grip",
+        "Yumi_String",
+        "Display_Stand"
+      ]
+    },
+    {
+      "id": "ANT-yumi-shigetou",
+      "title": "和弓（重籐弓・比較候補）",
+      "category": "武具（比較候補・非機能展示CG）",
+      "originAxis": "Blender Z-up m / GLB Y-up m, origin at bottom-center (minY=0)",
+      "scale": "1:1 Museum Display Scale (approximate historical silhouette)",
+      "method": "Blender 4.3.2 Python procedural geometry + NumPy PBR PNG textures",
+      "aiTool": "Google Antigravity + Blender 4.3.2",
+      "blend": {
+        "file": "ANT-yumi-shigetou.blend",
+        "bytes": 1451888,
+        "sha256": "0b5065c417888d5f0d9364802ef37b2705e796858528414a76510aecfe07f9e8"
+      },
+      "v1": {
+        "file": "ANT-yumi-shigetou-v1.glb",
+        "bytes": 213440,
+        "sha256": "23bab155c56cfaf2210ebc032332cc0bfebed13dac1ba1ac7611cfe20641c53a",
+        "vertices": 108,
+        "triangles": 96,
+        "materials": 2,
+        "images": 2,
+        "normalsValid": true,
+        "selfContained": true,
+        "boundsMinM": [
+          -0.09837,
+          0.0,
+          -0.013
+        ],
+        "boundsMaxM": [
+          0.09837,
+          2.16089,
+          0.013
+        ],
+        "extentsM": [
+          0.1967,
+          2.1609,
+          0.026
+        ],
+        "groups": {
+          "Yumi_Body": 1,
+          "Yumi_String": 1
+        }
+      },
+      "display": {
+        "file": "ANT-yumi-shigetou-display.glb",
+        "bytes": 832584,
+        "sha256": "c2c1046bec0465d4a1923bb654bca0f7d7e70fe0c2b5a9f07cf7d4ebc04fba0d",
+        "vertices": 1708,
+        "triangles": 1304,
+        "materials": 5,
+        "images": 5,
+        "normalsValid": true,
+        "selfContained": true,
+        "boundsMinM": [
+          -0.1475,
+          0.0,
+          -0.11
+        ],
+        "boundsMaxM": [
+          0.1475,
+          2.21444,
+          0.11
+        ],
+        "extentsM": [
+          0.295,
+          2.2144,
+          0.22
+        ],
+        "groups": {
+          "Yumi_Body": 3,
+          "Yumi_Grip": 11,
+          "Yumi_String": 1,
+          "Display_Stand": 3
+        }
+      },
+      "light": {
+        "file": "ANT-yumi-shigetou-light.glb",
+        "bytes": 45620,
+        "sha256": "2784bec45402c0aeca8aae433b62059119cc558c8996bf0281d3244be9955880",
+        "vertices": 851,
+        "triangles": 390,
+        "materials": 5,
+        "images": 0,
+        "normalsValid": true,
+        "selfContained": true,
+        "boundsMinM": [
+          -0.1475,
+          0.0,
+          -0.11
+        ],
+        "boundsMaxM": [
+          0.1475,
+          2.21414,
+          0.11
+        ],
+        "extentsM": [
+          0.295,
+          2.2141,
+          0.22
+        ],
+        "groups": {
+          "Yumi_Body": 3,
+          "Yumi_Grip": 11,
+          "Yumi_String": 1,
+          "Display_Stand": 3
+        }
+      },
+      "triReductionPct": 70.1,
+      "byteReductionPct": 94.5,
+      "historicalStatus": "文化遺産オンライン（重籐弓・江戸時代作例）を参照した装飾比較候補。1590年戦場での武将専用制式とは断定しない。",
+      "conjectures": [
+        "籐巻帯10箇所の間隔と太さ",
+        "戦国末期東国における格式比較としての採用仮説"
+      ],
+      "knownIssues": [
+        "時代外作例（江戸時代）の比較表現であり、山中城出土事実ではない"
+      ],
+      "v1ToV2Diff": "v1共通素体から、v2では重籐の籐巻リング10組と籐テクスチャを追加（1,304三角形）し、軽量版は390三角形へ削減。",
+      "sources": [
+        {
+          "label": "文化遺産オンライン：重籐弓（比較参照・江戸時代）",
+          "url": "https://online.bunka.go.jp/heritages/detail/388744"
+        },
+        {
+          "label": "小田原市郷土文化館：展示記録",
+          "url": "https://www.city.odawara.kanagawa.jp/public-i/facilities/kyodo/topics/exhibition2023-1.html"
+        }
+      ],
+      "partGroups": [
+        "Yumi_Body",
+        "Yumi_Grip",
+        "Yumi_String",
+        "Display_Stand"
+      ]
+    },
+    {
+      "id": "ANT-armor-commander",
+      "title": "戦国甲冑（武将用当世具足）",
+      "category": "戦国甲冑（武将用当世具足）",
+      "originAxis": "Blender Z-up m / GLB Y-up m, origin at bottom-center (minY=0)",
+      "scale": "1:1 Museum Display Scale (approximate historical silhouette)",
+      "method": "Blender 4.3.2 Python procedural geometry + NumPy PBR PNG textures",
+      "aiTool": "Google Antigravity + Blender 4.3.2",
+      "blend": {
+        "file": "ANT-armor-commander.blend",
+        "bytes": 2640332,
+        "sha256": "2d3cf052be24b8405f31b069931dbfc54348f8feb1921481d745a26883ea94da"
+      },
+      "v1": {
+        "file": "ANT-armor-commander-v1.glb",
+        "bytes": 1413572,
+        "sha256": "eabcb749c56426cbf0245ace235916a06247fd9eae56cef45af908bb707e245c",
+        "vertices": 4356,
+        "triangles": 3776,
+        "materials": 5,
+        "images": 8,
+        "normalsValid": true,
+        "selfContained": true,
+        "boundsMinM": [
+          -0.30007,
+          0.0,
+          -0.18
+        ],
+        "boundsMaxM": [
+          0.30007,
+          1.652,
+          0.18
+        ],
+        "extentsM": [
+          0.6001,
+          1.652,
+          0.36
+        ],
+        "groups": {
+          "DisplayStand": 3,
+          "Dou": 1,
+          "Kabuto": 4,
+          "Sode": 8,
+          "Kusazuri": 30,
+          "Haidate": 2,
+          "Kote": 2,
+          "Suneate": 2
+        }
+      },
+      "display": {
+        "file": "ANT-armor-commander-display.glb",
+        "bytes": 1704464,
+        "sha256": "a8e2d30126b383ca590248cc310f780d3c219ded698d1e7ea8fd0d7d33b39239",
+        "vertices": 9960,
+        "triangles": 8148,
+        "materials": 6,
+        "images": 10,
+        "normalsValid": true,
+        "selfContained": true,
+        "boundsMinM": [
+          -0.30007,
+          0.0,
+          -0.18792
+        ],
+        "boundsMaxM": [
+          0.30007,
+          1.652,
+          0.18792
+        ],
+        "extentsM": [
+          0.6001,
+          1.652,
+          0.3758
+        ],
+        "groups": {
+          "DisplayStand": 3,
+          "Dou": 10,
+          "Kabuto": 20,
+          "Sode": 12,
+          "Kusazuri": 30,
+          "Haidate": 2,
+          "Kote": 10,
+          "Suneate": 4
+        }
+      },
+      "light": {
+        "file": "ANT-armor-commander-light.glb",
+        "bytes": 196212,
+        "sha256": "1d77eeeb74c3ebf7c29cd33298147cb796454bb731535e3290b94136da2177de",
+        "vertices": 4022,
+        "triangles": 2468,
+        "materials": 6,
+        "images": 0,
+        "normalsValid": true,
+        "selfContained": true,
+        "boundsMinM": [
+          -0.30218,
+          0.00053,
+          -0.18
+        ],
+        "boundsMaxM": [
+          0.30218,
+          1.6526,
+          0.17932
+        ],
+        "extentsM": [
+          0.6044,
+          1.6521,
+          0.3593
+        ],
+        "groups": {
+          "DisplayStand": 3,
+          "Dou": 10,
+          "Kabuto": 14,
+          "Sode": 8,
+          "Kusazuri": 18,
+          "Haidate": 2,
+          "Kote": 10,
+          "Suneate": 4
+        }
+      },
+      "triReductionPct": 69.7,
+      "byteReductionPct": 88.5,
+      "historicalStatus": "文化遺産オンライン（鉄黒漆塗紺糸威異製最上胴具足）及び山中城出土甲冑部品・漆塗皮革知見に基づく武将用当世具足参考モデル。",
+      "conjectures": [
+        "無銘の記号的三日月前立（特定武将・家紋ではない）",
+        "各部位の標準的寸法比率（全高1.65m）",
+        "展示素体架台"
+      ],
+      "knownIssues": [
+        "草摺・佩楯間は静的クリアランスを確保したが、可動関節リグは未実装",
+        "実画像目視検査により、人体マネキン無しの簡易鎧立て表現のため佩楯・脛当と支柱を繋ぐ横桟・吊紐が未造形であることを確認（次期改善対象）"
+      ],
+      "v1ToV2Diff": "v1の円筒胴・直立草摺（3,776三角形）から、v2では桶側胴のくびれ・12本筋兜・5段錣・外開き草摺（佩楯干渉回避）・篠籠手・立挙脛当を追加（8,148三角形、部品群8分割）。",
+      "sources": [
+        {
+          "label": "文化遺産オンライン：鉄黒漆塗紺糸威異製最上胴具足",
+          "url": "https://online.bunka.go.jp/heritages/detail/183750"
+        },
+        {
+          "label": "三島市公式：山中城跡環境整備事業（出土武具・漆塗皮革）",
+          "url": "https://www.city.mishima.shizuoka.jp/page/1301.html"
+        }
+      ],
+      "partGroups": [
+        "Kabuto",
+        "Dou",
+        "Sode",
+        "Kusazuri",
+        "Haidate",
+        "Kote",
+        "Suneate",
+        "DisplayStand"
+      ]
+    },
+    {
+      "id": "ANT-armor-ashigaru",
+      "title": "戦国甲冑（足軽用御貸具足）",
+      "category": "戦国甲冑（足軽用御貸具足）",
+      "originAxis": "Blender Z-up m / GLB Y-up m, origin at bottom-center (minY=0)",
+      "scale": "1:1 Museum Display Scale (approximate historical silhouette)",
+      "method": "Blender 4.3.2 Python procedural geometry + NumPy PBR PNG textures",
+      "aiTool": "Google Antigravity + Blender 4.3.2",
+      "blend": {
+        "file": "ANT-armor-ashigaru.blend",
+        "bytes": 2046532,
+        "sha256": "a3a45cb76f709b9bd4cc906f866f4c76347be7f77883a9e3d0ba9fda1efc54e4"
+      },
+      "v1": {
+        "file": "ANT-armor-ashigaru-v1.glb",
+        "bytes": 1049648,
+        "sha256": "a1d44650372d3d99e6047b755a085e0cf61d8b1f511daeff3f3ad232aa5683c1",
+        "vertices": 2052,
+        "triangles": 1668,
+        "materials": 4,
+        "images": 6,
+        "normalsValid": true,
+        "selfContained": true,
+        "boundsMinM": [
+          -0.30007,
+          0.0,
+          -0.19
+        ],
+        "boundsMaxM": [
+          0.30007,
+          1.6,
+          0.19
+        ],
+        "extentsM": [
+          0.6001,
+          1.6,
+          0.38
+        ],
+        "groups": {
+          "DisplayStand": 3,
+          "Dou": 1,
+          "Kabuto": 1,
+          "Sode": 4,
+          "Kusazuri": 12,
+          "Kote": 2,
+          "Suneate": 2
+        }
+      },
+      "display": {
+        "file": "ANT-armor-ashigaru-display.glb",
+        "bytes": 1106704,
+        "sha256": "a113c68790fef80cb52d25ec8b8d9672a0bfa20a798956306bc533db17f6b7a4",
+        "vertices": 3496,
+        "triangles": 2896,
+        "materials": 4,
+        "images": 6,
+        "normalsValid": true,
+        "selfContained": true,
+        "boundsMinM": [
+          -0.30007,
+          0.0,
+          -0.2028
+        ],
+        "boundsMaxM": [
+          0.30007,
+          1.6,
+          0.2028
+        ],
+        "extentsM": [
+          0.6001,
+          1.6,
+          0.4056
+        ],
+        "groups": {
+          "DisplayStand": 3,
+          "Dou": 3,
+          "Kabuto": 2,
+          "Sode": 4,
+          "Kusazuri": 12,
+          "Kote": 6,
+          "Suneate": 2
+        }
+      },
+      "light": {
+        "file": "ANT-armor-ashigaru-light.glb",
+        "bytes": 92920,
+        "sha256": "f377bf5f4ff36f80cac031c16cee44e341f7f50f591315c0fc2ca257e778b2d9",
+        "vertices": 1849,
+        "triangles": 1108,
+        "materials": 4,
+        "images": 0,
+        "normalsValid": true,
+        "selfContained": true,
+        "boundsMinM": [
+          -0.30218,
+          0.00053,
+          -0.20205
+        ],
+        "boundsMaxM": [
+          0.30218,
+          1.6,
+          0.20217
+        ],
+        "extentsM": [
+          0.6044,
+          1.5995,
+          0.4042
+        ],
+        "groups": {
+          "DisplayStand": 3,
+          "Dou": 3,
+          "Kabuto": 2,
+          "Sode": 4,
+          "Kusazuri": 12,
+          "Kote": 6,
+          "Suneate": 2
+        }
+      },
+      "triReductionPct": 61.7,
+      "byteReductionPct": 91.6,
+      "historicalStatus": "戦国大名の貸与具足（御貸具足）の一般考証と山中城出土の軽快な漆塗装備知見に基づく簡素装備モデル。",
+      "conjectures": [
+        "陣笠の角度・黒漆艶消し質感",
+        "小鰭（肩当）・3段草摺の簡略構成",
+        "貸与番号等の銘は未記載"
+      ],
+      "knownIssues": [
+        "北条方固有の御貸具足寸法や裏書様式は未確定のため一般的参考モデルに留める",
+        "実画像目視検査により、脛当が中央支柱に横桟無しで空間配置となっていることを確認（次期改善対象）"
+      ],
+      "v1ToV2Diff": "v1の単純円錐笠・円柱胴（1,668三角形）から、v2では反り付き陣笠・顎紐・段差胴・2段小鰭・脛当を追加し艶を抑えた塗肌へ修正（2,896三角形）。",
+      "sources": [
+        {
+          "label": "三島市公式：山中城跡環境整備事業（出土武具・漆塗皮革）",
+          "url": "https://www.city.mishima.shizuoka.jp/page/1301.html"
+        },
+        {
+          "label": "おだわらデジタルミュージアム",
+          "url": "https://www.odawara-digital-museum.jp/"
+        }
+      ],
+      "partGroups": [
+        "Kabuto",
+        "Dou",
+        "Sode",
+        "Kusazuri",
+        "Kote",
+        "Suneate",
+        "DisplayStand"
+      ]
+    },
+    {
+      "id": "ANT-matchlock",
+      "title": "火縄銃（非機能・外観限定展示CG）",
+      "category": "火縄銃（非機能・外観限定展示CG）",
+      "originAxis": "Blender Z-up m / GLB Y-up m, origin at bottom-center (minY=0)",
+      "scale": "1:1 Museum Display Scale (approximate historical silhouette)",
+      "method": "Blender 4.3.2 Python procedural geometry + NumPy PBR PNG textures",
+      "aiTool": "Google Antigravity + Blender 4.3.2",
+      "blend": {
+        "file": "ANT-matchlock.blend",
+        "bytes": 1522568,
+        "sha256": "48fd64fb231aad9f7a0c99648569d2e508ea4b23d550f2b98b8e8db17b70aab3"
+      },
+      "v1": {
+        "file": "ANT-matchlock-v1.glb",
+        "bytes": 882660,
+        "sha256": "0b988cc62ba15d5015e52c0539a4c2854e8a1d734266ec1769953fdef06cd40a",
+        "vertices": 1168,
+        "triangles": 592,
+        "materials": 4,
+        "images": 6,
+        "normalsValid": true,
+        "selfContained": true,
+        "boundsMinM": [
+          -0.625,
+          0.0,
+          -0.08
+        ],
+        "boundsMaxM": [
+          0.625,
+          0.35,
+          0.08
+        ],
+        "extentsM": [
+          1.25,
+          0.35,
+          0.16
+        ],
+        "groups": {
+          "Stock_Solid": 1,
+          "Barrel_Solid_Exterior": 1,
+          "Lock_Plate_Exterior": 1,
+          "Display_Stand": 5
+        }
+      },
+      "display": {
+        "file": "ANT-matchlock-display.glb",
+        "bytes": 938792,
+        "sha256": "8cda2f7fa97c76b45b69424ac8289c36b3898e895997975d63ab8a0c7e22c5ff",
+        "vertices": 2626,
+        "triangles": 1508,
+        "materials": 4,
+        "images": 6,
+        "normalsValid": true,
+        "selfContained": true,
+        "boundsMinM": [
+          -0.63312,
+          0.0,
+          -0.08
+        ],
+        "boundsMaxM": [
+          0.63312,
+          0.36455,
+          0.08
+        ],
+        "extentsM": [
+          1.2662,
+          0.3645,
+          0.16
+        ],
+        "groups": {
+          "Stock_Solid": 1,
+          "Barrel_Solid_Exterior": 3,
+          "Mount_Bands": 3,
+          "Lock_Plate_Exterior": 4,
+          "Ramrod_Exterior": 1,
+          "Display_Stand": 5
+        }
+      },
+      "light": {
+        "file": "ANT-matchlock-light.glb",
+        "bytes": 75520,
+        "sha256": "72b012879223de8f294e8771bb7ae6dd092f3e5b0906336b044aef92a383d02b",
+        "vertices": 1756,
+        "triangles": 674,
+        "materials": 4,
+        "images": 0,
+        "normalsValid": true,
+        "selfContained": true,
+        "boundsMinM": [
+          -0.6331,
+          0.0,
+          -0.07973
+        ],
+        "boundsMaxM": [
+          0.63304,
+          0.36455,
+          0.08
+        ],
+        "extentsM": [
+          1.2661,
+          0.3645,
+          0.1597
+        ],
+        "groups": {
+          "Stock_Solid": 1,
+          "Barrel_Solid_Exterior": 3,
+          "Mount_Bands": 3,
+          "Lock_Plate_Exterior": 4,
+          "Ramrod_Exterior": 1,
+          "Display_Stand": 5
+        }
+      },
+      "triReductionPct": 55.3,
+      "byteReductionPct": 92.0,
+      "historicalStatus": "三島市（山中城堀底出土の鉄砲玉・大筒玉報告）及び博物館公開寸法（全長128–130cm前後）を参照した非機能・閉塞外観モデル。",
+      "conjectures": [
+        "非機能閉塞形状（銃腔・内腔・からくり内部機構は安全上完全に省略）",
+        "博物館水平架台",
+        "胴金3箇所の配置"
+      ],
+      "knownIssues": [
+        "AGENTS.md第9項および安全制約に従い、実銃身内腔・発火機関・製造寸法は意図的に非収録"
+      ],
+      "v1ToV2Diff": "v1の角柱銃床・均一太さ筒（592三角形）から、v2では日本式頬当て曲線銃床・先細八角閉塞銃身（銃口膨らみのみ外観表現）・胴金・外形火挟シルエットを追加（1,508三角形）。",
+      "sources": [
+        {
+          "label": "三島市公式：山中城跡環境整備事業（堀底出土鉄砲玉）",
+          "url": "https://www.city.mishima.shizuoka.jp/page/1301.html"
+        },
+        {
+          "label": "種子島開発総合センター（鉄砲館）",
+          "url": "https://tanekan.jp/"
+        }
+      ],
+      "partGroups": [
+        "Stock_Solid",
+        "Barrel_Solid_Exterior",
+        "Mount_Bands",
+        "Lock_Plate_Exterior",
+        "Ramrod_Exterior",
+        "Display_Stand"
+      ]
+    }
+  ]
+}

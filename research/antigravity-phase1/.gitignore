@@ -1,0 +1,6 @@
+# Keep heavy Blender editing originals (.blend) out of the public Git repo per docs/catalog-contract.md
+# Full .blend originals are bundled in Antigravity-Workshop-Phase1-Windows.zip and SHA-256 checksummed in data/models-catalog.json
+models/v1/*.blend
+models/v2/*.blend
+__pycache__/
+*.pyc

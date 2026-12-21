@@ -1,0 +1,100 @@
+{
+  "schema": "antigravity-execution-log-v1",
+  "project": "3D造形工房：Antigravityによる第1次歴史的物品制作・AI造形能力比較研究",
+  "branch": "research/antigravity-phase1-historical-3d",
+  "hostEnvironment": {
+    "hostname": "ギャラリア",
+    "os": "Microsoft Windows 11 Home 10.0.26300 64-bit",
+    "cpu": "Intel(R) Core(TM) i7-14650HX (16 cores / 24 logical processors)",
+    "memoryKB": 16473976,
+    "gpus": [
+      {
+        "name": "NVIDIA GeForce RTX 5050 Laptop GPU",
+        "driver": "32.0.16.2114 (NVIDIA-SMI 621.14 / CUDA 13.5)",
+        "vramMiB": 8151
+      },
+      {
+        "name": "Intel(R) UHD Graphics",
+        "driver": "32.0.101.7085"
+      }
+    ]
+  },
+  "toolchain": {
+    "agent": "Google Antigravity (local workspace execution)",
+    "aiModel": "Gemini (Antigravity session, user API key linked mid-session)",
+    "blender": "4.3.2 (official portable zip, hash 32f5fdce0a0a, bundled Python + numpy 1.24.3)",
+    "python": "3.14.7",
+    "node": "v24.20.0",
+    "npm": "11.17.0",
+    "git": "2.53.0.windows.1",
+    "gh": "installed and authenticated as tetsujisugimori-coder",
+    "playwrightCore": "1.56.1 (local scratch installation)",
+    "browsersInstalled": [
+      "Microsoft Edge 158.0.4370.61",
+      "Google Chrome 158.0.8127.108"
+    ],
+    "webkitStatus": "NOT_INSTALLED_ON_WINDOWS_HOST (recorded as NOT_RUN)"
+  },
+  "externalPaidServices": {
+    "external3DApiUsed": false,
+    "externalPaidFeesJPY": 0,
+    "note": "No paid external 3D generation APIs, no unauthorized external data upload, no new subscriptions. All meshes and textures generated locally via Python/NumPy and Blender 4.3.2."
+  },
+  "hardwareCompatibilityFindings": [
+    {
+      "issue": "Blender 4.3.2 Cycles CUDA kernel hang on RTX 5050 Laptop GPU (Blackwell SM_120)",
+      "symptom": "Cycles CUDA stalled indefinitely (>85s) at 'Loading render kernels' because Blender 4.3.2 predates precompiled SM_120 kernels.",
+      "resolution": "Switched headless rendering in scripts/render_views.py to 24-thread CPU Cycles (16 samples, AgX color management). All 36 verification renders completed cleanly in 164 seconds."
+    }
+  ],
+  "milestones": [
+    {
+      "step": "Step A",
+      "name": "実行環境確認",
+      "result": "PASS",
+      "notes": "OS/CPU/RAM/GPU/Git/gh/Node/Pythonを確認し、Blender 4.3.2ポータブル版をscratchへ配置。"
+    },
+    {
+      "step": "Step B",
+      "name": "歴史資料調査",
+      "result": "PASS",
+      "notes": "三島市(1301)、小田原市郷土文化館、文化遺産オンライン、草戸千軒PDF、一乗谷第40次、鉄砲館、九州国立博物館等のHTTP 200実在URLを確認。"
+    },
+    {
+      "step": "Step C-F",
+      "name": "3Dモデル制作（木箱・和弓2種・甲冑2種・火縄銃）",
+      "result": "PASS",
+      "notes": "全6モデルについてv1・v2表示版・v2軽量版およびBlender 4.3.2正本(.blend)を生成。火縄銃は非機能・閉塞外観に厳密限定。"
+    },
+    {
+      "step": "Step G",
+      "name": "3D資産共通仕様・検査",
+      "result": "PASS",
+      "notes": "GLBヘッダ、外部参照なし、有限頂点、法線正常、minY接地、SHA-256台帳、4方向+サムネイル+v1計36枚レンダリング完了。"
+    },
+    {
+      "step": "Step H",
+      "name": "Web3D比較展示室実装",
+      "result": "PASS",
+      "notes": "既存vendor/ Three.jsを再利用し、モデル/版/背景/材質/部位表示/分解表示/エラー時静止画フォールバックを実装。"
+    },
+    {
+      "step": "Step I",
+      "name": "山中城R7接続適合性評価",
+      "result": "PASS",
+      "notes": "R7正式モデル・公開サイト無変更のまま、facilities-r7.jsonに対し4シナリオの寸法・軒高・軽量版容量を数値検証（全件HYPOTHESIS_ONLY_NOT_SUPPLIED）。"
+    },
+    {
+      "step": "Step J",
+      "name": "品質評価とv1→v2改善・実画像目視監査",
+      "result": "PASS",
+      "notes": "v1を保持したままv2へ改修。実レンダリングPNGを目視確認し、木箱UV方向差・鎧立て脛当横桟未造形を既知課題として台帳に明記。"
+    }
+  ],
+  "governanceStatus": {
+    "mainBranchModified": false,
+    "formalCI": "NOT_RUN_HOLD (budget/cap/storage/preservation prerequisites UNKNOWN; commits tagged [skip ci])",
+    "formalPreservation": "HOLD (Google Drive is not certified as a central preservation vault under git-preservation-gate v0.3.0 #29)",
+    "publicReleaseAndYamanakaSupply": "HOLD (awaiting separate owner review and approval)"
+  }
+}
