@@ -23,7 +23,7 @@ CAD正本ではなく Blender 編集正本。メートル、Blender Z-up、GLB Y
 # 元の混在GLBは旧 #13 の固定版、軽量GLBは照合済みの編集保全ZIPを使用。
 python3 sengoku/exclusive.py /path/to/pr13/sengoku/media /path/to/editing-archive-assets sengoku/media
 python3 sengoku/check.py sengoku/media /path/to/pr13/sengoku/media
-(cd sengoku && sha256sum -c PUBLISHED.sha256)
+sha256sum -c sengoku/PUBLISHED.sha256
 node sengoku/standalone.mjs /absolute/path/to/esbuild /absolute/path/to/Sengoku-Flags-Exclusive.html
 node scripts/build.mjs /absolute/path/to/site
 ```
