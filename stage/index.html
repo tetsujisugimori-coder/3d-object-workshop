@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>戦国旗の布と配置・技術試作</title>
+<style>body{background:#202625;color:#f0efe7;font:16px system-ui,sans-serif;margin:auto;max-width:62rem;padding:1rem}h1{font-size:1.55rem}button,select{font:inherit;max-width:100%}button{margin:.22rem;padding:.35rem .65rem}.controls{display:flex;flex-wrap:wrap;gap:.3rem}#stage{position:relative;width:100%;height:min(54vh,29rem);background:#303634;border-radius:.5rem;overflow:hidden}canvas{display:block;width:100%;height:100%}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#181d1b;padding:.65rem}[hidden]{display:none!important}figure{margin:.6rem 0}#poster{object-fit:contain;width:100%;height:100%}</style>
+<script type="importmap">{"imports":{"three":"../vendor/build/three.module.js","three/addons/":"../vendor/addons/"}}</script>
+</head><body>
+<h1>戦国旗の布と配置・技術試作</h1><p>参考模型の表示方法を比較します。実在の部隊配置・風・布の物理挙動を再現するものではありません。</p>
+<div class=controls><button id=cloth type=button>布表現</button><button id=rows type=button>配置</button><label>視点 <select id=side><option value=front>正面</option><option value=rear>背面</option></select></label></div>
+<div class=controls id=clothUI><label>布 <select id=mode><option value=flat>平面</option><option value=drape>垂れの近似</option><option value=fold>固定しわ</option><option value=wind>風の周期変形</option></select></label><button id=toggle>停止</button><button id=reset>初期化</button></div>
+<div class=controls id=rowsUI hidden>
+<label>本数 <select id=count><option>1</option><option>10</option><option>50</option><option>100</option><option>500</option></select></label>
+<label>方式 <select id=method><option value=shared>複製＋形状共有</option><option value=unique>各形状を複製（50本まで）</option><option value=instance>インスタンス＋布色差</option></select></label><button id=apply>配置</button><button id=measure>短時間計測</button></div>
+<div id=stage><img id=poster src="../sengoku/media/plain.jpg" alt="無紋旗の固定視点画像"></div><p id=status role=status>読込中</p><pre id=stats>未計測。</pre>
+<p>同一の簡易材料・模型・配置条件を使います。静的配置における装着具の干渉は対象外。描画呼出しと三角形数は描画器の記録、時間はこのブラウザーに限る参考値です。GPU専用メモリは未取得。</p>
+<script type=module src="./viewer.mjs"></script></body></html>
