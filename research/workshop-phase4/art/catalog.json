@@ -1,0 +1,374 @@
+{
+  "kamado": {
+    "name": "竈",
+    "level": "越前の比較例",
+    "note": "土積みの積層・炉口・煤・炉床を分けた参考造形。同形の山中城遺構は未確認。",
+    "units": "m",
+    "coordinate": "Blender Z-up / GLB Y-up",
+    "provenance": "mountain castle display hypothesis; not a Yamanaka find",
+    "native": {
+      "name": "kamado.blend",
+      "bytes": 680460,
+      "sha256": "af7a4d195a0ffbfb089a142bc9f654aa79cd41839df6ec65d70534cd02d24c3d"
+    },
+    "display": {
+      "name": "kamado.glb",
+      "bytes": 138360,
+      "sha256": "3cd7318637c5942203ca563ee0c9720cc82bf225e00450eb409c95a224bb2743",
+      "triangles": 2372,
+      "materials": [
+        "粘土",
+        "赤土斑",
+        "煤",
+        "乾いた土",
+        "灰"
+      ],
+      "meshNodes": 9
+    },
+    "light": {
+      "name": "kamado-lite.glb",
+      "bytes": 96632,
+      "sha256": "e0264b22f4a150b97ab92b47d90e2ac473dbf8b2408db214bea677e17418d9e5",
+      "triangles": 1014,
+      "materials": [
+        "粘土",
+        "赤土斑",
+        "煤",
+        "乾いた土",
+        "灰"
+      ],
+      "meshNodes": 9
+    }
+  },
+  "irori": {
+    "name": "囲炉裏",
+    "level": "越前の復原比較",
+    "note": "木框・煤けた内縁・灰床を区別した参考形。床割・熱設計の根拠にはしない。",
+    "units": "m",
+    "coordinate": "Blender Z-up / GLB Y-up",
+    "provenance": "mountain castle display hypothesis; not a Yamanaka find",
+    "native": {
+      "name": "irori.blend",
+      "bytes": 767400,
+      "sha256": "df4266830a8eadd29bbec7a7b226aad7c44cfa948bf7fdd06be7019cb235d7ae"
+    },
+    "display": {
+      "name": "irori.glb",
+      "bytes": 192664,
+      "sha256": "377914283f3a80c105e30c15f4e98b1a3e1dcce803b841fc2923cb337e9b4e17",
+      "triangles": 3348,
+      "materials": [
+        "素木",
+        "煤",
+        "灰"
+      ],
+      "meshNodes": 31
+    },
+    "light": {
+      "name": "irori-lite.glb",
+      "bytes": 164512,
+      "sha256": "8baa7732cd1ed56268c5a2b1dedeb73b8d3e56c34034492c95e84272201462dd",
+      "triangles": 1426,
+      "materials": [
+        "素木",
+        "煤",
+        "灰"
+      ],
+      "meshNodes": 31
+    }
+  },
+  "logs": {
+    "name": "割薪",
+    "level": "展示上の補完",
+    "note": "材の樹皮と割・木口を見分けられるよう制作。寸法や樹種は仮定。",
+    "units": "m",
+    "coordinate": "Blender Z-up / GLB Y-up",
+    "provenance": "mountain castle display hypothesis; not a Yamanaka find",
+    "native": {
+      "name": "logs.blend",
+      "bytes": 537788,
+      "sha256": "92eb53b4bc32037eb51df19805b44ecf501ac7fce033565469ab4dcf918d531c"
+    },
+    "display": {
+      "name": "logs.glb",
+      "bytes": 11416,
+      "sha256": "ee9460e5e666ada89a6f0f4e4ab68de463677b4b2b636435e699e43b7754aff3",
+      "triangles": 96,
+      "materials": [
+        "樹皮",
+        "木口",
+        "素木"
+      ],
+      "meshNodes": 4
+    },
+    "light": {
+      "name": "logs-lite.glb",
+      "bytes": 12276,
+      "sha256": "201d007a1ddbfac03a15d5c7560a76a61a513170c5510097302655d79189b9de",
+      "triangles": 64,
+      "materials": [
+        "樹皮",
+        "木口",
+        "素木"
+      ],
+      "meshNodes": 4,
+      "transferNote": "三角形削減のみ、GLB転送バイトは減らない。"
+    }
+  },
+  "bundle": {
+    "name": "薪束",
+    "level": "展示上の補完",
+    "note": "割薪と縄の材質を対比。結束の型式・本数に直接出典なし。",
+    "units": "m",
+    "coordinate": "Blender Z-up / GLB Y-up",
+    "provenance": "mountain castle display hypothesis; not a Yamanaka find",
+    "native": {
+      "name": "bundle.blend",
+      "bytes": 803548,
+      "sha256": "dc3da60a0196655b112a1412b58cd34a7955a319a86f90cd2951121384efce2a"
+    },
+    "display": {
+      "name": "bundle.glb",
+      "bytes": 101768,
+      "sha256": "363065cc82081ac080b6b275cccd2cc36344cb0396fbd7d1f77cad276896cf5f",
+      "triangles": 1000,
+      "materials": [
+        "樹皮",
+        "木口",
+        "素木",
+        "縄"
+      ],
+      "meshNodes": 48
+    },
+    "light": {
+      "name": "bundle-lite.glb",
+      "bytes": 58876,
+      "sha256": "7d83250238484edbe02abacbf66dbed4874c6c4dd58b1c7cf1a1d702933f41dc",
+      "triangles": 472,
+      "materials": [
+        "樹皮",
+        "木口",
+        "素木",
+        "縄"
+      ],
+      "meshNodes": 28
+    }
+  },
+  "brazier": {
+    "name": "火鉢",
+    "level": "越前の出土器種との比較",
+    "note": "焼締風の外観・丸縁・灰層を組み立てた参考形。有足形の山中城出土は未確認。",
+    "units": "m",
+    "coordinate": "Blender Z-up / GLB Y-up",
+    "provenance": "mountain castle display hypothesis; not a Yamanaka find",
+    "native": {
+      "name": "brazier.blend",
+      "bytes": 808412,
+      "sha256": "4af4d527aa82b7214b20e810558cbe31ad9e54091907cdc15f46dc09745cbfcc"
+    },
+    "display": {
+      "name": "brazier.glb",
+      "bytes": 109912,
+      "sha256": "ec869e23d8f1b53bc8e8db518031d81966d8a3892dc6d1662dd6999b7ac62797",
+      "triangles": 2908,
+      "materials": [
+        "焼締",
+        "灰",
+        "赤土斑"
+      ],
+      "meshNodes": 6
+    },
+    "light": {
+      "name": "brazier-lite.glb",
+      "bytes": 69456,
+      "sha256": "48c4ebe8843b791d22370c11f5f2c9c23d0a5981ac7292d4e20bdb826608e54d",
+      "triangles": 1248,
+      "materials": [
+        "焼締",
+        "灰",
+        "赤土斑"
+      ],
+      "meshNodes": 6
+    }
+  },
+  "tray": {
+    "name": "木製の膳",
+    "level": "展示上の補完",
+    "note": "板目、木縁、低い脚木を視覚化。特定の遺物寸法の複製ではない。",
+    "units": "m",
+    "coordinate": "Blender Z-up / GLB Y-up",
+    "provenance": "mountain castle display hypothesis; not a Yamanaka find",
+    "native": {
+      "name": "tray.blend",
+      "bytes": 646580,
+      "sha256": "8baaca71f3985ce54beda724d127311ed3ebc0cab5e5236e0cef6d80c7a8baf2"
+    },
+    "display": {
+      "name": "tray.glb",
+      "bytes": 75080,
+      "sha256": "fe7aaf491d41017c0674d61e63ebc8f21c717c31bd4b51564ea42d11098c103f",
+      "triangles": 1512,
+      "materials": [
+        "素木",
+        "旧木",
+        "木口"
+      ],
+      "meshNodes": 14
+    },
+    "light": {
+      "name": "tray-lite.glb",
+      "bytes": 38472,
+      "sha256": "d8a7aa0d176addd3c912cda80005083955a51fbfe7d1c88c3659f529b4726610",
+      "triangles": 322,
+      "materials": [
+        "素木",
+        "旧木"
+      ],
+      "meshNodes": 7
+    }
+  },
+  "bowl": {
+    "name": "木椀",
+    "level": "小田原の木地椀と比較",
+    "note": "木地と挽物の曲面を表現。刊行資料・出土編年の参照であり、特定器形の実測復元ではない。",
+    "units": "m",
+    "coordinate": "Blender Z-up / GLB Y-up",
+    "provenance": "mountain castle display hypothesis; not a Yamanaka find",
+    "native": {
+      "name": "bowl.blend",
+      "bytes": 809148,
+      "sha256": "8fca1d35de319edfa70fc44500075d4cfd1fd539af60d4c4d799e685a82f730c"
+    },
+    "display": {
+      "name": "bowl.glb",
+      "bytes": 91304,
+      "sha256": "5e4e98132e012c794a032d78e18d08b7e867351480127ce6de3d5ad99c4a2830",
+      "triangles": 2556,
+      "materials": [
+        "素木",
+        "旧木"
+      ],
+      "meshNodes": 2
+    },
+    "light": {
+      "name": "bowl-lite.glb",
+      "bytes": 51488,
+      "sha256": "005d7fd0e4d1ab274de310854e6bfa9b5958774e634a43fb5eab83799f3c1466",
+      "triangles": 1098,
+      "materials": [
+        "素木",
+        "旧木"
+      ],
+      "meshNodes": 2
+    }
+  },
+  "plate": {
+    "name": "木皿",
+    "level": "展示上の補完",
+    "note": "浅い挽物の参考造形。小田原の陶磁器皿の存在は木皿の同形品の証拠ではない。",
+    "units": "m",
+    "coordinate": "Blender Z-up / GLB Y-up",
+    "provenance": "mountain castle display hypothesis; not a Yamanaka find",
+    "native": {
+      "name": "plate.blend",
+      "bytes": 795900,
+      "sha256": "001aadc8910999778f5af6db404e4eb1f10e4fc538d1137cf508bf61bb25e5ed"
+    },
+    "display": {
+      "name": "plate.glb",
+      "bytes": 84408,
+      "sha256": "c03d5578789569e69125a263ee01edd2a4e9c3526ff63fdb0a9cb7921e7a9ddb",
+      "triangles": 2172,
+      "materials": [
+        "木口",
+        "素木"
+      ],
+      "meshNodes": 2
+    },
+    "light": {
+      "name": "plate-lite.glb",
+      "bytes": 49104,
+      "sha256": "523c86a43514145f946447512ee80a6422358fd6b211869f8eeba9720bc2e93f",
+      "triangles": 932,
+      "materials": [
+        "木口",
+        "素木"
+      ],
+      "meshNodes": 2
+    }
+  },
+  "bench": {
+    "name": "低い板脚腰掛け",
+    "level": "展示上の補完",
+    "note": "支点の見える木製の腰掛け。家具形式は確定していない。",
+    "units": "m",
+    "coordinate": "Blender Z-up / GLB Y-up",
+    "provenance": "mountain castle display hypothesis; not a Yamanaka find",
+    "native": {
+      "name": "bench.blend",
+      "bytes": 725548,
+      "sha256": "245e08de48259aa3250198c5395439841ebbd7d7ca01b0611362613aea13cc57"
+    },
+    "display": {
+      "name": "bench.glb",
+      "bytes": 24796,
+      "sha256": "e8e57be02add206e434488f8d5a36390f881e3d6a6394c659975cc19b26df70f",
+      "triangles": 432,
+      "materials": [
+        "素木",
+        "旧木",
+        "木口"
+      ],
+      "meshNodes": 4
+    },
+    "light": {
+      "name": "bench-lite.glb",
+      "bytes": 22748,
+      "sha256": "da1a7cc431946773c4cdcbd0880d6b33047bd0a0ee9e3cb22fb54be6fbde76c2",
+      "triangles": 184,
+      "materials": [
+        "素木",
+        "旧木",
+        "木口"
+      ],
+      "meshNodes": 4
+    }
+  },
+  "mat": {
+    "name": "編み敷物",
+    "level": "展示上の補完",
+    "note": "藁色の横材と編み交差を表現。素材・織り方・寸法は仮定。",
+    "units": "m",
+    "coordinate": "Blender Z-up / GLB Y-up",
+    "provenance": "mountain castle display hypothesis; not a Yamanaka find",
+    "native": {
+      "name": "mat.blend",
+      "bytes": 1271044,
+      "sha256": "236d05559e8b6cda38f0be14d24658e1db11f9647bffee829b6ffcde5b1cea6d"
+    },
+    "display": {
+      "name": "mat.glb",
+      "bytes": 292532,
+      "sha256": "06131568fdb87f51809fed2096f5dc1f317e0f58e758074059dd6d2b3a8191a5",
+      "triangles": 4224,
+      "materials": [
+        "縄",
+        "木口",
+        "旧木"
+      ],
+      "meshNodes": 103
+    },
+    "light": {
+      "name": "mat-lite.glb",
+      "bytes": 283196,
+      "sha256": "f75dfe6f817c54845b182a0a106cb05d425e2e257d4aa49f0ec736f86b07f675",
+      "triangles": 2488,
+      "materials": [
+        "縄",
+        "木口",
+        "旧木"
+      ],
+      "meshNodes": 103
+    }
+  }
+}

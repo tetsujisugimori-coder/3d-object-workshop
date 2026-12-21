@@ -1,0 +1,18 @@
+<!doctype html><html lang="ja"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>3D造形工房｜R7 地盤支持比較</title>
+<style>
+:root{color-scheme:light;--bg:#f1efe4;--text:#2b2d23;--green:#536045;--light:#fffdf1;--line:#d7d2bc}
+*{box-sizing:border-box}body{background:var(--bg);color:var(--text);font:16px/1.6 system-ui,sans-serif;margin:0}
+header,main{max-width:1160px;margin:auto;padding:1rem clamp(.7rem,4vw,2.2rem)}header{padding-top:2rem}h1{font-size:clamp(1.55rem,5vw,2.5rem);margin:.4rem 0}h2{font-size:1.24rem;margin:.3rem 0}
+small,.kicker{color:#555943}.kicker{letter-spacing:.12em}a{color:#3a5940}.notice{border-left:4px solid #976d3e;padding:.55rem .7rem;background:#f9edd8}.layout{display:grid;gap:1rem}.card{padding:1rem;border:1px solid var(--line);border-radius:8px;background:var(--light)}
+label{font-weight:bold}select,button{padding:.48rem .6rem;font:inherit;background:#fffdf6;color:inherit;border:1px solid #888869;border-radius:4px}select{max-width:100%}
+.stack{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center}#view{height:clamp(255px,52vh,550px);border-radius:6px;overflow:hidden;background:#dde3cf;margin:.8rem 0}canvas{display:block;width:100%;height:100%;touch-action:none}
+svg{max-width:100%;display:block}table{border-collapse:collapse;width:100%;font-size:.85rem}td,th{padding:.45rem;border-bottom:1px solid var(--line);text-align:left}th[scope=row]{white-space:nowrap}.scroll{overflow-x:auto}.metric{display:inline-block;margin-right:1rem}.note{max-width:75ch}
+@media(min-width:900px){.layout{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}}
+</style>
+<script type="importmap">{"imports":{"three":"../phase3/vendor/build/three.module.js","three/addons/":"../phase3/vendor/addons/"}}</script>
+<header><p class="kicker">第4次生活用品・配置研究 / BT・BU</p><h1>地盤支持の比較</h1><p class="notice">参考景観・未採用。R7現況 1 m DEM と展示用GLBの幾何比較です。歴史地盤の実測、地盤支持力、構造安全性とは異なります。</p><a href="../index.html">確認版の目次へ</a></header>
+<main><div class="layout">
+<section class="card"><h2>R7現況への隔離配置</h2><div class="stack"><label for="area">区域</label><select id="area"></select><button type="button" id="home">視点を戻す</button></div><p id="status" role="status">読み込み中…</p><div id="view" aria-label="R7地形と生活用品3D"></div><p><small>地形：国土地理院「地理院タイル・標高タイル」を加工（山中城R7の現況地形を局所抜粋）。</small></p><small>ドラッグ：回転 ／ スクロール・ピンチ：拡大縮小。地物の色は識別用。表示は局所切り出しで正式位置ではありません。</small><div class="scroll"><table><thead><tr><th>物品ID</th><th>浮き／貫入*</th><th>干渉候補</th><th>模式線</th></tr></thead><tbody id="props"></tbody></table></div></section>
+<section class="card"><h2>二ノ丸・大型貯水桶</h2><div class="stack"><label for="option">比較方式</label><select id="option"></select></div><p id="metrics" role="status"></p><svg id="section" role="img" aria-label="地面と桶底の断面" viewBox="0 0 550 244"></svg><p><small>緑：現況 ／ 青：比較対象面 ／ 茶：設置高さ±75 mm内の模型下面。横断線を外れた支持材は図に現れません。</small></p><p id="extra"></p><div class="scroll"><table><thead><tr><th>比較</th><th>外接 81点</th><th>実形状*</th><th>参照面</th></tr></thead><tbody id="rows"></tbody></table></div><small>* 左値：低帯の浮き、右値：下向き面の最大貫入。mm（計算上の丸め表示）。仮設方式の数値を既存法の地面直置きと一対一に同定しません。</small></section>
+</div><section class="card note"><h2>検査の範囲</h2><ul id="limits"></ul><a href="placement-data.json" download>比較原票 JSON</a></section></main>
+<script type="module" src="view.js"></script></html>
